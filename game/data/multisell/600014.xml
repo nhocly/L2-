@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GM Shop: Consumables - HP/MP/CP potions, quick healing, etc. -->
+<list applyTaxes="false" maintainEnchantment="false" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<!-- ==================== HP POTIONS ==================== -->
+	<item>
+		<ingredient count="50" id="57" />
+		<!-- HP Potion (Healing Potion) -->
+		<production count="10" id="1060" />
+	</item>
+	<item>
+		<ingredient count="200" id="57" />
+		<!-- Greater Healing Potion -->
+		<production count="10" id="1539" />
+	</item>
+	<item>
+		<ingredient count="500" id="57" />
+		<!-- Quick Healing Potion -->
+		<production count="10" id="5592" />
+	</item>
+	<!-- ==================== MP POTIONS ==================== -->
+	<item>
+		<ingredient count="200" id="57" />
+		<!-- MP Potion (Mana Potion) -->
+		<production count="10" id="728" />
+	</item>
+	<item>
+		<ingredient count="500" id="57" />
+		<!-- Greater Mana Potion -->
+		<production count="10" id="6387" />
+	</item>
+	<item>
+		<ingredient count="1000" id="57" />
+		<!-- Elixir of MP (lv1) -->
+		<production count="10" id="6622" />
+	</item>
+	<!-- ==================== CP POTIONS ==================== -->
+	<item>
+		<ingredient count="500" id="57" />
+		<!-- CP Potion -->
+		<production count="10" id="5592" />
+	</item>
+	<item>
+		<ingredient count="200" id="57" />
+		<!-- Haste Potion x10 -->
+		<production count="10" id="734" />
+	</item>
+	<!-- ==================== ARROWS & BOLTS ==================== -->
+	<item>
+		<ingredient count="1000" id="57" />
+		<!-- Arrow: No Grade (1000) -->
+		<production count="1000" id="17" />
+	</item>
+	<item>
+		<ingredient count="3000" id="57" />
+		<!-- Arrow: D Grade (1000) -->
+		<production count="1000" id="1341" />
+	</item>
+	<item>
+		<ingredient count="8000" id="57" />
+		<!-- Arrow: C Grade (1000) -->
+		<production count="1000" id="1342" />
+	</item>
+	<item>
+		<ingredient count="20000" id="57" />
+		<!-- Arrow: B Grade (1000) -->
+		<production count="1000" id="1343" />
+	</item>
+	<item>
+		<ingredient count="50000" id="57" />
+		<!-- Arrow: A Grade (1000) -->
+		<production count="1000" id="1344" />
+	</item>
+	<item>
+		<ingredient count="100000" id="57" />
+		<!-- Arrow: S Grade (1000) -->
+		<production count="1000" id="1345" />
+	</item>
+	<!-- ==================== BUFF SCROLLS / SUPPORT ==================== -->
+	<item>
+		<ingredient count="5000" id="57" />
+		<!-- Scroll: Return x5 -->
+		<production count="5" id="736" />
+	</item>
+	<item>
+		<ingredient count="3000" id="57" />
+		<!-- Scroll of Escape x5 -->
+		<production count="5" id="736" />
+	</item>
+	<!-- ==================== FISHING ==================== -->
+	<item>
+		<ingredient count="1000" id="57" />
+		<!-- Fishing Shot: No Grade (1000) -->
+		<production count="1000" id="6535" />
+	</item>
+	<!-- ==================== SPECIAL CONSUMABLES ==================== -->
+	<item>
+		<ingredient count="10000" id="57" />
+		<!-- Improved Combat Potion x10 -->
+		<production count="10" id="8663" />
+	</item>
+	<item>
+		<ingredient count="10000" id="57" />
+		<!-- Improved Magical Potion x10 -->
+		<production count="10" id="8664" />
+	</item>
+	<item>
+		<ingredient count="10000" id="57" />
+		<!-- Superior Quick Healing Potion x10 -->
+		<production count="10" id="8600" />
+	</item>
+</list>

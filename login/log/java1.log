@@ -1,0 +1,19 @@
+2026.03.21 23:32:21,289	INFO	3	org.l2jmobius.commons.database.DatabaseFactory	Database: HikariCP pool initialized successfully.
+2026.03.21 23:32:21,580	INFO	3	org.l2jmobius.commons.database.DatabaseFactory	Database: Initialized with a valid connection.
+2026.03.21 23:32:21,590	INFO	3	org.l2jmobius.commons.threads.ThreadPool	ThreadPool: Initializing.
+2026.03.21 23:32:21,593	INFO	3	org.l2jmobius.commons.threads.ThreadPool	...scheduled pool executor with 2 total threads.
+2026.03.21 23:32:21,593	INFO	3	org.l2jmobius.commons.threads.ThreadPool	...instant pool executor with 2 total threads.
+2026.03.21 23:32:21,595	INFO	3	org.l2jmobius.loginserver.LoginController	Loading LoginController...
+2026.03.21 23:32:22,010	INFO	3	org.l2jmobius.loginserver.LoginController	Cached 10 KeyPairs for RSA communication.
+2026.03.21 23:32:22,124	INFO	3	org.l2jmobius.loginserver.LoginController	Stored 20 keys for Blowfish communication.
+2026.03.21 23:32:22,312	INFO	3	org.l2jmobius.loginserver.GameServerTable	Loaded 127 server names.
+2026.03.21 23:32:22,339	INFO	3	org.l2jmobius.loginserver.GameServerTable	Loaded 2 registered Game Servers.
+2026.03.21 23:32:22,398	INFO	3	org.l2jmobius.loginserver.GameServerTable	Cached 10 RSA keys for Game Server communication.
+2026.03.21 23:32:22,403	INFO	3	org.l2jmobius.loginserver.LoginServer	Loaded 2 IP Bans.
+2026.03.21 23:32:22,407	INFO	3	org.l2jmobius.loginserver.LoginServer	Listening for GameServers on 127.0.0.1:9014
+2026.03.21 23:32:22,422	INFO	3	org.l2jmobius.loginserver.LoginServer	LoginServer: is now listening on: 0.0.0.0:2106
+2026.03.21 23:32:54,672	INFO	52	org.l2jmobius.loginserver.GameServerThread	Updated Gameserver [2] Sieghardt IP's:
+2026.03.21 23:32:54,673	INFO	52	org.l2jmobius.loginserver.GameServerThread	192.168.0.102/192.168.0.0/24
+2026.03.21 23:32:54,674	INFO	52	org.l2jmobius.loginserver.GameServerThread	172.27.176.1/172.27.176.0/20
+2026.03.21 23:32:54,674	INFO	52	org.l2jmobius.loginserver.GameServerThread	127.0.0.1/127.0.0.0/8
+2026.03.21 23:32:54,674	INFO	52	org.l2jmobius.loginserver.GameServerThread	115.73.17.225/0.0.0.0/0

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GM Shop: Quest and Clan Items -->
+<list applyTaxes="false" maintainEnchantment="false" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<!-- ==================== CLAN ITEMS ==================== -->
+	<item>
+		<ingredient count="100000" id="57" />
+		<!-- Proof of Blood (Clan Level 2) -->
+		<production count="1" id="1419" />
+	</item>
+	<item>
+		<ingredient count="200000" id="57" />
+		<!-- Proof of Valor (Clan Level 3) -->
+		<production count="1" id="1420" />
+	</item>
+	<item>
+		<ingredient count="400000" id="57" />
+		<!-- Proof of Honor (Clan Level 4) -->
+		<production count="1" id="1421" />
+	</item>
+	<item>
+		<ingredient count="600000" id="57" />
+		<!-- Proof of War (Clan Level 5) -->
+		<production count="1" id="1422" />
+	</item>
+	<item>
+		<ingredient count="1000000" id="57" />
+		<!-- Proof of Supreme -->
+		<production count="1" id="3870" />
+	</item>
+	<!-- ==================== CLAN CERTIFICATION ==================== -->
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Blood Oath -->
+		<production count="1" id="3872" />
+	</item>
+	<item>
+		<ingredient count="250000" id="57" />
+		<!-- Seals of Punishment -->
+		<production count="1" id="8190" />
+	</item>
+	<!-- ==================== ACADEMY ==================== -->
+	<item>
+		<ingredient count="200000" id="57" />
+		<!-- Academy Circlet -->
+		<production count="1" id="8748" />
+	</item>
+	<!-- ==================== QUEST ITEMS ==================== -->
+	<item>
+		<ingredient count="10000" id="57" />
+		<!-- Mark of Traveler -->
+		<production count="1" id="1665" />
+	</item>
+	<item>
+		<ingredient count="50000" id="57" />
+		<!-- Mark of Duty -->
+		<production count="1" id="1666" />
+	</item>
+	<item>
+		<ingredient count="100000" id="57" />
+		<!-- Mark of Pilgrims -->
+		<production count="1" id="1667" />
+	</item>
+	<item>
+		<ingredient count="150000" id="57" />
+		<!-- Mark of Challenger -->
+		<production count="1" id="1668" />
+	</item>
+	<item>
+		<ingredient count="200000" id="57" />
+		<!-- Mark of Fate -->
+		<production count="1" id="1669" />
+	</item>
+	<item>
+		<ingredient count="250000" id="57" />
+		<!-- Mark of Aspiration -->
+		<production count="1" id="1670" />
+	</item>
+	<item>
+		<ingredient count="300000" id="57" />
+		<!-- Mark of Seeker -->
+		<production count="1" id="1671" />
+	</item>
+	<item>
+		<ingredient count="350000" id="57" />
+		<!-- Mark of Searcher -->
+		<production count="1" id="1672" />
+	</item>
+	<item>
+		<ingredient count="400000" id="57" />
+		<!-- Mark of Veteran -->
+		<production count="1" id="1673" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Sagittarius -->
+		<production count="1" id="1674" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Duelist -->
+		<production count="1" id="1675" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Warspirit -->
+		<production count="1" id="1676" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Scholar -->
+		<production count="1" id="1677" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Life -->
+		<production count="1" id="1678" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Gust -->
+		<production count="1" id="1679" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Summoner -->
+		<production count="1" id="1680" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Witchcraft -->
+		<production count="1" id="1681" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Divine -->
+		<production count="1" id="1682" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Trust -->
+		<production count="1" id="1683" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Bravery -->
+		<production count="1" id="1684" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Champion -->
+		<production count="1" id="1685" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Mark of Erie -->
+		<production count="1" id="1686" />
+	</item>
+</list>

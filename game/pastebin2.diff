@@ -1,0 +1,1630 @@
+﻿diff --git a/.idea/.gitignore b/.idea/.gitignore
+new file mode 100644
+index 00000000..26d33521
+--- /dev/null
++++ b/.idea/.gitignore
+@@ -0,0 +1,3 @@
++# Default ignored files
++/shelf/
++/workspace.xml
+diff --git a/.idea/ant.xml b/.idea/ant.xml
+new file mode 100644
+index 00000000..a2a47698
+--- /dev/null
++++ b/.idea/ant.xml
+@@ -0,0 +1,6 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<project version="4">
++  <component name="AntConfiguration">
++    <buildFile url="file://$PROJECT_DIR$/build.xml" />
++  </component>
++</project>
+\ No newline at end of file
+diff --git a/.idea/libraries/libs.xml b/.idea/libraries/libs.xml
+new file mode 100644
+index 00000000..3b0b0899
+--- /dev/null
++++ b/.idea/libraries/libs.xml
+@@ -0,0 +1,16 @@
++<component name="libraryTable">
++  <library name="libs">
++    <CLASSES>
++      <root url="jar://$PROJECT_DIR$/dist/libs/mysql-connector-j-9.2.0.jar!/" />
++      <root url="jar://$PROJECT_DIR$/dist/libs/slf4j-api-2.0.16-sources.jar!/" />
++      <root url="jar://$PROJECT_DIR$/dist/libs/slf4j-api-2.0.16.jar!/" />
++      <root url="jar://$PROJECT_DIR$/dist/libs/slf4j-simple-2.0.16.jar!/" />
++      <root url="jar://$PROJECT_DIR$/dist/libs/HikariCP-6.2.1.jar!/" />
++      <root url="jar://$PROJECT_DIR$/dist/libs/HikariCP-6.2.1-sources.jar!/" />
++      <root url="jar://$PROJECT_DIR$/dist/libs/mysql-connector-j-9.2.0-sources.jar!/" />
++      <root url="jar://$PROJECT_DIR$/dist/libs/slf4j-simple-2.0.16-sources.jar!/" />
++    </CLASSES>
++    <JAVADOC />
++    <SOURCES />
++  </library>
++</component>
+\ No newline at end of file
+diff --git a/.idea/misc.xml b/.idea/misc.xml
+new file mode 100644
+index 00000000..b94a2b3e
+--- /dev/null
++++ b/.idea/misc.xml
+@@ -0,0 +1,6 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<project version="4">
++  <component name="ProjectRootManager" version="2" languageLevel="JDK_X" default="true" project-jdk-name="liberica-24" project-jdk-type="JavaSDK">
++    <output url="file://$PROJECT_DIR$/out" />
++  </component>
++</project>
+\ No newline at end of file
+diff --git a/.idea/modules.xml b/.idea/modules.xml
+new file mode 100644
+index 00000000..aba9b3c8
+--- /dev/null
++++ b/.idea/modules.xml
+@@ -0,0 +1,9 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<project version="4">
++  <component name="ProjectModuleManager">
++    <modules>
++      <module fileurl="file://$PROJECT_DIR$/dist/dist.iml" filepath="$PROJECT_DIR$/dist/dist.iml" />
++      <module fileurl="file://$PROJECT_DIR$/l2hf.iml" filepath="$PROJECT_DIR$/l2hf.iml" />
++    </modules>
++  </component>
++</project>
+\ No newline at end of file
+diff --git a/.idea/uiDesigner.xml b/.idea/uiDesigner.xml
+new file mode 100644
+index 00000000..2b63946d
+--- /dev/null
++++ b/.idea/uiDesigner.xml
+@@ -0,0 +1,124 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<project version="4">
++  <component name="Palette2">
++    <group name="Swing">
++      <item class="com.intellij.uiDesigner.HSpacer" tooltip-text="Horizontal Spacer" icon="/com/intellij/uiDesigner/icons/hspacer.svg" removable="false" auto-create-binding="false" can-attach-label="false">
++        <default-constraints vsize-policy="1" hsize-policy="6" anchor="0" fill="1" />
++      </item>
++      <item class="com.intellij.uiDesigner.VSpacer" tooltip-text="Vertical Spacer" icon="/com/intellij/uiDesigner/icons/vspacer.svg" removable="false" auto-create-binding="false" can-attach-label="false">
++        <default-constraints vsize-policy="6" hsize-policy="1" anchor="0" fill="2" />
++      </item>
++      <item class="javax.swing.JPanel" icon="/com/intellij/uiDesigner/icons/panel.svg" removable="false" auto-create-binding="false" can-attach-label="false">
++        <default-constraints vsize-policy="3" hsize-policy="3" anchor="0" fill="3" />
++      </item>
++      <item class="javax.swing.JScrollPane" icon="/com/intellij/uiDesigner/icons/scrollPane.svg" removable="false" auto-create-binding="false" can-attach-label="true">
++        <default-constraints vsize-policy="7" hsize-policy="7" anchor="0" fill="3" />
++      </item>
++      <item class="javax.swing.JButton" icon="/com/intellij/uiDesigner/icons/button.svg" removable="false" auto-create-binding="true" can-attach-label="false">
++        <default-constraints vsize-policy="0" hsize-policy="3" anchor="0" fill="1" />
++        <initial-values>
++          <property name="text" value="Button" />
++        </initial-values>
++      </item>
++      <item class="javax.swing.JRadioButton" icon="/com/intellij/uiDesigner/icons/radioButton.svg" removable="false" auto-create-binding="true" can-attach-label="false">
++        <default-constraints vsize-policy="0" hsize-policy="3" anchor="8" fill="0" />
++        <initial-values>
++          <property name="text" value="RadioButton" />
++        </initial-values>
++      </item>
++      <item class="javax.swing.JCheckBox" icon="/com/intellij/uiDesigner/icons/checkBox.svg" removable="false" auto-create-binding="true" can-attach-label="false">
++        <default-constraints vsize-policy="0" hsize-policy="3" anchor="8" fill="0" />
++        <initial-values>
++          <property name="text" value="CheckBox" />
++        </initial-values>
++      </item>
++      <item class="javax.swing.JLabel" icon="/com/intellij/uiDesigner/icons/label.svg" removable="false" auto-create-binding="false" can-attach-label="false">
++        <default-constraints vsize-policy="0" hsize-policy="0" anchor="8" fill="0" />
++        <initial-values>
++          <property name="text" value="Label" />
++        </initial-values>
++      </item>
++      <item class="javax.swing.JTextField" icon="/com/intellij/uiDesigner/icons/textField.svg" removable="false" auto-create-binding="true" can-attach-label="true">
++        <default-constraints vsize-policy="0" hsize-policy="6" anchor="8" fill="1">
++          <preferred-size width="150" height="-1" />
++        </default-constraints>
++      </item>
++      <item class="javax.swing.JPasswordField" icon="/com/intellij/uiDesigner/icons/passwordField.svg" removable="false" auto-create-binding="true" can-attach-label="true">
++        <default-constraints vsize-policy="0" hsize-policy="6" anchor="8" fill="1">
++          <preferred-size width="150" height="-1" />
++        </default-constraints>
++      </item>
++      <item class="javax.swing.JFormattedTextField" icon="/com/intellij/uiDesigner/icons/formattedTextField.svg" removable="false" auto-create-binding="true" can-attach-label="true">
++        <default-constraints vsize-policy="0" hsize-policy="6" anchor="8" fill="1">
++          <preferred-size width="150" height="-1" />
++        </default-constraints>
++      </item>
++      <item class="javax.swing.JTextArea" icon="/com/intellij/uiDesigner/icons/textArea.svg" removable="false" auto-create-binding="true" can-attach-label="true">
++        <default-constraints vsize-policy="6" hsize-policy="6" anchor="0" fill="3">
++          <preferred-size width="150" height="50" />
++        </default-constraints>
++      </item>
++      <item class="javax.swing.JTextPane" icon="/com/intellij/uiDesigner/icons/textPane.svg" removable="false" auto-create-binding="true" can-attach-label="true">
++        <default-constraints vsize-policy="6" hsize-policy="6" anchor="0" fill="3">
++          <preferred-size width="150" height="50" />
++        </default-constraints>
++      </item>
++      <item class="javax.swing.JEditorPane" icon="/com/intellij/uiDesigner/icons/editorPane.svg" removable="false" auto-create-binding="true" can-attach-label="true">
++        <default-constraints vsize-policy="6" hsize-policy="6" anchor="0" fill="3">
++          <preferred-size width="150" height="50" />
++        </default-constraints>
++      </item>
++      <item class="javax.swing.JComboBox" icon="/com/intellij/uiDesigner/icons/comboBox.svg" removable="false" auto-create-binding="true" can-attach-label="true">
++        <default-constraints vsize-policy="0" hsize-policy="2" anchor="8" fill="1" />
++      </item>
++      <item class="javax.swing.JTable" icon="/com/intellij/uiDesigner/icons/table.svg" removable="false" auto-create-binding="true" can-attach-label="false">
++        <default-constraints vsize-policy="6" hsize-policy="6" anchor="0" fill="3">
++          <preferred-size width="150" height="50" />
++        </default-constraints>
++      </item>
++      <item class="javax.swing.JList" icon="/com/intellij/uiDesigner/icons/list.svg" removable="false" auto-create-binding="true" can-attach-label="false">
++        <default-constraints vsize-policy="6" hsize-policy="2" anchor="0" fill="3">
++          <preferred-size width="150" height="50" />
++        </default-constraints>
++      </item>
++      <item class="javax.swing.JTree" icon="/com/intellij/uiDesigner/icons/tree.svg" removable="false" auto-create-binding="true" can-attach-label="false">
++        <default-constraints vsize-policy="6" hsize-policy="6" anchor="0" fill="3">
++          <preferred-size width="150" height="50" />
++        </default-constraints>
++      </item>
++      <item class="javax.swing.JTabbedPane" icon="/com/intellij/uiDesigner/icons/tabbedPane.svg" removable="false" auto-create-binding="true" can-attach-label="false">
++        <default-constraints vsize-policy="3" hsize-policy="3" anchor="0" fill="3">
++          <preferred-size width="200" height="200" />
++        </default-constraints>
++      </item>
++      <item class="javax.swing.JSplitPane" icon="/com/intellij/uiDesigner/icons/splitPane.svg" removable="false" auto-create-binding="false" can-attach-label="false">
++        <default-constraints vsize-policy="3" hsize-policy="3" anchor="0" fill="3">
++          <preferred-size width="200" height="200" />
++        </default-constraints>
++      </item>
++      <item class="javax.swing.JSpinner" icon="/com/intellij/uiDesigner/icons/spinner.svg" removable="false" auto-create-binding="true" can-attach-label="true">
++        <default-constraints vsize-policy="0" hsize-policy="6" anchor="8" fill="1" />
++      </item>
++      <item class="javax.swing.JSlider" icon="/com/intellij/uiDesigner/icons/slider.svg" removable="false" auto-create-binding="true" can-attach-label="false">
++        <default-constraints vsize-policy="0" hsize-policy="6" anchor="8" fill="1" />
++      </item>
++      <item class="javax.swing.JSeparator" icon="/com/intellij/uiDesigner/icons/separator.svg" removable="false" auto-create-binding="false" can-attach-label="false">
++        <default-constraints vsize-policy="6" hsize-policy="6" anchor="0" fill="3" />
++      </item>
++      <item class="javax.swing.JProgressBar" icon="/com/intellij/uiDesigner/icons/progressbar.svg" removable="false" auto-create-binding="true" can-attach-label="false">
++        <default-constraints vsize-policy="0" hsize-policy="6" anchor="0" fill="1" />
++      </item>
++      <item class="javax.swing.JToolBar" icon="/com/intellij/uiDesigner/icons/toolbar.svg" removable="false" auto-create-binding="false" can-attach-label="false">
++        <default-constraints vsize-policy="0" hsize-policy="6" anchor="0" fill="1">
++          <preferred-size width="-1" height="20" />
++        </default-constraints>
++      </item>
++      <item class="javax.swing.JToolBar$Separator" icon="/com/intellij/uiDesigner/icons/toolbarSeparator.svg" removable="false" auto-create-binding="false" can-attach-label="false">
++        <default-constraints vsize-policy="0" hsize-policy="0" anchor="0" fill="1" />
++      </item>
++      <item class="javax.swing.JScrollBar" icon="/com/intellij/uiDesigner/icons/scrollbar.svg" removable="false" auto-create-binding="true" can-attach-label="false">
++        <default-constraints vsize-policy="6" hsize-policy="0" anchor="0" fill="2" />
++      </item>
++    </group>
++  </component>
++</project>
+\ No newline at end of file
+diff --git a/dist/db_installer/sql/game/characters.sql b/dist/db_installer/sql/game/characters.sql
+index 19ff7335..81ef07be 100644
+--- a/dist/db_installer/sql/game/characters.sql
++++ b/dist/db_installer/sql/game/characters.sql
+@@ -33,6 +33,7 @@ CREATE TABLE IF NOT EXISTS `characters` (
+   `cancraft` TINYINT UNSIGNED DEFAULT NULL,
+   `title` VARCHAR(21) DEFAULT NULL,
+   `title_color` MEDIUMINT UNSIGNED NOT NULL DEFAULT 0xECF9A2,
++  `name_color` MEDIUMINT UNSIGNED NOT NULL DEFAULT 0xFFFFFF,
+   `accesslevel` MEDIUMINT DEFAULT 0,
+   `online` TINYINT UNSIGNED DEFAULT NULL,
+   `onlinetime` INT DEFAULT NULL,
+diff --git a/dist/game/config/Custom/CommunityBoard.ini b/dist/game/config/Custom/CommunityBoard.ini
+index 95bb894a..7a8f2ff0 100644
+--- a/dist/game/config/Custom/CommunityBoard.ini
++++ b/dist/game/config/Custom/CommunityBoard.ini
+@@ -4,7 +4,41 @@
+ 
+ # Enable Custom Community Board.
+ # Default: False
+-CustomCommunityBoard = False
++CustomCommunityBoard = True
++
++# Enables the Class Master feature through the Community Board.
++ClassMasterCommunityBoard = True
++
++# Item IDs used as currency for each class change stage (e.g., Adena, special items).
++ClassMasterCurrencyId = 57,4037;57,4037;57,4037
++
++# Amounts of each item required for class change per stage.
++ClassMasterPrince = 1000,10;2000,20;3000,40
++
++# Enables or disables the Top Players Ranking Board feature.
++EnableTopBoard = True
++
++# Enable the Subclass Board to activate this feature without completing quests, also set AltSubClassWithoutQuests = True in Character.ini
++EnableSubClassBoard = True
++
++# Item ID used to buy the subclass
++SubClassBuyItemId = 57
++
++# Number of items required to buy the subclass
++SubClassBuyItemCount = 1000000
++
++# Enable/Disable nickname/title color change service
++ColorChangeService = true
++
++ # Item ID used for payment
++ColorChangeItemId = 57
++
++# Amount of item required
++ColorChangeItemAmount = 1000
++
++ColorChangeColors = 00FF00,FF9900,000000,00FFFF,000080,87CEFA,98FF98,808080,FFFF00,FFC0CB
++
++ColorChangeColorNames = ╨ù╨╡╨╗╤æ╨╜╤ï╨╣,╨₧╤Ç╨░╨╜╨╢╨╡╨▓╤ï╨╣,╨º╤æ╤Ç╨╜╤ï╨╣,╨æ╨╕╤Ç╤Ä╨╖╨╛╨▓╤ï╨╣,╨ó╨╡╨╝╨╜╨╛-╤ü╨╕╨╜╨╕╨╣,╨ô╨╛╨╗╤â╨▒╨╛╨╣,╨£╤Å╤é╨╜╤ï╨╣,╨í╨╡╤Ç╤ï╨╣,╨û╤æ╨╗╤é╤ï╨╣,╨á╨╛╨╖╨╛╨▓╤ï╨╣
+ 
+ # Currency used by the Community Board (itemId).
+ # Default: 57 (Adena)
+@@ -28,7 +62,7 @@ CommunityEnableHeal = True
+ 
+ # Enable delevel.
+ # Default: False
+-CommunityEnableDelevel = False
++CommunityEnableDelevel = True
+ 
+ # Price for Teleports.
+ # Default: 0 (free)
+diff --git a/dist/game/data/html/CommunityBoard/Custom/navigation.html b/dist/game/data/html/CommunityBoard/Custom/navigation.html
+index eddcdace..7832fa44 100644
+--- a/dist/game/data/html/CommunityBoard/Custom/navigation.html
++++ b/dist/game/data/html/CommunityBoard/Custom/navigation.html
+@@ -23,4 +23,16 @@
+ <tr>
+ 	<td><button value="Premium" action="bypass _bbstop;premium/main.html" width=200 height=30 back="L2UI_CT1.OlympiadWnd_DF_Reward_Down" fore="L2UI_CT1.OlympiadWnd_DF_Reward"></td>
+ </tr>
++<tr>
++	<td><button value="Classmaster" action="bypass -h _bbsclassmaster" width=200 height=30 back="L2UI_CT1.OlympiadWnd_DF_Reward_Down" fore="L2UI_CT1.OlympiadWnd_DF_Reward"></td>
++</tr>
++<tr>
++	<td><button value="SubClassMaster" action="bypass _bbssubclassmaster" width=200 height=30 back="L2UI_CT1.OlympiadWnd_DF_Reward_Down" fore="L2UI_CT1.OlympiadWnd_DF_Reward"></td>
++</tr>
++<tr>
++	<td><button value="ColorChange" action="bypass _bbcolorchange" width=200 height=30 back="L2UI_CT1.OlympiadWnd_DF_Reward_Down" fore="L2UI_CT1.OlympiadWnd_DF_Reward"></td>
++</tr>
++<tr>
++	<td><button value="Top" action="bypass _bbstopboard" width=200 height=30 back="L2UI_CT1.OlympiadWnd_DF_Reward_Down" fore="L2UI_CT1.OlympiadWnd_DF_Reward"></td>
++</tr>
+ </table>
+\ No newline at end of file
+diff --git a/dist/game/data/scripts/handlers/communityboard/ClassMasterBoard.java b/dist/game/data/scripts/handlers/communityboard/ClassMasterBoard.java
+new file mode 100644
+index 00000000..354e8714
+--- /dev/null
++++ b/dist/game/data/scripts/handlers/communityboard/ClassMasterBoard.java
+@@ -0,0 +1,153 @@
++package handlers.communityboard;
++
++import java.util.List;
++
++import org.l2jmobius.Config;
++import org.l2jmobius.gameserver.data.xml.ClassListData;
++import org.l2jmobius.gameserver.data.xml.ItemData;
++import org.l2jmobius.gameserver.handler.CommunityBoardHandler;
++import org.l2jmobius.gameserver.handler.IParseBoardHandler;
++import org.l2jmobius.gameserver.model.actor.Player;
++import org.l2jmobius.gameserver.model.actor.enums.player.PlayerClass;
++import org.l2jmobius.gameserver.model.item.ItemTemplate;
++import org.l2jmobius.gameserver.model.item.enums.ItemProcessType;
++import org.l2jmobius.gameserver.network.SystemMessageId;
++import org.l2jmobius.gameserver.network.serverpackets.MagicSkillLaunched;
++import org.l2jmobius.gameserver.network.serverpackets.MagicSkillUse;
++
++/**
++ * @author Debug
++ */
++
++public class ClassMasterBoard implements IParseBoardHandler {
++    private static final String[] COMMANDS = { "_bbsclassmaster", "_bbsclassmaster;change_class" };
++
++    @Override
++    public String[] getCommunityBoardCommands() {
++        return COMMANDS;
++    }
++
++    private int getMinLevelForClassChange(int classLevel) {
++        switch (classLevel) {
++            case 0: return 20;
++            case 1: return 40;
++            case 2: return 76;
++            default: return Integer.MAX_VALUE;
++        }
++    }
++
++    @Override
++    public boolean parseCommunityBoardCommand(String command, Player player) {
++        if (command.equals("_bbsclassmaster")) {
++            String html = getClassManagerMenu(player);
++            CommunityBoardHandler.separateAndSend(html, player);
++            return true;
++        } else if (command.startsWith("_bbsclassmaster;change_class")) {
++            String[] params = command.split(";");
++            if (params.length > 3) {
++                int classId = Integer.parseInt(params[2]);
++                int itemId = Integer.parseInt(params[3]);
++
++                PlayerClass currentClass = PlayerClass.getPlayerClass(player.getPlayerClass().getId());
++                PlayerClass targetClass = PlayerClass.getPlayerClass(classId);
++
++                if (player.getClassIndex() != 0) {
++                    player.sendMessage("╨í╨╝╨╡╨╜╨░ ╨║╨╗╨░╤ü╤ü╨░ ╨┤╨╛╤ü╤é╤â╨┐╨╜╨░ ╤é╨╛╨╗╤î╨║╨╛ ╨┤╨╗╤Å ╨╛╤ü╨╜╨╛╨▓╨╜╨╛╨╣ ╨┐╤Ç╨╛╤ä╨╡╤ü╤ü╨╕╨╕.");
++                    return true;
++                }
++
++                if (!currentClass.getNextClasses().contains(targetClass)) {
++                    player.sendMessage("╨Æ╤ï╨▒╤Ç╨░╨╜╨╜╤ï╨╣ ╨║╨╗╨░╤ü╤ü ╨╜╨╡╨┤╨╛╨┐╤â╤ü╤é╨╕╨╝.");
++                    return true;
++                }
++
++                boolean paid = false;
++                List<Config.ItemPrice> prices = Config.CLASS_MASTER_PRICES.get(currentClass.level());
++                if (prices != null && !prices.isEmpty()) {
++                    for (Config.ItemPrice price : prices) {
++                        if (price.itemId == itemId) {
++                            if (player.getInventory().getInventoryItemCount(price.itemId, -1) >= price.amount) {
++                                player.getInventory().destroyItemByItemId(ItemProcessType.BUY, price.itemId, price.amount, player, null);
++                                ItemTemplate item = ItemData.getInstance().getTemplate(price.itemId);
++                                String itemName = (item != null) ? item.getName() : ("ID: " + price.itemId);
++                                player.sendMessage("╨í╨╝╨╡╨╜╨░ ╨┐╤Ç╨╛╤ä╨╡╤ü╤ü╨╕╨╕ ╨╛╨┐╨╗╨░╤ç╨╡╨╜╨░: " + price.amount + " " + itemName);
++                                paid = true;
++                            } else {
++                                player.sendMessage("╨¥╨╡╨┤╨╛╤ü╤é╨░╤é╨╛╤ç╨╜╨╛ ╨┐╤Ç╨╡╨┤╨╝╨╡╤é╨╛╨▓ ╨┤╨╗╤Å ╨╛╨┐╨╗╨░╤é╤ï ╨▓╤ï╨▒╤Ç╨░╨╜╨╜╨╛╨╣ ╨▓╨░╨╗╤Ä╤é╨╛╨╣.");
++                            }
++                            break;
++                        }
++                    }
++
++                    if (!paid) {
++                        return true;
++                    }
++                }
++
++                player.setBaseClass(classId);
++                player.setClassTemplate(classId);
++                player.broadcastUserInfo();
++                player.sendMessage("╨Ü╨╗╨░╤ü╤ü ╨╕╨╖╨╝╨╡╨╜╤æ╨╜ ╨╜╨░: " + ClassListData.getInstance().getClass(player.getPlayerClass()).getClassName());
++
++                player.sendPacket(SystemMessageId.CONGRATULATIONS_YOU_VE_COMPLETED_A_CLASS_TRANSFER);
++                player.broadcastPacket(new MagicSkillUse(player, 5103, 1, 0, 0));
++                player.broadcastPacket(new MagicSkillLaunched(player, 5103, 1));
++                player.broadcastSocialAction(3);
++
++                if (targetClass.getNextClasses().isEmpty()) {
++                    player.sendMessage("╨æ╨╛╨╗╤î╤ê╨╡ ╨╜╨╡╤é ╨┤╨╛╤ü╤é╤â╨┐╨╜╤ï╤à ╨┐╤Ç╨╛╤ä╨╡╤ü╤ü╨╕╨╣.");
++                }
++
++                String html = getClassManagerMenu(player);
++                CommunityBoardHandler.separateAndSend(html, player);
++            }
++            return true;
++        }
++        return false;
++    }
++
++    public String getClassManagerMenu(Player player) {
++        StringBuilder htm = new StringBuilder();
++        PlayerClass currentClass = PlayerClass.getPlayerClass(player.getPlayerClass().getId());
++
++        htm.append("<html noscrollbar><body><center><br><br>");
++        htm.append("<font name=\"hs12\" color=\"CDB67F\">╨Ü╨╗╨░╤ü╤ü ╨£╨░╤ü╤é╨╡╤Ç</font><br><br>");
++
++        if (!Config.CLASS_MASTER_BOARD) {
++            htm.append("<font color=\"FF5555\">╨Ü╨╗╨░╤ü╤ü ╨╝╨░╤ü╤é╨╡╤Ç ╨╛╤é╨║╨╗╤Ä╤ç╨╡╨╜!</font>");
++        } else {
++            int playerLevel = player.getLevel();
++            int minLevel = getMinLevelForClassChange(currentClass.level());
++
++            if (currentClass.getNextClasses().isEmpty()) {
++                htm.append("<font color=\"AAAAAA\">╨Æ╤ï ╤â╨╢╨╡ ╨┤╨╛╤ü╤é╨╕╨│╨╗╨╕ ╨╝╨░╨║╤ü╨╕╨╝╨░╨╗╤î╨╜╨╛╨╣ ╨┐╤Ç╨╛╤ä╨╡╤ü╤ü╨╕╨╕.</font>");
++            } else if (playerLevel >= minLevel) {
++                List<Config.ItemPrice> prices = Config.CLASS_MASTER_PRICES.get(currentClass.level());
++
++                if (prices != null && !prices.isEmpty()) {
++                    for (PlayerClass nextClass : currentClass.getNextClasses()) {
++                        for (Config.ItemPrice price : prices) {
++                            ItemTemplate item = ItemData.getInstance().getTemplate(price.itemId);
++                            String itemName = (item != null) ? item.getName() : "ID: " + price.itemId;
++                            String icon = (item != null && item.getIcon() != null) ? item.getIcon() : "icon.etc_question_mark_i00";
++
++                            htm.append(String.format(
++                                    "<table><tr><td><img src=\"%s\" width=32 height=32></td>" +
++                                            "<td><button value=\"%s ╨╖╨░ %d %s\" action=\"bypass -h _bbsclassmaster;change_class;%d;%d\" width=200 height=32 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\"></td></tr></table><br>",
++                                    icon, nextClass.name(), price.amount, itemName, nextClass.getId(), price.itemId
++                            ));
++                        }
++                    }
++                }
++            } else {
++                htm.append("<font color=\"AAAAAA\">╨ƒ╨╛╨▓╤ï╤ü╤î╤é╨╡ ╤â╤Ç╨╛╨▓╨╡╨╜╤î ╨┤╨╛ <font color=\"CDB67F\">")
++                        .append(minLevel)
++                        .append("</font>, ╤ç╤é╨╛╨▒╤ï ╤ü╨╝╨╡╨╜╨╕╤é╤î ╨║╨╗╨░╤ü╤ü.</font>");
++            }
++        }
++
++        htm.append("<br><button value=\"╨¥╨░╨╖╨░╨┤\" action=\"bypass -h _bbshome\" width=150 height=30 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\" />");
++        htm.append("</center></body></html>");
++        return htm.toString();
++    }
++}
+diff --git a/dist/game/data/scripts/handlers/communityboard/ColorChangeBoard.java b/dist/game/data/scripts/handlers/communityboard/ColorChangeBoard.java
+new file mode 100644
+index 00000000..b82f94d5
+--- /dev/null
++++ b/dist/game/data/scripts/handlers/communityboard/ColorChangeBoard.java
+@@ -0,0 +1,196 @@
++package handlers.communityboard;
++
++import java.sql.Connection;
++import java.sql.PreparedStatement;
++
++import org.l2jmobius.Config;
++import org.l2jmobius.commons.database.DatabaseFactory;
++import org.l2jmobius.gameserver.data.xml.ItemData;
++import org.l2jmobius.gameserver.handler.CommunityBoardHandler;
++import org.l2jmobius.gameserver.handler.IParseBoardHandler;
++import org.l2jmobius.gameserver.model.actor.Player;
++import org.l2jmobius.gameserver.model.item.ItemTemplate;
++import org.l2jmobius.gameserver.model.item.enums.ItemProcessType;
++
++/**
++ * @author Debug
++ */
++
++public class ColorChangeBoard implements IParseBoardHandler
++{
++    private static final String[] COMMANDS = {
++            "_bbcolorchange",
++            "_bbcolorchange;nick",
++            "_bbcolorchange;title"
++    };
++
++    private static final String[] COLORS = Config.COLOR_CHANGE_COLORS;
++    private static final String[] COLOR_NAMES = Config.COLOR_CHANGE_COLOR_NAMES;
++
++    private static final int PAYMENT_ITEM_ID = Config.COLOR_CHANGE_ITEM_ID;
++    private static final long PAYMENT_AMOUNT = Config.COLOR_CHANGE_ITEM_AMOUNT;
++
++    @Override
++    public String[] getCommunityBoardCommands()
++    {
++        return COMMANDS;
++    }
++
++    @Override
++    public boolean parseCommunityBoardCommand(String command, Player player)
++    {
++
++        if (!Config.COLOR_CHANGE_SERVICE_ENABLED)
++        {
++            player.sendMessage("╨í╨╡╤Ç╨▓╨╕╤ü ╨╛╤é╨║╨╗╤Ä╤ç╨╡╨╜.");
++            return false;
++        }
++
++        if (command.equals("_bbcolorchange"))
++        {
++            CommunityBoardHandler.separateAndSend(getSelectionPage(), player);
++            return true;
++        }
++        else if (command.startsWith("_bbcolorchange;"))
++        {
++            String[] params = command.split(";");
++            if (params.length < 3)
++            {
++                return false;
++            }
++
++            String type = params[1]; // nick ╨╕╨╗╨╕ title
++            String colorCode = params[2];
++
++            // ╨¥╨░╨╣╤é╨╕ ╤å╨▓╨╡╤é
++            int colorId = -1;
++            for (int i = 0; i < COLORS.length; i++)
++            {
++                if (COLORS[i].equalsIgnoreCase(colorCode))
++                {
++                    colorId = i;
++                    break;
++                }
++            }
++            if (colorId == -1)
++            {
++                player.sendMessage("╨ª╨▓╨╡╤é ╨╜╨╡ ╨╜╨░╨╣╨┤╨╡╨╜.");
++                return true;
++            }
++
++            changeColor(player, colorId, type.equals("nick"));
++            CommunityBoardHandler.separateAndSend(getSelectionPage(), player);
++            return true;
++        }
++        return false;
++    }
++
++    private String getSelectionPage()
++    {
++        StringBuilder sb = new StringBuilder();
++        sb.append("<html><body><center><br><br>");
++        sb.append("<font name=\"hs12\" color=\"CDB67F\">╨í╨╝╨╡╨╜╨░ ╤å╨▓╨╡╤é╨░ ╨╜╨╕╨║╨░ ╨╕ ╤é╨╕╤é╤â╨╗╨░</font><br><br>");
++        sb.append("<scrollbar height=300 width=600>");
++        sb.append("<table border=\"0\" cellspacing=\"0\" cellpadding=\"5\" bgcolor=\"2E2E2E\" width=\"600\" style=\"border:1px solid #CDB67F;\">");
++        sb.append("<tr>");
++        sb.append("<td width=\"30\" align=\"center\"><font color=\"LEVEL\">Γäû</font></td>");
++        sb.append("<td width=\"120\" align=\"center\"><font color=\"LEVEL\">╨ª╨▓╨╡╤é</font></td>");
++        sb.append("<td width=\"120\" align=\"center\"><font color=\"LEVEL\">╨¥╨╕╨║</font></td>");
++        sb.append("<td width=\"120\" align=\"center\"><font color=\"LEVEL\">╨ó╨╕╤é╤â╨╗</font></td>");
++        sb.append("</tr>");
++
++        for (int i = 0; i < COLORS.length; i++)
++        {
++            String color = COLORS[i];
++            String name = COLOR_NAMES[i];
++
++            sb.append("<tr>");
++            sb.append("<td align=\"center\">").append(i + 1).append("</td>");
++            sb.append("<td align=\"center\"><font color=#").append(color).append(">").append(name).append("</font></td>");
++            sb.append("<td align=\"center\">");
++            sb.append("<button value=\"╨Æ╤ï╨▒╤Ç╨░╤é╤î\" action=\"bypass _bbcolorchange;nick;").append(color).append("\" ");
++            sb.append("width=80 height=22 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\" />");
++            sb.append("</td>");
++            sb.append("<td align=\"center\">");
++            sb.append("<button value=\"╨Æ╤ï╨▒╤Ç╨░╤é╤î\" action=\"bypass _bbcolorchange;title;").append(color).append("\" ");
++            sb.append("width=80 height=22 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\" />");
++            sb.append("</td>");
++            sb.append("</tr>");
++        }
++
++        sb.append("</table>");
++        sb.append("</scrollbar><br>");
++
++        ItemTemplate item = ItemData.getInstance().getTemplate(PAYMENT_ITEM_ID);
++        String itemName = (item != null) ? item.getName() : "ID: " + PAYMENT_ITEM_ID;
++        String formattedAmount = String.format("%,d", PAYMENT_AMOUNT).replace(',', ' ');
++        String icon = (item != null && item.getIcon() != null) ? item.getIcon() : "icon.etc_adena_i00";
++
++        sb.append(String.format(
++                "<img src=\"%s\" width=32 height=32> <font color=\"CDB67F\">╨í╤é╨╛╨╕╨╝╨╛╤ü╤é╤î ╨╕╨╖╨╝╨╡╨╜╨╡╨╜╨╕╤Å: %s %s</font><br><br>",
++                icon, formattedAmount, itemName
++        ));
++        sb.append("<button value=\"╨¥╨░╨╖╨░╨┤\" action=\"bypass _bbshome\" width=180 height=30 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\" />");
++        sb.append("</center></body></html>");
++        return sb.toString();
++    }
++
++    private int rgbToBgr(String hexColor)
++    {
++        int r = Integer.parseInt(hexColor.substring(0, 2), 16);
++        int g = Integer.parseInt(hexColor.substring(2, 4), 16);
++        int b = Integer.parseInt(hexColor.substring(4, 6), 16);
++        return (b << 16) | (g << 8) | r;
++    }
++
++    private void changeColor(final Player player, final int colorId, final boolean isName)
++    {
++        if (colorId < 0 || colorId >= COLORS.length)
++        {
++            player.sendMessage("╨ª╨▓╨╡╤é ╨╜╨╡ ╨╜╨░╨╣╨┤╨╡╨╜.");
++            return;
++        }
++
++        if (!player.destroyItemByItemId(ItemProcessType.BUY, PAYMENT_ITEM_ID, PAYMENT_AMOUNT, player, true))
++        {
++            player.sendMessage("╨¥╨╡╨┤╨╛╤ü╤é╨░╤é╨╛╤ç╨╜╨╛ ╨░╨┤╨╡╨╜╤ï ╨┤╨╗╤Å ╤ü╨╝╨╡╨╜╤ï ╤å╨▓╨╡╤é╨░.");
++            return;
++        }
++
++        final int colorValue = rgbToBgr(COLORS[colorId]);
++
++        if (isName)
++        {
++            player.getAppearance().setNameColor(colorValue);
++            player.sendMessage("╨Æ╤ï ╤â╤ü╨┐╨╡╤ê╨╜╨╛ ╤ü╨╝╨╡╨╜╨╕╨╗╨╕ ╤å╨▓╨╡╤é ╨╜╨╕╨║╨░.");
++            updateColorInDB(player.getObjectId(), colorValue, true);
++        }
++        else
++        {
++            player.getAppearance().setTitleColor(colorValue);
++            player.sendMessage("╨Æ╤ï ╤â╤ü╨┐╨╡╤ê╨╜╨╛ ╤ü╨╝╨╡╨╜╨╕╨╗╨╕ ╤å╨▓╨╡╤é ╤é╨╕╤é╤â╨╗╨░.");
++            updateColorInDB(player.getObjectId(), colorValue, false);
++        }
++
++        player.broadcastUserInfo();
++    }
++
++    private void updateColorInDB(int objectId, int color, boolean isName)
++    {
++        String sql = isName
++                ? "UPDATE characters SET name_color=? WHERE charId=?"
++                : "UPDATE characters SET title_color=? WHERE charId=?";
++
++        try (Connection con = DatabaseFactory.getConnection();
++             PreparedStatement ps = con.prepareStatement(sql))
++        {
++            ps.setInt(1, color);
++            ps.setInt(2, objectId);
++            ps.executeUpdate();
++        }
++        catch (Exception e)
++        {
++            e.printStackTrace();
++        }
++    }
++}
+diff --git a/dist/game/data/scripts/handlers/communityboard/HomeBoard.java b/dist/game/data/scripts/handlers/communityboard/HomeBoard.java
+index 164a2283..4249a880 100644
+--- a/dist/game/data/scripts/handlers/communityboard/HomeBoard.java
++++ b/dist/game/data/scripts/handlers/communityboard/HomeBoard.java
+@@ -65,6 +65,10 @@ public class HomeBoard implements IParseBoardHandler
+ 	// SQL Queries
+ 	private static final String COUNT_FAVORITES = "SELECT COUNT(*) AS favorites FROM `bbs_favorites` WHERE `playerId`=?";
+ 	private static final String NAVIGATION_PATH = "data/html/CommunityBoard/Custom/navigation.html";
++	private final ClassMasterBoard classMasterBoard = new ClassMasterBoard();
++	private final TopBoard topBoard = new TopBoard();
++	private final SubClassMasterBoard subClassMasterBoard = new SubClassMasterBoard();
++	private final ColorChangeBoard colorChangeBoard = new ColorChangeBoard();
+ 	
+ 	private static final String[] COMMANDS =
+ 	{
+@@ -106,6 +110,10 @@ public class HomeBoard implements IParseBoardHandler
+ 		final List<String> commands = new ArrayList<>();
+ 		commands.addAll(Arrays.asList(COMMANDS));
+ 		commands.addAll(Arrays.asList(CUSTOM_COMMANDS));
++		commands.addAll(Arrays.asList(classMasterBoard.getCommunityBoardCommands()));
++		commands.addAll(Arrays.asList(topBoard.getCommunityBoardCommands()));
++		commands.addAll(Arrays.asList(subClassMasterBoard.getCommunityBoardCommands()));
++		commands.addAll(Arrays.asList(colorChangeBoard.getCommunityBoardCommands()));
+ 		return commands.stream().filter(Objects::nonNull).toArray(String[]::new);
+ 	}
+ 	
+@@ -145,6 +153,26 @@ public class HomeBoard implements IParseBoardHandler
+ 				returnHtml = returnHtml.replace("%clan_count%", Integer.toString(ClanTable.getInstance().getClanCount()));
+ 			}
+ 		}
++
++		if (command.startsWith("_bbsclassmaster"))
++		{
++			return classMasterBoard.parseCommunityBoardCommand(command, player);
++		}
++
++		if (command.startsWith("_bbstopboard"))
++		{
++			return topBoard.parseCommunityBoardCommand(command, player);
++		}
++
++		if (command.startsWith("_bbssubclassmaster"))
++		{
++			return subClassMasterBoard.parseCommunityBoardCommand(command, player);
++		}
++		if (command.startsWith("_bbcolorchange"))
++		{
++			return colorChangeBoard.parseCommunityBoardCommand(command, player);
++		}
++
+ 		else if (command.startsWith("_bbstop;"))
+ 		{
+ 			final String customPath = Config.CUSTOM_CB_ENABLED ? "Custom/" : "";
+@@ -347,7 +375,7 @@ public class HomeBoard implements IParseBoardHandler
+ 		}
+ 		return count;
+ 	}
+-	
++
+ 	/**
+ 	 * Gets the registered regions count for the given player.
+ 	 * @param player the player
+diff --git a/dist/game/data/scripts/handlers/communityboard/SubClassMasterBoard.java b/dist/game/data/scripts/handlers/communityboard/SubClassMasterBoard.java
+new file mode 100644
+index 00000000..035a5d83
+--- /dev/null
++++ b/dist/game/data/scripts/handlers/communityboard/SubClassMasterBoard.java
+@@ -0,0 +1,352 @@
++package handlers.communityboard;
++
++import java.sql.Connection;
++import java.sql.PreparedStatement;
++
++import org.l2jmobius.Config;
++import org.l2jmobius.commons.database.DatabaseFactory;
++import org.l2jmobius.gameserver.data.xml.ClassListData;
++import org.l2jmobius.gameserver.data.xml.ItemData;
++import org.l2jmobius.gameserver.handler.CommunityBoardHandler;
++import org.l2jmobius.gameserver.handler.IParseBoardHandler;
++import org.l2jmobius.gameserver.model.actor.Player;
++import org.l2jmobius.gameserver.model.actor.enums.creature.Race;
++import org.l2jmobius.gameserver.model.actor.enums.player.PlayerClass;
++import org.l2jmobius.gameserver.model.actor.holders.player.SubClassHolder;
++import org.l2jmobius.gameserver.data.xml.ExperienceData;
++import org.l2jmobius.gameserver.model.item.ItemTemplate;
++import org.l2jmobius.gameserver.model.item.enums.ItemProcessType;
++
++import java.util.*;
++import java.util.stream.Collectors;
++
++/**
++ * @author Debug
++ */
++
++public class SubClassMasterBoard implements IParseBoardHandler {
++    private static final java.util.logging.Logger LOGGER = java.util.logging.Logger.getLogger(SubClassMasterBoard.class.getName());
++    private static final String[] COMMANDS = {
++            "_bbssubclassmaster",
++            "_bbssubclassmaster;add_subclass",
++            "_bbssubclassmaster;change_to_base",
++            "_bbssubclassmaster;remove_subclass"
++    };
++
++    private static final int BASE_SUBCLASS_LEVEL = 40;
++    private static final int MAX_SUBCLASSES = 3;
++    private static final int MIN_PLAYER_LEVEL_FOR_SUBCLASS = 75;
++    private static final Set<PlayerClass> neverSubclassed = EnumSet.of(PlayerClass.OVERLORD, PlayerClass.WARSMITH);
++    private static final Set<PlayerClass> subclasseSet1 = EnumSet.of(PlayerClass.DARK_AVENGER, PlayerClass.PALADIN, PlayerClass.TEMPLE_KNIGHT, PlayerClass.SHILLIEN_KNIGHT);
++    private static final Set<PlayerClass> subclasseSet2 = EnumSet.of(PlayerClass.TREASURE_HUNTER, PlayerClass.ABYSS_WALKER, PlayerClass.PLAINS_WALKER);
++    private static final Set<PlayerClass> subclasseSet3 = EnumSet.of(PlayerClass.HAWKEYE, PlayerClass.SILVER_RANGER, PlayerClass.PHANTOM_RANGER);
++    private static final Set<PlayerClass> subclasseSet4 = EnumSet.of(PlayerClass.WARLOCK, PlayerClass.ELEMENTAL_SUMMONER, PlayerClass.PHANTOM_SUMMONER);
++    private static final Set<PlayerClass> subclasseSet5 = EnumSet.of(PlayerClass.SORCERER, PlayerClass.SPELLSINGER, PlayerClass.SPELLHOWLER);
++
++    private static final EnumMap<PlayerClass, Set<PlayerClass>> subclassSetMap = new EnumMap<>(PlayerClass.class);
++    private static final Set<PlayerClass> mainSubclassSet;
++
++    static {
++        final Set<PlayerClass> subclasses = Arrays.stream(PlayerClass.values())
++                .filter(pc -> pc.level() == 3)
++                .collect(Collectors.toSet());
++        subclasses.removeAll(neverSubclassed);
++        mainSubclassSet = Collections.unmodifiableSet(subclasses);
++        for (PlayerClass pc : subclasseSet1) subclassSetMap.put(pc, subclasseSet1);
++        for (PlayerClass pc : subclasseSet2) subclassSetMap.put(pc, subclasseSet2);
++        for (PlayerClass pc : subclasseSet3) subclassSetMap.put(pc, subclasseSet3);
++        for (PlayerClass pc : subclasseSet4) subclassSetMap.put(pc, subclasseSet4);
++        for (PlayerClass pc : subclasseSet5) subclassSetMap.put(pc, subclasseSet5);
++    }
++
++    @Override
++    public String[] getCommunityBoardCommands() {
++        return COMMANDS;
++    }
++
++    @Override
++    public boolean parseCommunityBoardCommand(String command, Player player) {
++        if (command.equals("_bbssubclassmaster")) {
++            String html = getMainPage(player);
++            CommunityBoardHandler.separateAndSend(html, player);
++            return true;
++        } else if (command.startsWith("_bbssubclassmaster;add_subclass")) {
++            String[] params = command.split(";");
++            if (params.length == 3) {
++                try {
++                    int classId = Integer.parseInt(params[2]);
++                    PlayerClass newClass = PlayerClass.getPlayerClass(classId);
++                    PlayerClass baseClass = PlayerClass.getPlayerClass(player.getBaseClass());
++
++                    if (player.getLevel() < MIN_PLAYER_LEVEL_FOR_SUBCLASS) {
++                        player.sendMessage("╨Æ╤ï ╨┤╨╛╨╗╨╢╨╜╤ï ╨▒╤ï╤é╤î ╨╜╨╡ ╨╜╨╕╨╢╨╡ " + MIN_PLAYER_LEVEL_FOR_SUBCLASS + " ╤â╤Ç╨╛╨▓╨╜╤Å ╨┤╨╗╤Å ╨┤╨╛╨▒╨░╨▓╨╗╨╡╨╜╨╕╤Å ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü╨░.");
++                        return true;
++                    }
++
++                    if (player.getSubClasses().size() >= MAX_SUBCLASSES) {
++                        player.sendMessage("╨Æ╤ï ╤â╨╢╨╡ ╨┤╨╛╤ü╤é╨╕╨│╨╗╨╕ ╨╗╨╕╨╝╨╕╤é╨░ ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü╨╛╨▓.");
++                        return true;
++                    }
++
++                    if (player.getBaseClass() == classId) {
++                        player.sendMessage("╨¡╤é╨╛╤é ╨║╨╗╨░╤ü╤ü ╤Å╨▓╨╗╤Å╨╡╤é╤ü╤Å ╨▓╨░╤ê╨╕╨╝ ╨▒╨░╨╖╨╛╨▓╤ï╨╝ ╨╕ ╨╜╨╡ ╨╝╨╛╨╢╨╡╤é ╨▒╤ï╤é╤î ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü╨╛╨╝.");
++                        return true;
++                    }
++
++                    if (player.getSubClasses().containsKey(classId)) {
++                        player.sendMessage("╨¡╤é╨╛╤é ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü ╤â╨╢╨╡ ╨┤╨╛╨▒╨░╨▓╨╗╨╡╨╜.");
++                        return true;
++                    }
++
++                    if (newClass.level() != 3) {
++                        player.sendMessage("╨£╨╛╨╢╨╜╨╛ ╨▓╤ï╨▒╤Ç╨░╤é╤î ╤é╨╛╨╗╤î╨║╨╛ ╨║╨╗╨░╤ü╤ü 3-╨│╨╛ ╤â╤Ç╨╛╨▓╨╜╤Å ╨▓ ╨║╨░╤ç╨╡╤ü╤é╨▓╨╡ ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü╨░.");
++                        return true;
++                    }
++
++                    if (!validateClassId(baseClass, newClass)) {
++                        player.sendMessage("╨Æ╤ï ╨╜╨╡ ╨╝╨╛╨╢╨╡╤é╨╡ ╨▓╤ï╨▒╤Ç╨░╤é╤î ╤ì╤é╨╛╤é ╨║╨╗╨░╤ü╤ü ╨▓ ╨║╨░╤ç╨╡╤ü╤é╨▓╨╡ ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü╨░.");
++                        return true;
++                    }
++
++
++                    ItemTemplate item = ItemData.getInstance().getTemplate(Config.SUBCLASS_BUY_ITEM_ID);
++                    String itemName = (item != null) ? item.getName() : ("ID: " + Config.SUBCLASS_BUY_ITEM_ID);
++
++
++                    if (player.getInventory().getInventoryItemCount(Config.SUBCLASS_BUY_ITEM_ID, -1) < Config.SUBCLASS_BUY_ITEM_COUNT) {
++                        player.sendMessage("╨ö╨╗╤Å ╨┤╨╛╨▒╨░╨▓╨╗╨╡╨╜╨╕╤Å ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü╨░ ╤é╤Ç╨╡╨▒╤â╨╡╤é╤ü╤Å " + Config.SUBCLASS_BUY_ITEM_COUNT + " " + itemName);
++                        return true;
++                    }
++
++
++                    player.getInventory().destroyItemByItemId(ItemProcessType.BUY, Config.SUBCLASS_BUY_ITEM_ID, Config.SUBCLASS_BUY_ITEM_COUNT, player, null);
++                    player.sendMessage("╨í╨░╨▒╨║╨╗╨░╤ü╤ü ╨╛╨┐╨╗╨░╤ç╨╡╨╜: " + Config.SUBCLASS_BUY_ITEM_COUNT + " " + itemName);
++
++                    SubClassHolder sub = new SubClassHolder(classId, player.getTotalSubClasses() + 1);
++                    sub.setLevel((byte) BASE_SUBCLASS_LEVEL);
++                    sub.setExp(ExperienceData.getInstance().getExpForLevel(BASE_SUBCLASS_LEVEL));
++                    sub.setSp(0);
++                    player.getSubClasses().put(sub.getClassIndex(), sub);
++                    try (Connection con = DatabaseFactory.getConnection();
++                         PreparedStatement ps = con.prepareStatement("INSERT INTO character_subclasses (charId, class_id, exp, sp, level, class_index) VALUES (?, ?, ?, ?, ?, ?)")) {
++                        ps.setInt(1, player.getObjectId());
++                        ps.setInt(2, classId);
++                        ps.setLong(3, sub.getExp());
++                        ps.setLong(4, sub.getSp());
++                        ps.setInt(5, sub.getLevel());
++                        ps.setInt(6, sub.getClassIndex());
++                        ps.executeUpdate();
++                    } catch (Exception e) {
++                        LOGGER.warning("╨₧╤ê╨╕╨▒╨║╨░ ╨┐╤Ç╨╕ ╤ü╨╛╤à╤Ç╨░╨╜╨╡╨╜╨╕╨╕ ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü╨░ ╨┤╨╗╤Å " + player.getName() + ": " + e.getMessage());
++                    }
++                    player.setActiveClass(sub.getClassIndex());
++                    player.broadcastUserInfo();
++                    player.sendMessage("╨í╨░╨▒╨║╨╗╨░╤ü╤ü " + ClassListData.getInstance().getClass(newClass).getClassName() + " ╤â╤ü╨┐╨╡╤ê╨╜╨╛ ╨┤╨╛╨▒╨░╨▓╨╗╨╡╨╜.");
++                    String html = getMainPage(player);
++                    CommunityBoardHandler.separateAndSend(html, player);
++                    return true;
++
++                } catch (NumberFormatException e) {
++                    player.sendMessage("╨₧╤ê╨╕╨▒╨║╨░ ╨▓ ╨┐╨░╤Ç╨░╨╝╨╡╤é╤Ç╨░╤à ╨║╨╛╨╝╨░╨╜╨┤╤ï.");
++                }
++            }
++        }
++
++        else if (command.startsWith("_bbssubclassmaster;remove_subclass")) {
++            String[] params = command.split(";");
++            if (params.length == 3) {
++                try {
++                    int classIndex = Integer.parseInt(params[2]);
++
++                    if (classIndex == 0) {
++                        player.sendMessage("╨¥╨╡╨╗╤î╨╖╤Å ╤â╨┤╨░╨╗╨╕╤é╤î ╨╛╤ü╨╜╨╛╨▓╨╜╨╛╨╣ ╨║╨╗╨░╤ü╤ü.");
++                        return true;
++                    }
++
++                    if (!player.getSubClasses().containsKey(classIndex)) {
++                        player.sendMessage("╨í╨░╨▒╨║╨╗╨░╤ü╤ü ╨╜╨╡ ╨╜╨░╨╣╨┤╨╡╨╜.");
++                        return true;
++                    }
++
++                    if (player.getActiveClass() == classIndex) {
++                        player.setActiveClass(0);
++                        player.sendMessage("╨Æ╤ï ╨▓╨╡╤Ç╨╜╤â╨╗╨╕╤ü╤î ╨╜╨░ ╨╛╤ü╨╜╨╛╨▓╨╜╨╛╨╣ ╨║╨╗╨░╤ü╤ü, ╤é╨░╨║ ╨║╨░╨║ ╤â╨┤╨░╨╗╤Å╨╡╨╝╤ï╨╣ ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü ╨▒╤ï╨╗ ╨░╨║╤é╨╕╨▓╨╡╨╜.");
++                    }
++
++                    player.getSubClasses().remove(classIndex);
++
++                    try (Connection con = DatabaseFactory.getConnection();
++                         PreparedStatement ps = con.prepareStatement("DELETE FROM character_subclasses WHERE charId = ? AND class_index = ?")) {
++                        ps.setInt(1, player.getObjectId());
++                        ps.setInt(2, classIndex);
++                        ps.executeUpdate();
++                    } catch (Exception e) {
++                        LOGGER.warning("╨₧╤ê╨╕╨▒╨║╨░ ╨┐╤Ç╨╕ ╤â╨┤╨░╨╗╨╡╨╜╨╕╨╕ ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü╨░ ╤â " + player.getName() + ": " + e.getMessage());
++                    }
++
++                    player.broadcastUserInfo();
++                    player.sendMessage("╨í╨░╨▒╨║╨╗╨░╤ü╤ü ╤â╤ü╨┐╨╡╤ê╨╜╨╛ ╤â╨┤╨░╨╗╤æ╨╜.");
++
++                    String html = getMainPage(player);
++                    CommunityBoardHandler.separateAndSend(html, player);
++                    return true;
++
++                } catch (NumberFormatException e) {
++                    player.sendMessage("╨₧╤ê╨╕╨▒╨║╨░ ╨▓ ╨┐╨░╤Ç╨░╨╝╨╡╤é╤Ç╨░╤à ╨║╨╛╨╝╨░╨╜╨┤╤ï.");
++                }
++            }
++        }
++
++        else if (command.equals("_bbssubclassmaster;change_to_base")) {
++            if (player.getClassIndex() == 0) {
++                player.sendMessage("╨Æ╤ï ╤â╨╢╨╡ ╨╜╨░ ╨╛╤ü╨╜╨╛╨▓╨╜╨╛╨╝ ╨║╨╗╨░╤ü╤ü╨╡.");
++            } else {
++                player.setActiveClass(0); // ╨┐╨╡╤Ç╨╡╨║╨╗╤Ä╤ç╨░╨╡╨╝ ╨╜╨░ ╨▒╨░╨╖╨╛╨▓╤ï╨╣ ╨║╨╗╨░╤ü╤ü ╤ü ╨╕╨╜╨┤╨╡╨║╤ü╨╛╨╝ 0
++                player.broadcastUserInfo();
++                player.sendMessage("╨Æ╤ï ╨▓╨╡╤Ç╨╜╤â╨╗╨╕╤ü╤î ╨╜╨░ ╨╛╤ü╨╜╨╛╨▓╨╜╨╛╨╣ ╨║╨╗╨░╤ü╤ü.");
++            }
++
++            String html = getMainPage(player);
++            CommunityBoardHandler.separateAndSend(html, player);
++            return true;
++        }
++        return false;
++    }
++
++    private String getMainPage(Player player) {
++        StringBuilder html = new StringBuilder();
++        PlayerClass baseClass = PlayerClass.getPlayerClass(player.getBaseClass());
++
++        html.append("<html><body><center>");
++        html.append("<br><br>");
++        html.append("<table border=\"0\" cellspacing=\"0\" cellpadding=\"0\" width=\"755\">");
++        html.append("<tr><td width=\"755\" align=\"center\" valign=\"top\">");
++        html.append("<font name=\"hs12\" color=\"CDB67F\">╨í╨░╨▒╨║╨╗╨░╤ü╤ü ╨£╨░╤ü╤é╨╡╤Ç</font>");
++        html.append("</td></tr></table>");
++        html.append("<br><br>");
++
++        if (!Config.SUBCLASS_MASTER_BOARD) {
++            html.append("<font color=\"FF5555\">╨í╨░╨▒╨║╨╗╨░╤ü╤ü ╨╝╨░╤ü╤é╨╡╤Ç ╨╛╤é╨║╨╗╤Ä╤ç╨╡╨╜!</font>");
++            html.append("</center></body></html>");
++            return html.toString();
++        }
++
++        if (player.getSubClasses().size() >= MAX_SUBCLASSES) {
++            html.append("<font color=\"AAAAAA\">╨Æ╤ï ╤â╨╢╨╡ ╨┤╨╛╨▒╨░╨▓╨╕╨╗╨╕ ╨╝╨░╨║╤ü╨╕╨╝╤â╨╝ ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü╨╛╨▓.</font><br>");
++        } else {
++            html.append("╨Æ╤ï╨▒╨╡╤Ç╨╕╤é╨╡ ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü ╨┤╨╗╤Å ╨┤╨╛╨▒╨░╨▓╨╗╨╡╨╜╨╕╤Å:<br><br>");
++            ItemTemplate item = ItemData.getInstance().getTemplate(Config.SUBCLASS_BUY_ITEM_ID);
++            String itemName = (item != null) ? item.getName() : ("ID: " + Config.SUBCLASS_BUY_ITEM_ID);
++            String itemIcon = (item != null) ? item.getIcon() : "icon.default_icon";
++
++            html.append("<table cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>");
++            html.append("<td><img src=\"").append(itemIcon).append("\" width=\"32\" height=\"32\" style=\"vertical-align: middle;\"></td>");
++            html.append("<td style=\"padding-left: 8px; vertical-align: middle; white-space: nowrap;\">");
++            html.append("&nbsp; ╨ó╤Ç╨╡╨▒╤â╨╡╤é╤ü╤Å: ").append(Config.SUBCLASS_BUY_ITEM_COUNT).append(" ").append(itemName);
++            html.append("</td>");
++            html.append("</tr></table><br><br>");
++
++            int colCount = 0;
++            html.append("<table border=\"0\" cellspacing=\"0\" cellpadding=\"2\" width=\"755\">");
++
++            for (PlayerClass possible : mainSubclassSet) {
++                if (player.getSubClasses().containsKey(possible.getId())) continue;
++                if (player.getBaseClass() == possible.getId()) continue;
++                if (player.getActiveClass() == possible.getId()) continue;
++                if (!validateClassId(baseClass, possible)) continue;
++
++                if (colCount % 4 == 0) {
++                    if (colCount != 0) html.append("</tr>");
++                    html.append("<tr>");
++                }
++
++                String className = ClassListData.getInstance().getClass(possible).getClassName();
++
++                html.append("<td fixwidth=\"180\" align=\"center\" valign=\"top\">");
++                html.append("<button value=\"").append(className)
++                        .append("\" action=\"bypass -h _bbssubclassmaster;add_subclass;")
++                        .append(possible.getId())
++                        .append("\" back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\" width=\"160\" height=\"28\" />");
++                html.append("</td>");
++
++                colCount++;
++            }
++
++            if (colCount > 0) html.append("</tr>");
++            html.append("</table>");
++        }
++
++        html.append("<br><br>");
++        html.append("<table border=\"0\" cellspacing=\"0\" cellpadding=\"2\" bgcolor=\"2E2E2E\" width=\"755\" style=\"border:1px solid #CDB67F;\">");
++        html.append("<tr><td align=\"center\"><font color=\"CDB67F\"><b>╨Æ╨░╤ê╨╕ ╤ü╨░╨▒╨║╨╗╨░╤ü╤ü╤ï (╨┤╨╗╤Å ╤â╨┤╨░╨╗╨╡╨╜╨╕╤Å):</b></font></td></tr>");
++        html.append("</table><br>");
++
++        html.append("<table border=\"0\" cellspacing=\"0\" cellpadding=\"2\" width=\"755\">");
++
++        for (SubClassHolder sub : player.getSubClasses().values()) {
++            PlayerClass pClass = PlayerClass.getPlayerClass(sub.getClassIndex());
++            String className = ClassListData.getInstance().getClass(pClass).getClassName();
++
++            html.append("<tr>");
++            html.append("<td fixwidth=\"600\" align=\"left\" valign=\"top\"><font color=\"FFFFFF\">")
++                    .append(className).append(" (╤â╤Ç╨╛╨▓╨╡╨╜╤î ").append(sub.getLevel()).append(")</font></td>");
++
++            if (sub.getClassIndex() != 0) {
++                html.append("<td fixwidth=\"150\" align=\"center\" valign=\"top\">");
++                html.append("<button value=\"╨ú╨┤╨░╨╗╨╕╤é╤î\" action=\"bypass -h _bbssubclassmaster;remove_subclass;")
++                        .append(sub.getClassIndex())
++                        .append("\" back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\" width=\"74\" height=\"25\" />");
++                html.append("</td>");
++            } else {
++                html.append("<td fixwidth=\"150\"></td>");
++            }
++
++            html.append("</tr>");
++        }
++
++        html.append("</table>");
++
++        html.append("<br>");
++        html.append("<table border=\"0\" cellspacing=\"0\" cellpadding=\"2\" width=\"755\">");
++        html.append("<tr><td align=\"center\">");
++        html.append("<button value=\"╨í╨╝╨╡╨╜╨╕╤é╤î ╨╜╨░ ╨╛╤ü╨╜╨╛╨▓╨╜╨╛╨╣ ╨║╨╗╨░╤ü╤ü\" action=\"bypass -h _bbssubclassmaster;change_to_base\" back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\" width=\"180\" height=\"30\" />");
++        html.append("</td></tr><tr><td align=\"center\">");
++        html.append("<button value=\"╨¥╨░╨╖╨░╨┤\" action=\"bypass -h _bbshome\" back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\" width=\"180\" height=\"30\" />");
++        html.append("</td></tr></table>");
++
++        html.append("</center></body></html>");
++        return html.toString();
++    }
++
++    private static boolean validateClassId(PlayerClass baseClass, PlayerClass newClass) {
++        if (baseClass == null || newClass == null || baseClass.getRace() == null || newClass.getRace() == null) {
++            return false;
++        }
++
++        if (neverSubclassed.contains(newClass)) {
++            return false;
++        }
++
++        Race baseRace = baseClass.getRace();
++        Race newRace = newClass.getRace();
++
++        if (baseRace == Race.KAMAEL && newRace != Race.KAMAEL) {
++            return false;
++        }
++        if (baseRace != Race.KAMAEL && newRace == Race.KAMAEL) {
++            return false;
++        }
++
++        if ((baseRace == Race.ELF && newRace == Race.DARK_ELF) || (baseRace == Race.DARK_ELF && newRace == Race.ELF)) {
++            return false;
++        }
++
++        Set<PlayerClass> baseGroup = subclassSetMap.get(baseClass);
++        Set<PlayerClass> newGroup = subclassSetMap.get(newClass);
++        if (baseGroup != null && baseGroup.equals(newGroup)) {
++            return false;
++        }
++
++        return mainSubclassSet.contains(newClass);
++    }
++}
+diff --git a/dist/game/data/scripts/handlers/communityboard/TopBoard.java b/dist/game/data/scripts/handlers/communityboard/TopBoard.java
+new file mode 100644
+index 00000000..b9af5438
+--- /dev/null
++++ b/dist/game/data/scripts/handlers/communityboard/TopBoard.java
+@@ -0,0 +1,228 @@
++package handlers.communityboard;
++
++import java.sql.Connection;
++import java.sql.PreparedStatement;
++import java.sql.ResultSet;
++
++import org.l2jmobius.Config;
++import org.l2jmobius.commons.database.DatabaseFactory;
++import org.l2jmobius.gameserver.data.xml.ClassListData;
++import org.l2jmobius.gameserver.handler.IParseBoardHandler;
++import org.l2jmobius.gameserver.handler.CommunityBoardHandler;
++import org.l2jmobius.gameserver.model.actor.Player;
++import org.l2jmobius.gameserver.model.actor.holders.player.ClassInfoHolder;
++
++/**
++ * @author Debug
++ */
++
++public class TopBoard implements IParseBoardHandler
++{
++    private static final String LOAD_PVP = "SELECT c.char_name, c.pvpkills, c.classid, cl.clan_name " + "FROM characters c LEFT JOIN clan_data cl ON c.clanid = cl.clan_id " + "WHERE c.accesslevel=0 ORDER BY c.pvpkills DESC LIMIT 25";
++    private static final String LOAD_PK = "SELECT c.char_name, c.pkkills, c.classid, cl.clan_name " + "FROM characters c LEFT JOIN clan_data cl ON c.clanid = cl.clan_id " + "WHERE c.accesslevel=0 ORDER BY c.pkkills DESC LIMIT 25";
++    private static final String LOAD_FAME = "SELECT c.char_name, c.fame, c.classid, cl.clan_name " + "FROM characters c LEFT JOIN clan_data cl ON c.clanid = cl.clan_id " + "WHERE c.accesslevel=0 ORDER BY c.fame DESC LIMIT 25";
++    private static final String LOAD_ONLINE = "SELECT c.char_name, c.online, c.classid, cl.clan_name " + "FROM characters c LEFT JOIN clan_data cl ON c.clanid = cl.clan_id " + "WHERE c.accesslevel=0 ORDER BY c.online DESC LIMIT 25";
++    private static final String LOAD_ADENA = "SELECT c.char_name, SUM(i.count) AS adena, c.classid, cl.clan_name " + "FROM characters c " + "JOIN items i ON c.charId = i.owner_id " + "LEFT JOIN clan_data cl ON c.clanid = cl.clan_id " + "WHERE c.accesslevel = 0 AND i.item_id = 57 " + "GROUP BY c.char_name, c.classid, cl.clan_name " + "ORDER BY adena DESC " + "LIMIT 25";
++    private static final String LOAD_CLANS = "SELECT clan_name, clan_level, ally_name, reputation_score " + "FROM clan_data ORDER BY clan_level DESC, reputation_score DESC LIMIT 25";
++
++    private static final String[] COMMANDS = {
++            "_bbstopboard",
++            "_bbstopboard;pvp",
++            "_bbstopboard;pk",
++            "_bbstopboard;fame",
++            "_bbstopboard;online",
++            "_bbstopboard;adena",
++            "_bbstopboard;clan"
++    };
++
++    @Override
++    public String[] getCommunityBoardCommands()
++    {
++        return COMMANDS;
++    }
++
++    @Override
++    public boolean parseCommunityBoardCommand(String command, Player player)
++    {
++
++        if (!Config.ENABLE_TOP_BOARD)
++        {
++            CommunityBoardHandler.separateAndSend("<html><body><center><br><br><font color=FF0000>╨ó╨╛╨┐ ╨╛╤é╨║╨╗╤Ä╤ç╤æ╨╜ ╨░╨┤╨╝╨╕╨╜╨╕╤ü╤é╤Ç╨░╤é╨╛╤Ç╨╛╨╝.</font></center></body></html>", player);
++            return false;
++        }
++
++        String type = "pvp";
++        if (command.contains(";"))
++        {
++            type = command.split(";")[1];
++        }
++
++        String html = buildTopHtml(type);
++        CommunityBoardHandler.separateAndSend(html, player);
++        return true;
++    }
++
++    private String buildTopHtml(String type)
++    {
++        String title;
++        String column;
++        String columnTitle;
++        String query;
++        boolean isAdena = false;
++
++        switch (type)
++        {
++            case "pk":
++                title = "Top 25 PK";
++                column = "pkkills";
++                columnTitle = "Kills";
++                query = LOAD_PK;
++                break;
++            case "fame":
++                title = "Top 25 Fame";
++                column = "Fame";
++                columnTitle = "Fame";
++                query = LOAD_FAME;
++                break;
++            case "online":
++                title = "Top 25 Online";
++                column = "Online";
++                columnTitle = "Status";
++                query = LOAD_ONLINE;
++                break;
++            case "adena":
++                title = "Top 25 Riche";
++                column = "adena";
++                columnTitle = "Adena";
++                query = LOAD_ADENA;
++                isAdena = true;
++                break;
++            case "clan":
++                title = "Top 25 Clans";
++                column = "clan_level";
++                columnTitle = "╨ú╤Ç╨╛╨▓╨╡╨╜╤î";
++                query = LOAD_CLANS;
++                break;
++            default:
++                title = "Top 25 PvP";
++                column = "pvpkills";
++                columnTitle = "Kills";
++                query = LOAD_PVP;
++                break;
++        }
++
++        StringBuilder sb = new StringBuilder();
++        sb.append("<html><body><center>");
++        sb.append("<br><br><font name=\"hs12\" color=\"LEVEL\">").append(title).append("</font><br><br>");
++        sb.append("<table width=320><tr>");
++        sb.append("<td><button value=\"PvP\" action=\"bypass _bbstopboard;pvp\" width=60 height=20 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\"></td>");
++        sb.append("<td><button value=\"PK\" action=\"bypass _bbstopboard;pk\" width=60 height=20 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\"></td>");
++        sb.append("<td><button value=\"Fame\" action=\"bypass _bbstopboard;fame\" width=60 height=20 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\"></td>");
++        sb.append("<td><button value=\"Online\" action=\"bypass _bbstopboard;online\" width=60 height=20 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\"></td>");
++        sb.append("<td><button value=\"Adena\" action=\"bypass _bbstopboard;adena\" width=60 height=20 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\"></td>");
++        sb.append("<td><button value=\"Clans\" action=\"bypass _bbstopboard;clan\" width=60 height=20 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\"></td>");
++        sb.append("</tr></table><br>");
++        sb.append("<table width=700 border=1 cellspacing=0 cellpadding=4 bgcolor=111111>");
++        sb.append("<tr>");
++        sb.append("<td width=40 align=center><font color=LEVEL>Γäû</font></td>");
++
++        if ("clan".equals(type))
++        {
++            sb.append("<td width=200 align=center><font color=LEVEL>╨¥╨░╨╖╨▓╨░╨╜╨╕╨╡ ╨Ü╨╗╨░╨╜╨░</font></td>");
++            sb.append("<td width=80 align=center><font color=LEVEL>╨ú╤Ç╨╛╨▓╨╡╨╜╤î</font></td>");
++            sb.append("<td width=180 align=center><font color=LEVEL>╨É╨╗╤î╤Å╨╜╤ü</font></td>");
++            sb.append("<td width=130 align=center><font color=LEVEL>╨á╨╡╨┐╤â╤é╨░╤å╨╕╤Å</font></td>");
++        }
++        else
++        {
++            sb.append("<td width=160 align=center><font color=LEVEL>╨ÿ╨╝╤Å</font></td>");
++            sb.append("<td width=130 align=center><font color=LEVEL>").append(columnTitle).append("</font></td>");
++            sb.append("<td width=180 align=center><font color=LEVEL>╨Ü╨╗╨░╨╜</font></td>");
++            sb.append("<td width=180 align=center><font color=LEVEL>╨ƒ╤Ç╨╛╤ä╨╡╤ü╤ü╨╕╤Å</font></td>");
++        }
++
++        sb.append("</tr>");
++
++        try (Connection con = DatabaseFactory.getConnection();
++             PreparedStatement ps = con.prepareStatement(query);
++             ResultSet rs = ps.executeQuery())
++        {
++            int rank = 1;
++            if ("clan".equals(type))
++            {
++                while (rs.next())
++                {
++                    String clanName = rs.getString("clan_name");
++                    int clanLevel = rs.getInt("clan_level");
++                    String allyName = rs.getString("ally_name");
++                    int reputation = rs.getInt("reputation_score");
++
++                    if (allyName == null || allyName.isEmpty())
++                    {
++                        allyName = "-";
++                    }
++
++                    sb.append("<tr>");
++                    sb.append("<td align=center>").append(rank).append("</td>");
++                    sb.append("<td align=center>").append(clanName).append("</td>");
++                    sb.append("<td align=center>").append(clanLevel).append("</td>");
++                    sb.append("<td align=center>").append(allyName).append("</td>");
++                    sb.append("<td align=center>").append(reputation).append("</td>");
++                    sb.append("</tr>");
++                    rank++;
++                }
++            }
++            else
++            {
++                while (rs.next())
++                {
++                    String name = rs.getString("char_name");
++                    String value;
++                    if ("online".equals(type))
++                    {
++                        int status = rs.getInt(column);
++                        value = status == 1 ? "<font color=\"00FF00\">Online</font>" : "<font color=\"FF0000\">Offline</font>";
++                    }
++                    else if (isAdena)
++                    {
++                        long adenaAmount = rs.getLong(column);
++                        value = String.format("%,d", adenaAmount);
++                    }
++                    else
++                    {
++                        value = String.valueOf(rs.getInt(column));
++                    }
++
++                    String clan = rs.getString("clan_name");
++                    if (clan == null || clan.isEmpty())
++                    {
++                        clan = "-";
++                    }
++
++                    int classId = rs.getInt("classid");
++                    ClassInfoHolder classInfo = ClassListData.getInstance().getClass(classId);
++                    String className = (classInfo != null) ? classInfo.getClassName() : "╨¥╨╡╨╕╨╖╨▓╨╡╤ü╤é╨╜╨╛";
++
++                    sb.append("<tr>");
++                    sb.append("<td align=center>").append(rank).append("</td>");
++                    sb.append("<td align=center>").append(name).append("</td>");
++                    sb.append("<td align=center>").append(value).append("</td>");
++                    sb.append("<td align=center>").append(clan).append("</td>");
++                    sb.append("<td align=center>").append(className).append("</td>");
++                    sb.append("</tr>");
++                    rank++;
++                }
++            }
++        }
++        catch (Exception e)
++        {
++            sb.append("<tr><td colspan=5>╨₧╤ê╨╕╨▒╨║╨░ ╨╖╨░╨│╤Ç╤â╨╖╨║╨╕ ╨┤╨░╨╜╨╜╤ï╤à.</td></tr>");
++            e.printStackTrace();
++        }
++
++        sb.append("</table>");
++        sb.append("<br><button value=\"╨¥╨░╨╖╨░╨┤\" action=\"bypass _bbshome\" width=80 height=25 back=\"L2UI_CT1.Button_DF_Down\" fore=\"L2UI_CT1.Button_DF\">");
++        sb.append("</center></body></html>");
++        return sb.toString();
++    }
++}
+diff --git a/dist/game/data/scripts/handlers/voicedcommandhandlers/Lang.java b/dist/game/data/scripts/handlers/voicedcommandhandlers/Lang.java
+index 038b647b..edc04f7e 100644
+--- a/dist/game/data/scripts/handlers/voicedcommandhandlers/Lang.java
++++ b/dist/game/data/scripts/handlers/voicedcommandhandlers/Lang.java
+@@ -33,7 +33,9 @@ import org.l2jmobius.gameserver.network.serverpackets.AbstractNpcInfo.NpcInfo;
+ import org.l2jmobius.gameserver.network.serverpackets.DeleteObject;
+ import org.l2jmobius.gameserver.network.serverpackets.NpcHtmlMessage;
+ 
+-public class Lang implements IVoicedCommandHandler
++public class
++
++Lang implements IVoicedCommandHandler
+ {
+ 	private static final String[] VOICED_COMMANDS =
+ 	{
+diff --git a/java/org/l2jmobius/Config.java b/java/org/l2jmobius/Config.java
+index 150486a1..2c1f7768 100644
+--- a/java/org/l2jmobius/Config.java
++++ b/java/org/l2jmobius/Config.java
+@@ -165,7 +165,7 @@ public class Config
+ 	private static final String CHAT_FILTER_FILE = "./config/chatfilter.txt";
+ 	private static final String HEXID_FILE = "./config/hexid.txt";
+ 	private static final String IPCONFIG_FILE = "./config/ipconfig.xml";
+-	
++
+ 	// --------------------------------------------------
+ 	// Variable Definitions
+ 	// --------------------------------------------------
+@@ -1180,6 +1180,16 @@ public class Config
+ 	// Custom - Community Board
+ 	// --------------------------------------------------
+ 	public static boolean CUSTOM_CB_ENABLED;
++	public static boolean CLASS_MASTER_BOARD;
++	public static boolean ENABLE_TOP_BOARD;
++	public static boolean SUBCLASS_MASTER_BOARD;
++	public static int SUBCLASS_BUY_ITEM_ID;
++	public static long SUBCLASS_BUY_ITEM_COUNT;
++	public static boolean COLOR_CHANGE_SERVICE_ENABLED;
++	public static int COLOR_CHANGE_ITEM_ID;
++	public static long COLOR_CHANGE_ITEM_AMOUNT;
++	public static String[] COLOR_CHANGE_COLORS;
++	public static String[] COLOR_CHANGE_COLOR_NAMES;
+ 	public static int COMMUNITYBOARD_CURRENCY;
+ 	public static boolean COMMUNITYBOARD_ENABLE_MULTISELLS;
+ 	public static boolean COMMUNITYBOARD_ENABLE_TELEPORTS;
+@@ -3002,7 +3012,41 @@ public class Config
+ 			// Custom - Community Board
+ 			// --------------------------------------------------
+ 			final ConfigReader communityBoardConfig = new ConfigReader(CUSTOM_COMMUNITY_BOARD_CONFIG_FILE);
++			CLASS_MASTER_BOARD = communityBoardConfig.getBoolean("ClassMasterCommunityBoard", true);
++			String currencyLine = communityBoardConfig.getString("ClassMasterCurrencyId", "57;57;57");
++			String priceLine = communityBoardConfig.getString("ClassMasterPrince", "0;0;0");
++
++			String[] currencyLines = currencyLine.split(";");
++			String[] priceLines = priceLine.split(";");
++
++			for (int classLevel = 0; classLevel < Math.min(currencyLines.length, priceLines.length); classLevel++) {
++				String[] currencyIds = currencyLines[classLevel].split(",");
++				String[] amounts = priceLines[classLevel].split(",");
++
++				List<ItemPrice> itemPrices = new ArrayList<>();
++				for (int i = 0; i < Math.min(currencyIds.length, amounts.length); i++) {
++					try {
++						int itemId = Integer.parseInt(currencyIds[i].trim());
++						long amount = Long.parseLong(amounts[i].trim());
++						if (amount > 0) {
++							itemPrices.add(new ItemPrice(itemId, amount));
++						}
++					} catch (NumberFormatException e) {
++						LOGGER.warning("Invalid CLASS_MASTER config at index " + classLevel + ", entry " + i);
++					}
++				}
++				CLASS_MASTER_PRICES.put(classLevel, itemPrices);
++			}
+ 			CUSTOM_CB_ENABLED = communityBoardConfig.getBoolean("CustomCommunityBoard", false);
++			ENABLE_TOP_BOARD = communityBoardConfig.getBoolean("EnableTopBoard", false);
++			SUBCLASS_MASTER_BOARD = communityBoardConfig.getBoolean("EnableSubClassBoard", false);
++			SUBCLASS_BUY_ITEM_ID = communityBoardConfig.getInt("SubClassBuyItemId", 57);
++			SUBCLASS_BUY_ITEM_COUNT  = communityBoardConfig.getInt("SubClassBuyItemCount", 0);
++			COLOR_CHANGE_SERVICE_ENABLED = communityBoardConfig.getBoolean("ColorChangeService", false);
++			COLOR_CHANGE_ITEM_ID = communityBoardConfig.getInt("ColorChangeItemId", 57);
++			COLOR_CHANGE_ITEM_AMOUNT = communityBoardConfig.getInt("ColorChangeItemAmount", 100000);
++			COLOR_CHANGE_COLORS = communityBoardConfig.getString("ColorChangeColors", "").split(",");
++			COLOR_CHANGE_COLOR_NAMES = communityBoardConfig.getString("ColorChangeColorNames", "").split(",");
+ 			COMMUNITYBOARD_CURRENCY = communityBoardConfig.getInt("CommunityCurrencyId", 57);
+ 			COMMUNITYBOARD_ENABLE_MULTISELLS = communityBoardConfig.getBoolean("CommunityEnableMultisells", true);
+ 			COMMUNITYBOARD_ENABLE_TELEPORTS = communityBoardConfig.getBoolean("CommunityEnableTeleports", true);
+@@ -3789,7 +3833,19 @@ public class Config
+ 		}
+ 		return serverType;
+ 	}
+-	
++
++	public static final Map<Integer, List<ItemPrice>> CLASS_MASTER_PRICES = new HashMap<>();
++
++	public static class ItemPrice {
++		public final int itemId;
++		public final long amount;
++
++		public ItemPrice(int itemId, long amount) {
++			this.itemId = itemId;
++			this.amount = amount;
++		}
++	}
++
+ 	public static class ClassMasterSettings
+ 	{
+ 		private final Map<Integer, List<ItemHolder>> _claimItems = new HashMap<>(3);
+@@ -3950,15 +4006,12 @@ public class Config
+ 		}
+ 		
+ 		@Override
+-		public void load()
+-		{
++		public void load() {
+ 			final File f = new File(IPCONFIG_FILE);
+-			if (f.exists())
+-			{
++			if (f.exists()) {
+ 				LOGGER.info("Network Config: ipconfig.xml exists, using manual configuration...");
+ 				parseFile(new File(IPCONFIG_FILE));
+-			}
+-			else // Auto configuration...
++			} else // Auto configuration...
+ 			{
+ 				LOGGER.info("Network Config: ipconfig.xml does not exist, using automatic configuration...");
+ 				autoIpConfig();
+diff --git a/java/org/l2jmobius/gameserver/handler/IVoicedCommandHandler.java b/java/org/l2jmobius/gameserver/handler/IVoicedCommandHandler.java
+index 4e7f244f..77ce2c68 100644
+--- a/java/org/l2jmobius/gameserver/handler/IVoicedCommandHandler.java
++++ b/java/org/l2jmobius/gameserver/handler/IVoicedCommandHandler.java
+@@ -24,7 +24,8 @@ import java.util.logging.Logger;
+ 
+ import org.l2jmobius.gameserver.model.actor.Player;
+ 
+-public interface IVoicedCommandHandler
++public interface
++IVoicedCommandHandler
+ {
+ 	Logger LOGGER = Logger.getLogger(IVoicedCommandHandler.class.getName());
+ 	
+diff --git a/java/org/l2jmobius/gameserver/model/actor/Player.java b/java/org/l2jmobius/gameserver/model/actor/Player.java
+index bf09fc0f..c4ec2bf4 100644
+--- a/java/org/l2jmobius/gameserver/model/actor/Player.java
++++ b/java/org/l2jmobius/gameserver/model/actor/Player.java
+@@ -378,7 +378,7 @@ public class Player extends Playable
+ 	
+ 	// Character Character SQL String Definitions:
+ 	private static final String INSERT_CHARACTER = "INSERT INTO characters (account_name,charId,char_name,level,maxHp,curHp,maxCp,curCp,maxMp,curMp,face,hairStyle,hairColor,sex,exp,sp,karma,fame,pvpkills,pkkills,clanid,race,classid,deletetime,cancraft,title,title_color,accesslevel,online,isin7sdungeon,clan_privs,wantspeace,base_class,newbie,nobless,power_grade,createDate,lastAccess) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)";
+-	private static final String UPDATE_CHARACTER = "UPDATE characters SET level=?,maxHp=?,curHp=?,maxCp=?,curCp=?,maxMp=?,curMp=?,face=?,hairStyle=?,hairColor=?,sex=?,heading=?,x=?,y=?,z=?,exp=?,expBeforeDeath=?,sp=?,karma=?,fame=?,pvpkills=?,pkkills=?,clanid=?,race=?,classid=?,deletetime=?,title=?,title_color=?,accesslevel=?,online=?,isin7sdungeon=?,clan_privs=?,wantspeace=?,base_class=?,onlinetime=?,newbie=?,nobless=?,power_grade=?,subpledge=?,lvl_joined_academy=?,apprentice=?,sponsor=?,clan_join_expiry_time=?,clan_create_expiry_time=?,char_name=?,death_penalty_level=?,bookmarkslot=?,vitality_points=?,language=?,faction=?,pccafe_points=? WHERE charId=?";
++	private static final String UPDATE_CHARACTER = "UPDATE characters SET level=?,maxHp=?,curHp=?,maxCp=?,curCp=?,maxMp=?,curMp=?,face=?,hairStyle=?,hairColor=?,sex=?,heading=?,x=?,y=?,z=?,exp=?,expBeforeDeath=?,sp=?,karma=?,fame=?,pvpkills=?,pkkills=?,clanid=?,race=?,classid=?,deletetime=?,title=?,title_color=?,name_color=?,accesslevel=?,online=?,isin7sdungeon=?,clan_privs=?,wantspeace=?,base_class=?,onlinetime=?,newbie=?,nobless=?,power_grade=?,subpledge=?,lvl_joined_academy=?,apprentice=?,sponsor=?,clan_join_expiry_time=?,clan_create_expiry_time=?,char_name=?,death_penalty_level=?,bookmarkslot=?,vitality_points=?,language=?,faction=?,pccafe_points=? WHERE charId=?";
+ 	private static final String RESTORE_CHARACTER = "SELECT * FROM characters WHERE charId=?";
+ 	
+ 	// Character Teleport Bookmark:
+@@ -6885,17 +6885,18 @@ public class Player extends Playable
+ 			ps.setInt(25, hasDwarvenCraft() ? 1 : 0);
+ 			ps.setString(26, getTitle());
+ 			ps.setInt(27, _appearance.getTitleColor());
+-			ps.setInt(28, getAccessLevel().getLevel());
+-			ps.setInt(29, isOnlineInt());
+-			ps.setInt(30, _isIn7sDungeon ? 1 : 0);
+-			ps.setInt(31, _clanPrivileges.getMask());
+-			ps.setInt(32, _wantsPeace);
+-			ps.setInt(33, _baseClass);
+-			ps.setInt(34, _newbie);
+-			ps.setInt(35, _noble ? 1 : 0);
+-			ps.setLong(36, 0);
+-			ps.setTimestamp(37, new Timestamp(_createDate.getTimeInMillis()));
+-			ps.setLong(38, System.currentTimeMillis());
++			ps.setInt(28, _appearance.getNameColor());
++			ps.setInt(29, getAccessLevel().getLevel());
++			ps.setInt(30, isOnlineInt());
++			ps.setInt(31, _isIn7sDungeon ? 1 : 0);
++			ps.setInt(32, _clanPrivileges.getMask());
++			ps.setInt(33, _wantsPeace);
++			ps.setInt(34, _baseClass);
++			ps.setInt(35, _newbie);
++			ps.setInt(36, _noble ? 1 : 0);
++			ps.setLong(37, 0);
++			ps.setTimestamp(38, new Timestamp(_createDate.getTimeInMillis()));
++			ps.setLong(39, System.currentTimeMillis());
+ 			ps.executeUpdate();
+ 		}
+ 		catch (Exception e)
+@@ -6991,7 +6992,8 @@ public class Player extends Playable
+ 					}
+ 					player.setFistsWeaponItem(player.findFistsWeaponItem(activeClassId));
+ 					player.setUptime(System.currentTimeMillis());
+-					
++					player.getAppearance().setNameColor(rset.getInt("name_color"));
++
+ 					currentHp = rset.getDouble("curHp");
+ 					currentCp = rset.getDouble("curCp");
+ 					currentMp = rset.getDouble("curMp");
+@@ -7492,32 +7494,33 @@ public class Player extends Playable
+ 			ps.setLong(26, _deleteTimer);
+ 			ps.setString(27, getTitle());
+ 			ps.setInt(28, _appearance.getTitleColor());
+-			ps.setInt(29, getAccessLevel().getLevel());
+-			ps.setInt(30, isOnlineInt());
+-			ps.setInt(31, _isIn7sDungeon ? 1 : 0);
+-			ps.setInt(32, _clanPrivileges.getMask());
+-			ps.setInt(33, _wantsPeace);
+-			ps.setInt(34, _baseClass);
++			ps.setInt(29, _appearance.getNameColor());
++			ps.setInt(30, getAccessLevel().getLevel());
++			ps.setInt(31, isOnlineInt());
++			ps.setInt(32, _isIn7sDungeon ? 1 : 0);
++			ps.setInt(33, _clanPrivileges.getMask());
++			ps.setInt(34, _wantsPeace);
++			ps.setInt(35, _baseClass);
+ 			long totalOnlineTime = _onlineTime;
+ 			if (_onlineBeginTime > 0)
+ 			{
+ 				totalOnlineTime += (System.currentTimeMillis() - _onlineBeginTime) / 1000;
+ 			}
+-			ps.setLong(35, _offlineShopStart > 0 ? _onlineTime : totalOnlineTime);
+-			ps.setInt(36, _newbie);
+-			ps.setInt(37, _noble ? 1 : 0);
+-			ps.setInt(38, _powerGrade);
+-			ps.setInt(39, _pledgeType);
+-			ps.setInt(40, _lvlJoinedAcademy);
+-			ps.setLong(41, _apprentice);
+-			ps.setLong(42, _sponsor);
+-			ps.setLong(43, _clanJoinExpiryTime);
+-			ps.setLong(44, _clanCreateExpiryTime);
+-			ps.setString(45, getName());
+-			ps.setLong(46, _deathPenaltyBuffLevel);
+-			ps.setInt(47, _bookmarkSlot);
+-			ps.setInt(48, getVitalityPoints());
+-			ps.setString(49, _lang);
++			ps.setLong(36, _offlineShopStart > 0 ? _onlineTime : totalOnlineTime);
++			ps.setInt(37, _newbie);
++			ps.setInt(38, _noble ? 1 : 0);
++			ps.setInt(39, _powerGrade);
++			ps.setInt(40, _pledgeType);
++			ps.setInt(41, _lvlJoinedAcademy);
++			ps.setLong(42, _apprentice);
++			ps.setLong(43, _sponsor);
++			ps.setLong(44, _clanJoinExpiryTime);
++			ps.setLong(45, _clanCreateExpiryTime);
++			ps.setString(46, getName());
++			ps.setLong(47, _deathPenaltyBuffLevel);
++			ps.setInt(48, _bookmarkSlot);
++			ps.setInt(49, getVitalityPoints());
++			ps.setString(50, _lang);
+ 			int factionId = 0;
+ 			if (_isGood)
+ 			{
+@@ -7527,9 +7530,9 @@ public class Player extends Playable
+ 			{
+ 				factionId = 2;
+ 			}
+-			ps.setInt(50, factionId);
+-			ps.setInt(51, _pcCafePoints);
+-			ps.setInt(52, getObjectId());
++			ps.setInt(51, factionId);
++			ps.setInt(52, _pcCafePoints);
++			ps.setInt(53, getObjectId());
+ 			ps.execute();
+ 		}
+ 		catch (Exception e)
+@@ -10422,7 +10425,7 @@ public class Player extends Playable
+ 		return _classIndex;
+ 	}
+ 	
+-	private void setClassTemplate(int classId)
++	public void setClassTemplate(int classId)
+ 	{
+ 		_activeClass = classId;
+ 		
+diff --git a/java/org/l2jmobius/gameserver/network/clientpackets/EnterWorld.java b/java/org/l2jmobius/gameserver/network/clientpackets/EnterWorld.java
+index 8d16e83f..01ac435f 100644
+--- a/java/org/l2jmobius/gameserver/network/clientpackets/EnterWorld.java
++++ b/java/org/l2jmobius/gameserver/network/clientpackets/EnterWorld.java
+@@ -423,16 +423,20 @@ public class EnterWorld extends ClientPacket
+ 			final PlayerAppearance appearance = player.getAppearance();
+ 			if (player.isGood())
+ 			{
+-				appearance.setNameColor(Config.FACTION_GOOD_NAME_COLOR);
+-				appearance.setTitleColor(Config.FACTION_GOOD_NAME_COLOR);
++				if (appearance.getNameColor() == 0)
++					appearance.setNameColor(Config.FACTION_GOOD_NAME_COLOR);
++				if (appearance.getTitleColor() == 0)
++					appearance.setTitleColor(Config.FACTION_GOOD_NAME_COLOR);
+ 				player.sendMessage("Welcome " + player.getName() + ", you are fighting for the " + Config.FACTION_GOOD_TEAM_NAME + " faction.");
+ 				player.sendPacket(new ExShowScreenMessage("Welcome " + player.getName() + ", you are fighting for the " + Config.FACTION_GOOD_TEAM_NAME + " faction.", 10000));
+ 				player.updateUserInfo(); // for seeing self name color
+ 			}
+ 			else if (player.isEvil())
+ 			{
+-				appearance.setNameColor(Config.FACTION_EVIL_NAME_COLOR);
+-				appearance.setTitleColor(Config.FACTION_EVIL_NAME_COLOR);
++				if (appearance.getNameColor() == 0)
++					appearance.setNameColor(Config.FACTION_EVIL_NAME_COLOR);
++				if (appearance.getTitleColor() == 0)
++					appearance.setTitleColor(Config.FACTION_EVIL_NAME_COLOR);
+ 				player.sendMessage("Welcome " + player.getName() + ", you are fighting for the " + Config.FACTION_EVIL_TEAM_NAME + " faction.");
+ 				player.sendPacket(new ExShowScreenMessage("Welcome " + player.getName() + ", you are fighting for the " + Config.FACTION_EVIL_TEAM_NAME + " faction.", 10000));
+ 				player.updateUserInfo(); // for seeing self name color
+diff --git a/l2hf.iml b/l2hf.iml
+new file mode 100644
+index 00000000..908cd0e4
+--- /dev/null
++++ b/l2hf.iml
+@@ -0,0 +1,13 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<module type="JAVA_MODULE" version="4">
++  <component name="NewModuleRootManager" inherit-compiler-output="true">
++    <exclude-output />
++    <content url="file://$MODULE_DIR$">
++      <sourceFolder url="file://$MODULE_DIR$/dist/game/data/scripts" isTestSource="false" />
++      <sourceFolder url="file://$MODULE_DIR$/java" isTestSource="false" />
++    </content>
++    <orderEntry type="jdk" jdkName="liberica-24" jdkType="JavaSDK" />
++    <orderEntry type="sourceFolder" forTests="false" />
++    <orderEntry type="library" name="libs" level="project" />
++  </component>
++</module>
+\ No newline at end of file

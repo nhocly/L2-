@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GM Shop: Armors No grade to S76 -->
+<list applyTaxes="false" maintainEnchantment="false" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<!-- ==================== NO GRADE ==================== -->
+	<item>
+		<ingredient count="500" id="57" />
+		<!-- Cloth Armor -->
+		<production count="1" id="29" />
+	</item>
+	<item>
+		<ingredient count="800" id="57" />
+		<!-- Shirt -->
+		<production count="1" id="21" />
+	</item>
+	<item>
+		<ingredient count="1200" id="57" />
+		<!-- Wooden Breastplate -->
+		<production count="1" id="23" />
+	</item>
+	<item>
+		<ingredient count="2000" id="57" />
+		<!-- Leather Shirt -->
+		<production count="1" id="22" />
+	</item>
+	<item>
+		<ingredient count="3000" id="57" />
+		<!-- Bone Breastplate -->
+		<production count="1" id="24" />
+	</item>
+	<item>
+		<ingredient count="4000" id="57" />
+		<!-- Hard Leather Shirt -->
+		<production count="1" id="27" />
+	</item>
+	<item>
+		<ingredient count="5000" id="57" />
+		<!-- Bronze Breastplate -->
+		<production count="1" id="26" />
+	</item>
+	<!-- ==================== D GRADE ==================== -->
+	<item>
+		<ingredient count="30000" id="57" />
+		<!-- Devotion Robe Set (Heavy) Tunic -->
+		<production count="1" id="420" />
+	</item>
+	<item>
+		<ingredient count="30000" id="57" />
+		<!-- Devotion Stockings -->
+		<production count="1" id="2417" />
+	</item>
+	<item>
+		<ingredient count="20000" id="57" />
+		<!-- Devotion Gloves -->
+		<production count="1" id="2422" />
+	</item>
+	<item>
+		<ingredient count="20000" id="57" />
+		<!-- Devotion Boots -->
+		<production count="1" id="2427" />
+	</item>
+	<item>
+		<ingredient count="30000" id="57" />
+		<!-- Leather Armor (Light) -->
+		<production count="1" id="29" />
+	</item>
+	<item>
+		<ingredient count="30000" id="57" />
+		<!-- Chain Mail (Heavy) -->
+		<production count="1" id="356" />
+	</item>
+	<item>
+		<ingredient count="25000" id="57" />
+		<!-- Helmet D -->
+		<production count="1" id="392" />
+	</item>
+	<item>
+		<ingredient count="20000" id="57" />
+		<!-- Gloves D -->
+		<production count="1" id="2412" />
+	</item>
+	<item>
+		<ingredient count="20000" id="57" />
+		<!-- Boots D -->
+		<production count="1" id="2414" />
+	</item>
+	<item>
+		<ingredient count="25000" id="57" />
+		<!-- Shield D -->
+		<production count="1" id="233" />
+	</item>
+	<!-- ==================== C GRADE ==================== -->
+	<item>
+		<ingredient count="150000" id="57" />
+		<!-- Tunic of Devotion (Robe C) -->
+		<production count="1" id="540" />
+	</item>
+	<item>
+		<ingredient count="150000" id="57" />
+		<!-- Stockings of Devotion -->
+		<production count="1" id="2473" />
+	</item>
+	<item>
+		<ingredient count="150000" id="57" />
+		<!-- Leather Armor of Devotion (Light C) -->
+		<production count="1" id="538" />
+	</item>
+	<item>
+		<ingredient count="150000" id="57" />
+		<!-- Full Plate Armor (Heavy C) -->
+		<production count="1" id="358" />
+	</item>
+	<item>
+		<ingredient count="80000" id="57" />
+		<!-- Helmet C -->
+		<production count="1" id="398" />
+	</item>
+	<item>
+		<ingredient count="70000" id="57" />
+		<!-- Gloves C -->
+		<production count="1" id="2462" />
+	</item>
+	<item>
+		<ingredient count="70000" id="57" />
+		<!-- Boots C -->
+		<production count="1" id="2456" />
+	</item>
+	<item>
+		<ingredient count="80000" id="57" />
+		<!-- Shield C -->
+		<production count="1" id="235" />
+	</item>
+	<!-- ==================== B GRADE ==================== -->
+	<item>
+		<ingredient count="800000" id="57" />
+		<!-- Blue Wolf Leather Armor (Light B) -->
+		<production count="1" id="351" />
+	</item>
+	<item>
+		<ingredient count="800000" id="57" />
+		<!-- Blue Wolf Breastplate (Heavy B) -->
+		<production count="1" id="466" />
+	</item>
+	<item>
+		<ingredient count="800000" id="57" />
+		<!-- Blue Wolf Gaiters (Heavy B) -->
+		<production count="1" id="468" />
+	</item>
+	<item>
+		<ingredient count="800000" id="57" />
+		<!-- Doom Leather Armor (Light B) -->
+		<production count="1" id="2395" />
+	</item>
+	<item>
+		<ingredient count="800000" id="57" />
+		<!-- Doom Breastplate (Heavy B) -->
+		<production count="1" id="2391" />
+	</item>
+	<item>
+		<ingredient count="800000" id="57" />
+		<!-- Doom Gaiters (Heavy B) -->
+		<production count="1" id="2393" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Helmet B -->
+		<production count="1" id="401" />
+	</item>
+	<item>
+		<ingredient count="400000" id="57" />
+		<!-- Gloves B -->
+		<production count="1" id="2503" />
+	</item>
+	<item>
+		<ingredient count="400000" id="57" />
+		<!-- Boots B -->
+		<production count="1" id="2505" />
+	</item>
+	<item>
+		<ingredient count="500000" id="57" />
+		<!-- Shield B -->
+		<production count="1" id="237" />
+	</item>
+	<!-- ==================== A GRADE ==================== -->
+	<item>
+		<ingredient count="3000000" id="57" />
+		<!-- Dark Crystal Leather Armor (Light A) -->
+		<production count="1" id="2383" />
+	</item>
+	<item>
+		<ingredient count="3000000" id="57" />
+		<!-- Dark Crystal Breastplate (Heavy A) -->
+		<production count="1" id="2375" />
+	</item>
+	<item>
+		<ingredient count="3000000" id="57" />
+		<!-- Dark Crystal Gaiters (Heavy A) -->
+		<production count="1" id="2377" />
+	</item>
+	<item>
+		<ingredient count="3500000" id="57" />
+		<!-- Tallum Leather Armor (Light A) -->
+		<production count="1" id="2388" />
+	</item>
+	<item>
+		<ingredient count="3500000" id="57" />
+		<!-- Tallum Plate Armor (Heavy A) -->
+		<production count="1" id="2380" />
+	</item>
+	<item>
+		<ingredient count="3500000" id="57" />
+		<!-- Tallum Gaiters (Heavy A) -->
+		<production count="1" id="2382" />
+	</item>
+	<item>
+		<ingredient count="1500000" id="57" />
+		<!-- Helmet A -->
+		<production count="1" id="404" />
+	</item>
+	<item>
+		<ingredient count="1200000" id="57" />
+		<!-- Gloves A -->
+		<production count="1" id="2537" />
+	</item>
+	<item>
+		<ingredient count="1200000" id="57" />
+		<!-- Boots A -->
+		<production count="1" id="2538" />
+	</item>
+	<item>
+		<ingredient count="1500000" id="57" />
+		<!-- Shield A -->
+		<production count="1" id="239" />
+	</item>
+	<!-- ==================== S GRADE ==================== -->
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Draconic Leather Armor (Light S) -->
+		<production count="1" id="6671" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Imperial Crusader Breastplate (Heavy S) -->
+		<production count="1" id="6659" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Imperial Crusader Gaiters (Heavy S) -->
+		<production count="1" id="6661" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Major Arcana Robe (Robe S) -->
+		<production count="1" id="6679" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Major Arcana Pants (Robe S) -->
+		<production count="1" id="6680" />
+	</item>
+	<item>
+		<ingredient count="8000000" id="57" />
+		<!-- Helmet S (Imperial Crusader) -->
+		<production count="1" id="6664" />
+	</item>
+	<item>
+		<ingredient count="6000000" id="57" />
+		<!-- Gloves S (Imperial Crusader) -->
+		<production count="1" id="6666" />
+	</item>
+	<item>
+		<ingredient count="6000000" id="57" />
+		<!-- Boots S (Imperial Crusader) -->
+		<production count="1" id="6668" />
+	</item>
+	<item>
+		<ingredient count="8000000" id="57" />
+		<!-- Shield S (Draconic Leather) -->
+		<production count="1" id="6673" />
+	</item>
+	<!-- ==================== S76 / DYNASTY ==================== -->
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Breast Plate (Heavy S76) -->
+		<production count="1" id="9382" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Gaiter (Heavy S76) -->
+		<production count="1" id="9383" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Leather Armor (Light S76) -->
+		<production count="1" id="9387" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Leather Leggings (Light S76) -->
+		<production count="1" id="9388" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Robe (Robe S76) -->
+		<production count="1" id="9393" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Hauberk (Robe S76) -->
+		<production count="1" id="9394" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Sealed Dynasty Helmet -->
+		<production count="1" id="9384" />
+	</item>
+	<item>
+		<ingredient count="10000000" id="57" />
+		<!-- Sealed Dynasty Gloves -->
+		<production count="1" id="9385" />
+	</item>
+	<item>
+		<ingredient count="10000000" id="57" />
+		<!-- Sealed Dynasty Boots -->
+		<production count="1" id="9386" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Sealed Dynasty Shield -->
+		<production count="1" id="9397" />
+	</item>
+</list>

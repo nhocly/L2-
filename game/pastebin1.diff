@@ -1,0 +1,823 @@
+﻿diff --git a/L2J_Mobius_CT_2.6_HighFive/dist/game/config/Custom/CommunityBoard.ini b/L2J_Mobius_CT_2.6_HighFive/dist/game/config/Custom/CommunityBoard.ini
+index 3418b5c..6bb2426 100644
+--- a/L2J_Mobius_CT_2.6_HighFive/dist/game/config/Custom/CommunityBoard.ini
++++ b/L2J_Mobius_CT_2.6_HighFive/dist/game/config/Custom/CommunityBoard.ini
+@@ -86,6 +86,7 @@
+ Aden,147450,27064,-2208;\
+ Goddard,147725,-56517,-2780;\
+ Rune,44070,-50243,-796;\
++CBT_RuneTemple,33664,-48220,1776;\
+ Dion,18748,145437,-3132;\
+ Oren,82321,55139,-1529;\
+ Gludio,-14225,123540,-3121;\
+@@ -93,9 +94,104 @@
+ Heine,111115,219017,-3547;\
+ Gludin,-83063,150791,-3133;\
+ Hunters,116589,76268,-2734;\
+-TalkingIsland,-82687,243157,-3734;\
++CBT_GludioWharf,-149363,255309,-80;\
++CBT_KeucereusBase,-186319,242866,2544;\
++TalkingIsland,-83857,243471,-3728;\
+ Dwarven,116551,-182493,-1525;\
+ Orc,-44211,-113521,-241;\
+ DarkElven,12428,16551,-4588;\
+ Elven,45873,49288,-3064;\
+-Kamael,-116934,46616,368;
++Kamael,-116934,46616,368;\
++CBT_ExecutionGrounds,46114,149974,-3208;\
++CBT_Wasteland,-16378,194311,-4208;\
++CBT_GardenOfEva,81963,252415,-10618;\
++CBT_ForbiddenGateway,187063,20352,-3560;\
++CBT_WatchersTomb,80633,103611,-3392;\
++CBT_DevilsPass,99026,-60509,-2792;\
++CBT_TOI3,112478,16052,-2120;\
++CBT_KetraVillage,149713,-80950,-5653;\
++CBT_VarkaVillage,107791,-53007,2438;\
++CBT_EyeOfArgos,183099,-53311,-1896;\
++CBT_DaimonsAltar,186666,-44075,-3120;\
++CBT_ImperialTomb,187003,-75604,-2840;\
++CBT_HallOfFlames,183384,-114918,-3331;\
++CBT_DesertQuarry,-9065,241635,-1969;\
++CBT_HiddenOasis,-20183,250453,-3256;\
++CBT_CaravanEncampment,-4593,255425,-3128;\
++CBT_OldTown,13540,255311,-2000;\
++CBT_AnomicFoundry,26635,248512,-2864;\
++CBT_TowerOfInfinitum,14496,283506,-7552;\
++CBT_TullysWorkshop,17982,283404,-9704;\
++CBT_TowerOfNaia,17037,244376,11616;\
++CBT_CataHeretic,42074,143937,-5376;\
++CBT_CataBranded,45432,170296,-4976;\
++CBT_CataApostate,76789,78374,-5120;\
++CBT_CataWitch,139503,79655,-5424;\
++CBT_CataForbiddenPath,113092,84528,-6536;\
++CBT_CataDarkOmens,-20497,13495,-4896;\
++CBT_NecroSacrifice,-41556,208897,-5113;\
++CBT_NecroPilgrims,45230,124862,-5439;\
++CBT_NecroWorship,110379,174005,-5465;\
++CBT_NecroPatriots,-22615,77386,-5199;\
++CBT_NecroDevotion,-53180,79106,-4767;\
++CBT_NecroMartyrdom,117444,132805,-4857;\
++CBT_NecroDisciples,171595,-17607,-4927;\
++CBT_NecroSaints,82299,209201,-5465;\
++CBT_Dagoniel,10081,78439,-3840;\
++CBT_PanDryad,6567,171355,-3568;\
++CBT_ElfRenoa,-38962,198112,-2624;\
++CBT_Nakondas,129233,137150,-3208;\
++CBT_Shacram,113057,84256,-2472;\
++CBT_Verfa,124113,28103,-3648;\
++CBT_Atraiban,55909,206224,-3728;\
++CBT_Sephia,125973,103603,-3320;\
++CBT_Millenu,87665,245782,-10376;\
++CBT_WildBoar,164397,92793,-3232;\
++CBT_Arak,170530,44368,-4624;\
++CBT_Rahha,116925,-8919,-3256;\
++CBT_Hisilrome,168284,29291,-3664;\
++CBT_Tiphon,170233,-24107,-3312;\
++CBT_TigerKing,167856,85377,-1984;\
++CBT_Andras,185760,-25699,-2160;\
++CBT_BeastLord,121492,-24152,-3448;\
++CBT_MeanasAnor,157986,-6576,-3976;\
++CBT_Barakiel,89277,-85813,-2760;\
++CBT_Eilhalder,60306,-42399,-3000;\
++CBT_PlagueGolem,168888,-59461,-3880;\
++CBT_Ipos,154486,-12892,-3872;\
++CBT_FlamestoneGiant,144219,-4402,-4688;\
++CBT_Glaki,188793,48541,-5848;\
++CBT_Korim,117136,15993,1944;\
++CBT_Kernon,113147,15467,3960;\
++CBT_Golkonda,116138,17553,6992;\
++CBT_Shadith,114976,-40507,-2552;\
++CBT_Mos,109896,-37967,-1368;\
++CBT_Horus,106865,-41430,-1816;\
++CBT_Ember,186021,-106154,-6304;\
++CBT_Uruka,2539,-6814,-3240;\
++CBT_Sailren,23438,-8585,-1360;\
++CBT_GiantMarpanak,194327,53835,-4368;\
++CBT_Gorgolos,185995,60519,-4192;\
++CBT_Utenus,185923,57050,-4568;\
++CBT_HekatonPrime,192056,58082,-7384;\
++CBT_DragonVortex,92489,116014,-3176;\
++CBT_QueenShyeed,77921,-55338,-6136;\
++CBT_Gwindorr,86230,218064,-3568;\
++CBT_WaterSpiritLian,81779,183743,-3600;\
++CBT_Anais,112785,-78766,56;\
++CBT_DemonPrince,-22227,277127,-9920;\
++CBT_Ranku,-19028,277082,-13371;\
++CBT_Tully,-13727,275682,-9032;\
++CBT_Darion,-12945,279840,-10496;\
++CBT_Tiat,-248673,250268,4336;\
++CBT_Baylor,148097,172644,-955;\
++CBT_AntQueen,-20740,182756,-5715;\
++CBT_Core,18262,115509,-6584;\
++CBT_Orfen,54379,22704,-5336;\
++CBT_Zaken,52243,218913,-3224;\
++CBT_Baium,112743,14136,10072;\
++CBT_Frintezza,181395,-80869,-2723;\
++CBT_Antharas,154427,121199,-3808;\
++CBT_Valakas,190001,-105416,-784;\
++CBT_Freya,102916,-124346,-2776;\
++CBT_Beleth,16305,209621,-9352;\
+diff --git a/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/catacombs_necropolis_zones.html b/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/catacombs_necropolis_zones.html
+new file mode 100644
+index 0000000..26900c0
+--- /dev/null
++++ b/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/catacombs_necropolis_zones.html
+@@ -0,0 +1,134 @@
++<html noscrollbar>
++	<body>
++		<table width=700>
++			<tr>
++				<td height=10></td>
++			</tr>
++		</table>
++		<table width=20>
++			<tr>
++				<td>
++					%navigation%
++				</td>
++				<td>
++					<center>
++						<table border=0 cellpadding=0 cellspacing=0 width=555 background="L2UI_CT1.Windows_DF_TooltipBG">
++							<tr>
++								<td height=25></td>
++							</tr>
++							<tr>
++								<td height=25 align="center"><font name="hs12" color="CDB67F">Catacombs and Necropolis</font></td>
++							</tr>
++							<tr>
++								<td>
++									<center><img src="L2UI.SquareGray" width=200 height=1></center>
++								</td>
++							</tr>
++							<tr>
++								<td height=25></td>
++							</tr>
++							<tr>
++								<td align="center">
++									<table align=center border="0" height=25 width=500>
++										<tr>
++											<td align="center"><font name="hs10" color="CDB67F">Catacombs</font></td>
++										</tr>
++										<tr>
++											<td>
++												<center><img src="L2UI.SquareGray" width=200 height=1></center>
++											</td>
++										</tr>
++									</table>
++									<table align=center border="0" height=45>
++										<tr>
++											<td><button value="Heretic" action="bypass _bbsteleport;CBT_CataHeretic" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Branded" action="bypass _bbsteleport;CBT_CataBranded" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Apostate" action="bypass _bbsteleport;CBT_CataApostate" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Witch" action="bypass _bbsteleport;CBT_CataWitch" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Forbidden Path" action="bypass _bbsteleport;CBT_CataForbiddenPath" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Dark Omens" action="bypass _bbsteleport;CBT_CataDarkOmens" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++									</table>
++									<table align=center border="0">
++										<tr>
++											<td height=15></td>
++										</tr>
++										<tr>
++											<td>
++												<center><img src="L2UI.SquareGray" width=500 height=1></center>
++											</td>
++										</tr>
++										<tr>
++											<td height=20></td>
++										</tr>
++									</table>
++									<table align=center border="0" height=25 width=500>
++										<tr>
++											<td align="center"><font name="hs10" color="CDB67F">Necropolis</font></td>
++										</tr>
++										<tr>
++											<td>
++												<center><img src="L2UI.SquareGray" width=200 height=1></center>
++											</td>
++										</tr>
++									</table>
++									<table align=center border="0" height=45>
++										<tr>
++											<td><button value="Sacrifice" action="bypass _bbsteleport;CBT_NecroSacrifice" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Pilgrim's" action="bypass _bbsteleport;CBT_NecroPilgrims" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Worship" action="bypass _bbsteleport;CBT_NecroWorship" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Patriot's" action="bypass _bbsteleport;CBT_NecroPatriots" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Devotion" action="bypass _bbsteleport;CBT_NecroDevotion" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Martyrdom" action="bypass _bbsteleport;CBT_NecroMartyrdom" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Disciple's" action="bypass _bbsteleport;CBT_NecroDisciples" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Saint's" action="bypass _bbsteleport;CBT_NecroSaints" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++									</table>
++								</td>
++							</tr>
++							<tr>
++								<td>
++									<center>
++										<br><br><br><br><br>
++										<br><br><br><br><br>
++										<button value="< Back" action="bypass _bbstop;gatekeeper/main.html" width=85 height=26 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df">
++									</center>
++								</td>
++								<td></td>
++								<td></td>
++								<td></td>
++								<td></td>
++								<td></td>
++							</tr>
++							<tr>
++								<td height=60></td>
++							</tr>
++						</table>
++						<table border=0 cellpadding=0 cellspacing=0 width=555>
++							<tr>
++								<td height=10></td>
++							</tr>
++						</table>
++						<table border=0 cellpadding=0 cellspacing=0 width=555 background="L2UI_CT1.Windows_DF_TooltipBG">
++							<tr>
++								<td height=17></td>
++							</tr>
++							<tr>
++								<td align=center><font color=696969>LINEAGE II - COMMUNITY BOARD</font></td>
++							</tr>
++							<tr>
++								<td height=25></td>
++							</tr>
++						</table>
++					</center>
++				</td>
++			</tr>
++		</table>
++	</body>
++</html>
+\ No newline at end of file
+diff --git a/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/grand_boss_zones.html b/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/grand_boss_zones.html
+new file mode 100644
+index 0000000..6e3ccff
+--- /dev/null
++++ b/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/grand_boss_zones.html
+@@ -0,0 +1,93 @@
++<html noscrollbar>
++	<body>
++		<table width=700>
++			<tr>
++				<td height=10></td>
++			</tr>
++		</table>
++		<table width=20>
++			<tr>
++				<td>
++					%navigation%
++				</td>
++				<td>
++					<center>
++						<table border=0 cellpadding=0 cellspacing=0 width=555 background="L2UI_CT1.Windows_DF_TooltipBG">
++							<tr>
++								<td height=25></td>
++							</tr>
++							<tr>
++								<td height=25 align="center"><font name="hs12" color="CDB67F">Grand Bosses</font></td>
++							</tr>
++							<tr>
++								<td>
++									<center><img src="L2UI.SquareGray" width=200 height=1></center>
++								</td>
++							</tr>
++							<tr>
++								<td height=25></td>
++							</tr>
++							<tr>
++								<td align="center">
++									<table align=center border="0" height=45>
++										<tr>
++											<td><button value="Queen Ant" action="bypass _bbsteleport;CBT_AntQueen" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Core" action="bypass _bbsteleport;CBT_Core" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Orfen" action="bypass _bbsteleport;CBT_Orfen" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Zaken" action="bypass _bbsteleport;CBT_Zaken" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Baium" action="bypass _bbsteleport;CBT_Baium" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Frintezza" action="bypass _bbsteleport;CBT_Frintezza" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Antharas" action="bypass _bbsteleport;CBT_Antharas" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Valakas" action="bypass _bbsteleport;CBT_Valakas" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Freya" action="bypass _bbsteleport;CBT_Freya" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Beleth" action="bypass _bbsteleport;CBT_Beleth" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++									</table>
++								</td>
++							</tr>
++							<tr>
++								<td>
++									<center>
++										<br><br><br><br><br>
++										<br><br><br><br><br>
++										<button value="< Back" action="bypass _bbstop;gatekeeper/main.html" width=85 height=26 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df">
++									</center>
++								</td>
++								<td></td>
++								<td></td>
++								<td></td>
++								<td></td>
++								<td></td>
++							</tr>
++							<tr>
++								<td height=60></td>
++							</tr>
++						</table>
++						<table border=0 cellpadding=0 cellspacing=0 width=555>
++							<tr>
++								<td height=10></td>
++							</tr>
++						</table>
++						<table border=0 cellpadding=0 cellspacing=0 width=555 background="L2UI_CT1.Windows_DF_TooltipBG">
++							<tr>
++								<td height=17></td>
++							</tr>
++							<tr>
++								<td align=center><font color=696969>LINEAGE II - COMMUNITY BOARD</font></td>
++							</tr>
++							<tr>
++								<td height=25></td>
++							</tr>
++						</table>
++					</center>
++				</td>
++			</tr>
++		</table>
++	</body>
++</html>
+\ No newline at end of file
+diff --git a/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/hunting_zones.html b/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/hunting_zones.html
+new file mode 100644
+index 0000000..0e00c1f
+--- /dev/null
++++ b/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/hunting_zones.html
+@@ -0,0 +1,148 @@
++<html noscrollbar>
++	<body>
++		<table width=700>
++			<tr>
++				<td height=10></td>
++			</tr>
++		</table>
++		<table width=20>
++			<tr>
++				<td>
++					%navigation%
++				</td>
++				<td>
++					<center>
++						<table border=0 cellpadding=0 cellspacing=0 width=555 background="L2UI_CT1.Windows_DF_TooltipBG">
++							<tr>
++								<td height=25></td>
++							</tr>
++							<tr>
++								<td height=25 align="center"><font name="hs12" color="CDB67F">Hunting Zones</font></td>
++							</tr>
++							<tr>
++								<td>
++									<center><img src="L2UI.SquareGray" width=200 height=1></center>
++								</td>
++							</tr>
++							<tr>
++								<td height=25></td>
++							</tr>
++							<tr>
++								<td align="center">
++									<table align=center border="0" height=25 width=500>
++										<tr>
++											<td align="center"><font name="hs10" color="CDB67F">Aden Region</font></td>
++										</tr>
++										<tr>
++											<td>
++												<center><img src="L2UI.SquareGray" width=200 height=1></center>
++											</td>
++										</tr>
++									</table>
++									<table align=center border="0" height=45>
++										<tr>
++											<td><button value="Execution Grounds" action="bypass _bbsteleport;CBT_ExecutionGrounds" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Wasteland" action="bypass _bbsteleport;CBT_Wasteland" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Garden of Eva" action="bypass _bbsteleport;CBT_GardenOfEva" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											
++										</tr>
++										<tr>
++											<td><button value="Forbidden Gateway" action="bypass _bbsteleport;CBT_ForbiddenGateway" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Watcher's Tomb" action="bypass _bbsteleport;CBT_WatchersTomb" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Devil's Pass" action="bypass _bbsteleport;CBT_DevilsPass" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="TOI 3rd Floor" action="bypass _bbsteleport;CBT_TOI3" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Ketra Village" action="bypass _bbsteleport;CBT_KetraVillage" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Varka Village" action="bypass _bbsteleport;CBT_VarkaVillage" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Eye of Argos" action="bypass _bbsteleport;CBT_EyeOfArgos" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Daimon's Altar" action="bypass _bbsteleport;CBT_DaimonsAltar" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Imperial Tomb" action="bypass _bbsteleport;CBT_ImperialTomb" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Hall of Flames" action="bypass _bbsteleport;CBT_HallOfFlames" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++									</table>
++									<table align=center border="0">
++										<tr>
++											<td height=15></td>
++										</tr>
++										<tr>
++											<td>
++												<center><img src="L2UI.SquareGray" width=500 height=1></center>
++											</td>
++										</tr>
++										<tr>
++											<td height=20></td>
++										</tr>
++									</table>
++									<table align=center border="0" height=25 width=500>
++										<tr>
++											<td align="center"><font name="hs10" color="CDB67F">Hellbound</font></td>
++										</tr>
++										<tr>
++											<td>
++												<center><img src="L2UI.SquareGray" width=200 height=1></center>
++											</td>
++										</tr>
++									</table>
++									<table align=center border="0" height=45>
++										<tr>
++											<td><button value="Desert Quarry" action="bypass _bbsteleport;CBT_DesertQuarry" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Hidden Oasis" action="bypass _bbsteleport;CBT_HiddenOasis" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Caravan Encampment" action="bypass _bbsteleport;CBT_CaravanEncampment" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Old Town" action="bypass _bbsteleport;CBT_OldTown" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Anomic Foundry" action="bypass _bbsteleport;CBT_AnomicFoundry" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Tower of Infinitum" action="bypass _bbsteleport;CBT_TowerOfInfinitum" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Tully's Workshop" action="bypass _bbsteleport;CBT_TullysWorkshop" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Tower of Naia" action="bypass _bbsteleport;CBT_TowerOfNaia" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++									</table>
++								</td>
++							</tr>
++							<tr>
++								<td>
++									<center>
++										<br><br><br><br><br>
++										<br><br><br><br><br>
++										<button value="< Back" action="bypass _bbstop;gatekeeper/main.html" width=85 height=26 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df">
++									</center>
++								</td>
++								<td></td>
++								<td></td>
++								<td></td>
++								<td></td>
++								<td></td>
++							</tr>
++							<tr>
++								<td height=60></td>
++							</tr>
++						</table>
++						<table border=0 cellpadding=0 cellspacing=0 width=555>
++							<tr>
++								<td height=10></td>
++							</tr>
++						</table>
++						<table border=0 cellpadding=0 cellspacing=0 width=555 background="L2UI_CT1.Windows_DF_TooltipBG">
++							<tr>
++								<td height=17></td>
++							</tr>
++							<tr>
++								<td align=center><font color=696969>LINEAGE II - COMMUNITY BOARD</font></td>
++							</tr>
++							<tr>
++								<td height=25></td>
++							</tr>
++						</table>
++					</center>
++				</td>
++			</tr>
++		</table>
++	</body>
++</html>
+\ No newline at end of file
+diff --git a/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/main.html b/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/main.html
+index f28e2bf..bd7be70 100644
+--- a/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/main.html
++++ b/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/main.html
+@@ -12,7 +12,7 @@
+ 				</td>
+ 				<td>
+ 					<center>
+-						<table border=0 cellpadding=0 cellspacing=0 width=555 height=455 background="L2UI_CT1.Windows_DF_TooltipBG">
++						<table border=0 cellpadding=0 cellspacing=0 width=555 background="L2UI_CT1.Windows_DF_TooltipBG">
+ 							<tr>
+ 								<td height=25></td>
+ 							</tr>
+@@ -25,28 +25,20 @@
+ 								</td>
+ 							</tr>
+ 							<tr>
+-								<td height=30></td>
+-							</tr>
+-							<tr>
+-								<td align="center">
+-									From here you can teleport all over the continent.
+-									<br1>
+-									You just need to choose the destination!
+-								</td>
+-							</tr>
+-							<tr>
+-								<td height=25></td>
+-							</tr>
+-							<tr>
+-								<td>
+-									<center><img src="L2UI.SquareGray" width=500 height=1></center>
+-								</td>
+-							</tr>
+-							<tr>
+ 								<td height=25></td>
+ 							</tr>
+ 							<tr>
+ 								<td align="center">
++									<table align=center border="0" height=25 width=500>
++										<tr>
++											<td align="center"><font name="hs10" color="CDB67F">Main Towns</font></td>
++										</tr>
++										<tr>
++											<td>
++												<center><img src="L2UI.SquareGray" width=200 height=1></center>
++											</td>
++										</tr>
++									</table>
+ 									<table align=center border="0" height=45>
+ 										<tr>
+ 											<td><button value="Giran" action="bypass _bbsteleport;Giran" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+@@ -55,18 +47,23 @@
+ 										</tr>
+ 										<tr>
+ 											<td><button value="Rune" action="bypass _bbsteleport;Rune" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+-											<td><button value="Dion" action="bypass _bbsteleport;Dion" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Rune Temple" action="bypass _bbsteleport;CBT_RuneTemple" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+ 											<td><button value="Oren" action="bypass _bbsteleport;Oren" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+ 										</tr>
+ 										<tr>
++											<td><button value="Dion" action="bypass _bbsteleport;Dion" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+ 											<td><button value="Gludio" action="bypass _bbsteleport;Gludio" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+-											<td><button value="Schuttgart" action="bypass _bbsteleport;Schuttgart" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+-											<td><button value="Heine" action="bypass _bbsteleport;Heine" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Gludin" action="bypass _bbsteleport;Gludin" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+ 										</tr>
+ 										<tr>
+-											<td><button value="Gludin" action="bypass _bbsteleport;Gludin" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Schuttgart" action="bypass _bbsteleport;Schuttgart" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Heine" action="bypass _bbsteleport;Heine" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+ 											<td><button value="Hunters" action="bypass _bbsteleport;Hunters" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+ 										</tr>
++										<tr>
++											<td><button value="Gludio Wharf" action="bypass _bbsteleport;CBT_GludioWharf" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Keucereus Base" action="bypass _bbsteleport;CBT_KeucereusBase" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
+ 									</table>
+ 									<table align=center border="0">
+ 										<tr>
+@@ -81,6 +78,16 @@
+ 											<td height=20></td>
+ 										</tr>
+ 									</table>
++									<table align=center border="0" height=25 width=500>
++										<tr>
++											<td align="center"><font name="hs10" color="CDB67F">Starting Towns</font></td>
++										</tr>
++										<tr>
++											<td>
++												<center><img src="L2UI.SquareGray" width=200 height=1></center>
++											</td>
++										</tr>
++									</table>
+ 									<table align=center border="0" height=45>
+ 										<tr>
+ 											<td><button value="Talking Island" action="bypass _bbsteleport;TalkingIsland" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+@@ -93,6 +100,39 @@
+ 											<td><button value="Kamael" action="bypass _bbsteleport;Kamael" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+ 										</tr>
+ 									</table>
++									<table align=center border="0">
++										<tr>
++											<td height=15></td>
++										</tr>
++										<tr>
++											<td>
++												<center><img src="L2UI.SquareGray" width=500 height=1></center>
++											</td>
++										</tr>
++										<tr>
++											<td height=20></td>
++										</tr>
++									</table>
++									<table align=center border="0" height=25 width=500>
++										<tr>
++											<td align="center"><font name="hs10" color="CDB67F">Other Zones</font></td>
++										</tr>
++										<tr>
++											<td>
++												<center><img src="L2UI.SquareGray" width=200 height=1></center>
++											</td>
++										</tr>
++									</table>
++									<table align=center border="0" height=45>
++										<tr>
++											<td><button value="Hunting Zones" action="bypass _bbstop;gatekeeper/hunting_zones.html" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Cata and Necro" action="bypass _bbstop;gatekeeper/catacombs_necropolis_zones.html" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Raid Boss" action="bypass _bbstop;gatekeeper/raid_boss_zones.html" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Grand Boss" action="bypass _bbstop;gatekeeper/grand_boss_zones.html" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++									</table>
+ 								</td>
+ 							</tr>
+ 							<tr>
+@@ -112,7 +152,7 @@
+ 								<td align=center><font color=696969>LINEAGE II - COMMUNITY BOARD</font></td>
+ 							</tr>
+ 							<tr>
+-								<td height=15></td>
++								<td height=25></td>
+ 							</tr>
+ 						</table>
+ 					</center>
+diff --git a/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/raid_boss_zones.html b/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/raid_boss_zones.html
+new file mode 100644
+index 0000000..80773b4
+--- /dev/null
++++ b/L2J_Mobius_CT_2.6_HighFive/dist/game/data/html/CommunityBoard/Custom/gatekeeper/raid_boss_zones.html
+@@ -0,0 +1,155 @@
++<html noscrollbar>
++	<body>
++		<table width=700>
++			<tr>
++				<td height=10></td>
++			</tr>
++		</table>
++		<table width=20>
++			<tr>
++				<td>
++					%navigation%
++				</td>
++				<td>
++					<center>
++						<table border=0 cellpadding=0 cellspacing=0 width=555 background="L2UI_CT1.Windows_DF_TooltipBG">
++							<tr>
++								<td height=25></td>
++							</tr>
++							<tr>
++								<td height=25 align="center"><font name="hs12" color="CDB67F">Raid Bosses</font></td>
++							</tr>
++							<tr>
++								<td>
++									<center><img src="L2UI.SquareGray" width=200 height=1></center>
++								</td>
++							</tr>
++							<tr>
++								<td height=25></td>
++							</tr>
++							<tr>
++								<td align="center">
++									<table align=center border="0" height=45>
++										<tr>
++											<td><button value="Dagoniel" action="bypass _bbsteleport;CBT_Dagoniel" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Pan Dryad" action="bypass _bbsteleport;CBT_PanDryad" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Elf Renoa" action="bypass _bbsteleport;CBT_ElfRenoa" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Nakondas" action="bypass _bbsteleport;CBT_Nakondas" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Shacram" action="bypass _bbsteleport;CBT_Shacram" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Verfa" action="bypass _bbsteleport;CBT_Verfa" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Atraiban" action="bypass _bbsteleport;CBT_Atraiban" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Sephia" action="bypass _bbsteleport;CBT_Sephia" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Millenu" action="bypass _bbsteleport;CBT_Millenu" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Wild Boar" action="bypass _bbsteleport;CBT_WildBoar" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Arak" action="bypass _bbsteleport;CBT_Arak" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Rahha" action="bypass _bbsteleport;CBT_Rahha" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Hisilrome" action="bypass _bbsteleport;CBT_Hisilrome" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Tiphon" action="bypass _bbsteleport;CBT_Tiphon" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Tiger King" action="bypass _bbsteleport;CBT_TigerKing" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Andras" action="bypass _bbsteleport;CBT_Andras" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Beast Lord" action="bypass _bbsteleport;CBT_BeastLord" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Meanas Anor" action="bypass _bbsteleport;CBT_MeanasAnor" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Barakiel" action="bypass _bbsteleport;CBT_Barakiel" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Eilhalder" action="bypass _bbsteleport;CBT_Eilhalder" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Plague Golem" action="bypass _bbsteleport;CBT_PlagueGolem" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Ipos" action="bypass _bbsteleport;CBT_Ipos" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Flamestone Giant" action="bypass _bbsteleport;CBT_FlamestoneGiant" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Glaki" action="bypass _bbsteleport;CBT_Glaki" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Korim" action="bypass _bbsteleport;CBT_Korim" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Kernon" action="bypass _bbsteleport;CBT_Kernon" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Golkonda" action="bypass _bbsteleport;CBT_Golkonda" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Shadith" action="bypass _bbsteleport;CBT_Shadith" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Mos" action="bypass _bbsteleport;CBT_Mos" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Horus" action="bypass _bbsteleport;CBT_Horus" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Ember" action="bypass _bbsteleport;CBT_Ember" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Uruka" action="bypass _bbsteleport;CBT_Uruka" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Sailren" action="bypass _bbsteleport;CBT_Sailren" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Giant Marpanak" action="bypass _bbsteleport;CBT_GiantMarpanak" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Gorgolos" action="bypass _bbsteleport;CBT_Gorgolos" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Utenus" action="bypass _bbsteleport;CBT_Utenus" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Hekaton Prime" action="bypass _bbsteleport;CBT_HekatonPrime" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Dragon Vortex" action="bypass _bbsteleport;CBT_DragonVortex" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Queen Shyeed" action="bypass _bbsteleport;CBT_QueenShyeed" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Gwindorr" action="bypass _bbsteleport;CBT_Gwindorr" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Water Spirit Lian" action="bypass _bbsteleport;CBT_WaterSpiritLian" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Anais" action="bypass _bbsteleport;CBT_Anais" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Demon Prince" action="bypass _bbsteleport;CBT_DemonPrince" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Ranku" action="bypass _bbsteleport;CBT_Ranku" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Tully" action="bypass _bbsteleport;CBT_Tully" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++										<tr>
++											<td><button value="Darion" action="bypass _bbsteleport;CBT_Darion" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Tiat" action="bypass _bbsteleport;CBT_Tiat" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++											<td><button value="Baylor" action="bypass _bbsteleport;CBT_Baylor" width=140 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
++										</tr>
++									</table>
++								</td>
++							</tr>
++							<tr>
++								<td>
++									<center>
++										<br><br><br><br><br>
++										<br><br><br><br><br>
++										<button value="< Back" action="bypass _bbstop;gatekeeper/main.html" width=85 height=26 back="L2UI_ct1.button_df" fore="L2UI_ct1.button_df">
++									</center>
++								</td>
++								<td></td>
++								<td></td>
++								<td></td>
++								<td></td>
++								<td></td>
++							</tr>
++							<tr>
++								<td height=60></td>
++							</tr>
++						</table>
++						<table border=0 cellpadding=0 cellspacing=0 width=555>
++							<tr>
++								<td height=10></td>
++							</tr>
++						</table>
++						<table border=0 cellpadding=0 cellspacing=0 width=555 background="L2UI_CT1.Windows_DF_TooltipBG">
++							<tr>
++								<td height=17></td>
++							</tr>
++							<tr>
++								<td align=center><font color=696969>LINEAGE II - COMMUNITY BOARD</font></td>
++							</tr>
++							<tr>
++								<td height=25></td>
++							</tr>
++						</table>
++					</center>
++				</td>
++			</tr>
++		</table>
++	</body>
++</html>
+\ No newline at end of file

@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GM Shop: Jewelry No grade to S76 -->
+<list applyTaxes="false" maintainEnchantment="false" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<!-- ==================== NO GRADE ==================== -->
+	<item>
+		<!-- Adena -->
+		<ingredient count="1500" id="57" />
+		<!-- Ring of Raccoon -->
+		<production count="1" id="882" />
+	</item>
+	<item>
+		<ingredient count="2000" id="57" />
+		<!-- Necklace of Ants -->
+		<production count="1" id="875" />
+	</item>
+	<item>
+		<ingredient count="2500" id="57" />
+		<!-- Earring of Ants -->
+		<production count="1" id="869" />
+	</item>
+	<!-- ==================== D GRADE ==================== -->
+	<item>
+		<ingredient count="15000" id="57" />
+		<!-- Ring of Knowledge -->
+		<production count="1" id="883" />
+	</item>
+	<item>
+		<ingredient count="20000" id="57" />
+		<!-- Ring of Devotion -->
+		<production count="1" id="884" />
+	</item>
+	<item>
+		<ingredient count="20000" id="57" />
+		<!-- Necklace of Knowledge -->
+		<production count="1" id="876" />
+	</item>
+	<item>
+		<ingredient count="25000" id="57" />
+		<!-- Necklace of Devotion -->
+		<production count="1" id="877" />
+	</item>
+	<item>
+		<ingredient count="15000" id="57" />
+		<!-- Earring of Knowledge -->
+		<production count="1" id="870" />
+	</item>
+	<item>
+		<ingredient count="20000" id="57" />
+		<!-- Earring of Devotion -->
+		<production count="1" id="871" />
+	</item>
+	<!-- ==================== C GRADE ==================== -->
+	<item>
+		<ingredient count="120000" id="57" />
+		<!-- Ring of Ages -->
+		<production count="1" id="885" />
+	</item>
+	<item>
+		<ingredient count="180000" id="57" />
+		<!-- Ring of Black Bear -->
+		<production count="1" id="888" />
+	</item>
+	<item>
+		<ingredient count="250000" id="57" />
+		<!-- Ring of Nephilim -->
+		<production count="1" id="2607" />
+	</item>
+	<item>
+		<ingredient count="120000" id="57" />
+		<!-- Necklace of Ages -->
+		<production count="1" id="878" />
+	</item>
+	<item>
+		<ingredient count="180000" id="57" />
+		<!-- Necklace of Black Bear -->
+		<production count="1" id="881" />
+	</item>
+	<item>
+		<ingredient count="250000" id="57" />
+		<!-- Necklace of the Moons -->
+		<production count="1" id="2614" />
+	</item>
+	<item>
+		<ingredient count="120000" id="57" />
+		<!-- Earring of Ages -->
+		<production count="1" id="872" />
+	</item>
+	<item>
+		<ingredient count="180000" id="57" />
+		<!-- Earring of Black Bear -->
+		<production count="1" id="875" />
+	</item>
+	<item>
+		<ingredient count="250000" id="57" />
+		<!-- Earring of Nephilim -->
+		<production count="1" id="2601" />
+	</item>
+	<!-- ==================== B GRADE ==================== -->
+	<item>
+		<ingredient count="700000" id="57" />
+		<!-- Ring of Raven -->
+		<production count="1" id="891" />
+	</item>
+	<item>
+		<ingredient count="1200000" id="57" />
+		<!-- Ring of Ogre -->
+		<production count="1" id="892" />
+	</item>
+	<item>
+		<ingredient count="700000" id="57" />
+		<!-- Necklace of Raven -->
+		<production count="1" id="3032" />
+	</item>
+	<item>
+		<ingredient count="1200000" id="57" />
+		<!-- Necklace of Ogre -->
+		<production count="1" id="3033" />
+	</item>
+	<item>
+		<ingredient count="700000" id="57" />
+		<!-- Earring of Raven -->
+		<production count="1" id="3020" />
+	</item>
+	<item>
+		<ingredient count="1200000" id="57" />
+		<!-- Earring of Ogre -->
+		<production count="1" id="3022" />
+	</item>
+	<!-- ==================== A GRADE ==================== -->
+	<item>
+		<ingredient count="2500000" id="57" />
+		<!-- Ring of Drake -->
+		<production count="1" id="896" />
+	</item>
+	<item>
+		<ingredient count="4000000" id="57" />
+		<!-- Ring of Queen Ant -->
+		<production count="1" id="6919" />
+	</item>
+	<item>
+		<ingredient count="2500000" id="57" />
+		<!-- Necklace of Drake -->
+		<production count="1" id="3038" />
+	</item>
+	<item>
+		<ingredient count="4000000" id="57" />
+		<!-- Necklace of Orfen -->
+		<production count="1" id="6921" />
+	</item>
+	<item>
+		<ingredient count="2500000" id="57" />
+		<!-- Earring of Drake -->
+		<production count="1" id="3026" />
+	</item>
+	<item>
+		<ingredient count="4000000" id="57" />
+		<!-- Earring of Antharas -->
+		<production count="1" id="6923" />
+	</item>
+	<!-- ==================== S GRADE ==================== -->
+	<item>
+		<ingredient count="10000000" id="57" />
+		<!-- Ring of Baium -->
+		<production count="1" id="6925" />
+	</item>
+	<item>
+		<ingredient count="15000000" id="57" />
+		<!-- Ring of Core -->
+		<production count="1" id="6926" />
+	</item>
+	<item>
+		<ingredient count="10000000" id="57" />
+		<!-- Necklace of Frintezza -->
+		<production count="1" id="8191" />
+	</item>
+	<item>
+		<ingredient count="15000000" id="57" />
+		<!-- Necklace of Valakas -->
+		<production count="1" id="6927" />
+	</item>
+	<item>
+		<ingredient count="10000000" id="57" />
+		<!-- Earring of Baium -->
+		<production count="1" id="6924" />
+	</item>
+	<item>
+		<ingredient count="15000000" id="57" />
+		<!-- Earring of Zaken -->
+		<production count="1" id="6928" />
+	</item>
+	<!-- ==================== S76 / DYNASTY ==================== -->
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Dynasty Ring -->
+		<production count="1" id="9354" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Dynasty Necklace -->
+		<production count="1" id="9355" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Dynasty Earring -->
+		<production count="1" id="9353" />
+	</item>
+</list>

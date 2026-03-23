@@ -1,0 +1,4572 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>31228</npc>
+		<npc>31229</npc>
+	</npcs>
+	<!-- Stormbringer - Critical Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4681" />
+	</item>
+	<!-- Stormbringer - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4682" />
+	</item>
+	<!-- Stormbringer - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4683" />
+	</item>
+	<!-- Shamshir - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4684" />
+	</item>
+	<!-- Shamshir - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4686" />
+	</item>
+	<!-- Katana - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4687" />
+	</item>
+	<!-- Katana - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4688" />
+	</item>
+	<!-- Katana - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4689" />
+	</item>
+	<!-- Spirit Sword - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4690" />
+	</item>
+	<!-- Spirit Sword - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4691" />
+	</item>
+	<!-- Spirit Sword - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4692" />
+	</item>
+	<!-- Raid Sword - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4693" />
+	</item>
+	<!-- Raid Sword - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4694" />
+	</item>
+	<!-- Raid Sword - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4695" />
+	</item>
+	<!-- Caliburs - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4696" />
+	</item>
+	<!-- Caliburs - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4697" />
+	</item>
+	<!-- Caliburs - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4698" />
+	</item>
+	<!-- Sword of Delusion - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4699" />
+	</item>
+	<!-- Sword of Delusion - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4700" />
+	</item>
+	<!-- Sword of Delusion - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4701" />
+	</item>
+	<!-- Tsurugi - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4702" />
+	</item>
+	<!-- Tsurugi - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4703" />
+	</item>
+	<!-- Tsurugi - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4704" />
+	</item>
+	<!-- Sword of Nightmare - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4705" />
+	</item>
+	<!-- Sword of Nightmare - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4706" />
+	</item>
+	<!-- Sword of Nightmare - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4707" />
+	</item>
+	<!-- Samurai Longsword - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4708" />
+	</item>
+	<!-- Samurai Longsword - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4709" />
+	</item>
+	<!-- Samurai Longsword - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4710" />
+	</item>
+	<!-- Flamberge - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4711" />
+	</item>
+	<!-- Flamberge - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4712" />
+	</item>
+	<!-- Flamberge - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4713" />
+	</item>
+	<!-- Keshanberk - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4714" />
+	</item>
+	<!-- Keshanberk - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4715" />
+	</item>
+	<!-- Sword of Damascus - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4717" />
+	</item>
+	<!-- Sword of Damascus - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4718" />
+	</item>
+	<!-- Sword of Damascus - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4719" />
+	</item>
+	<!-- Tallum Blade - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4720" />
+	</item>
+	<!-- Tallum Blade - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4721" />
+	</item>
+	<!-- Tallum Blade - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4722" />
+	</item>
+	<!-- Great Sword - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4723" />
+	</item>
+	<!-- Great Sword - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4724" />
+	</item>
+	<!-- Great Sword - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4725" />
+	</item>
+	<!-- Big Hammer - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4726" />
+	</item>
+	<!-- Big Hammer - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4727" />
+	</item>
+	<!-- Big Hammer - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4728" />
+	</item>
+	<!-- Battle Axe - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4729" />
+	</item>
+	<!-- Battle Axe - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4730" />
+	</item>
+	<!-- Battle Axe - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4731" />
+	</item>
+	<!-- Silver Axe - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4732" />
+	</item>
+	<!-- Silver Axe - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4733" />
+	</item>
+	<!-- Silver Axe - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4734" />
+	</item>
+	<!-- Skull Graver - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4735" />
+	</item>
+	<!-- Skull Graver - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4736" />
+	</item>
+	<!-- Skull Graver - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4737" />
+	</item>
+	<!-- Dwarven War Hammer - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4738" />
+	</item>
+	<!-- Dwarven War Hammer - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4739" />
+	</item>
+	<!-- Dwarven War Hammer - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4740" />
+	</item>
+	<!-- War Axe - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4741" />
+	</item>
+	<!-- War Axe - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4742" />
+	</item>
+	<!-- War Axe - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4743" />
+	</item>
+	<!-- Yaksa Mace - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4744" />
+	</item>
+	<!-- Yaksa Mace - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4745" />
+	</item>
+	<!-- Yaksa Mace - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4746" />
+	</item>
+	<!-- Heavy War Axe - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4747" />
+	</item>
+	<!-- Heavy War Axe - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4748" />
+	</item>
+	<!-- Heavy War Axe - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4749" />
+	</item>
+	<!-- Deadman's Glory - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4750" />
+	</item>
+	<!-- Deadman's Glory - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4751" />
+	</item>
+	<!-- Deadman's Glory - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4752" />
+	</item>
+	<!-- Art of Battle Axe - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4753" />
+	</item>
+	<!-- Art of Battle Axe - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4754" />
+	</item>
+	<!-- Art of Battle Axe - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4755" />
+	</item>
+	<!-- Meteor Shower - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4756" />
+	</item>
+	<!-- Meteor Shower - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4757" />
+	</item>
+	<!-- Cursed Dagger - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4759" />
+	</item>
+	<!-- Cursed Dagger - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4760" />
+	</item>
+	<!-- Cursed Dagger - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4761" />
+	</item>
+	<!-- Dark Elven Dagger - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4762" />
+	</item>
+	<!-- Stiletto - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4765" />
+	</item>
+	<!-- Stiletto - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4766" />
+	</item>
+	<!-- Grace Dagger - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4768" />
+	</item>
+	<!-- Grace Dagger - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4769" />
+	</item>
+	<!-- Dark Screamer - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4771" />
+	</item>
+	<!-- Dark Screamer - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4772" />
+	</item>
+	<!-- Dark Screamer - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4773" />
+	</item>
+	<!-- Crystal Dagger - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4774" />
+	</item>
+	<!-- Crystal Dagger - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4775" />
+	</item>
+	<!-- Kris - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4777" />
+	</item>
+	<!-- Kris - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4778" />
+	</item>
+	<!-- Demon's Dagger - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4780" />
+	</item>
+	<!-- Demon's Dagger - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4781" />
+	</item>
+	<!-- Bloody Orchid - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4783" />
+	</item>
+	<!-- Bloody Orchid - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4784" />
+	</item>
+	<!-- Hell Knife - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4786" />
+	</item>
+	<!-- Chakram - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4789" />
+	</item>
+	<!-- Chakram - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4790" />
+	</item>
+	<!-- Chakram - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4791" />
+	</item>
+	<!-- Fisted Blade - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4792" />
+	</item>
+	<!-- Fisted Blade - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4793" />
+	</item>
+	<!-- Fisted Blade - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4794" />
+	</item>
+	<!-- Great Pata - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4795" />
+	</item>
+	<!-- Great Pata - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4796" />
+	</item>
+	<!-- Great Pata - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4797" />
+	</item>
+	<!-- Knuckle Duster - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4798" />
+	</item>
+	<!-- Knuckle Duster - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4799" />
+	</item>
+	<!-- Knuckle Duster - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4800" />
+	</item>
+	<!-- Arthro Nail - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4801" />
+	</item>
+	<!-- Arthro Nail - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4802" />
+	</item>
+	<!-- Arthro Nail - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4803" />
+	</item>
+	<!-- Bellion Cestus - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4804" />
+	</item>
+	<!-- Bellion Cestus - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4805" />
+	</item>
+	<!-- Bellion Cestus - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4806" />
+	</item>
+	<!-- Blood Tornado - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4807" />
+	</item>
+	<!-- Blood Tornado - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4808" />
+	</item>
+	<!-- Blood Tornado - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4809" />
+	</item>
+	<!-- Crystallized Ice Bow - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4810" />
+	</item>
+	<!-- Crystallized Ice Bow - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4811" />
+	</item>
+	<!-- Crystallized Ice Bow - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4812" />
+	</item>
+	<!-- Elemental Bow - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4813" />
+	</item>
+	<!-- Elemental Bow - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4815" />
+	</item>
+	<!-- Noble Elven Bow - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4816" />
+	</item>
+	<!-- Noble Elven Bow - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4818" />
+	</item>
+	<!-- Akat Long Bow - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4819" />
+	</item>
+	<!-- Akat Long Bow - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4820" />
+	</item>
+	<!-- Eminence Bow - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4822" />
+	</item>
+	<!-- Eminence Bow - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4824" />
+	</item>
+	<!-- Dark Elven Long Bow - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4825" />
+	</item>
+	<!-- Dark Elven Long Bow - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4826" />
+	</item>
+	<!-- Bow of Peril - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4828" />
+	</item>
+	<!-- Bow of Peril - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4829" />
+	</item>
+	<!-- Bow of Peril - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4830" />
+	</item>
+	<!-- Carnage Bow - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4831" />
+	</item>
+	<!-- Carnage Bow - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4832" />
+	</item>
+	<!-- Carnage Bow - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4833" />
+	</item>
+	<!-- Scythe - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4834" />
+	</item>
+	<!-- Scythe - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4835" />
+	</item>
+	<!-- Scythe - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4836" />
+	</item>
+	<!-- Orcish Glaive - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4837" />
+	</item>
+	<!-- Orcish Glaive - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4838" />
+	</item>
+	<!-- Body Slasher - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4840" />
+	</item>
+	<!-- Bec de Corbin - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4843" />
+	</item>
+	<!-- Bec de Corbin - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4845" />
+	</item>
+	<!-- Scorpion - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4846" />
+	</item>
+	<!-- Scorpion - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4847" />
+	</item>
+	<!-- Widow Maker - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4849" />
+	</item>
+	<!-- Orcish Poleaxe - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4852" />
+	</item>
+	<!-- Great Axe - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4855" />
+	</item>
+	<!-- Great Axe - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4856" />
+	</item>
+	<!-- Great Axe - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4857" />
+	</item>
+	<!-- Lance - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4858" />
+	</item>
+	<!-- Lance - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4859" />
+	</item>
+	<!-- Halberd - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4861" />
+	</item>
+	<!-- Heavy Doom Hammer - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4866" />
+	</item>
+	<!-- Crystal Staff - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4867" />
+	</item>
+	<!-- Crystal Staff - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4868" />
+	</item>
+	<!-- Heavy Doom Axe - Magic Weakness -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4871" />
+	</item>
+	<!-- Cursed Staff - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4873" />
+	</item>
+	<!-- Cursed Staff - Magic Weakness -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4875" />
+	</item>
+	<!-- Paradia Staff - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4878" />
+	</item>
+	<!-- Pa'agrian Hammer - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4879" />
+	</item>
+	<!-- Pa'agrian Hammer - Magic Weakness -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4881" />
+	</item>
+	<!-- Sage's Staff - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4882" />
+	</item>
+	<!-- Sage's Staff - Magic Weakness -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4884" />
+	</item>
+	<!-- Pa'agrian Axe - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4885" />
+	</item>
+	<!-- Pa'agrian Axe - Magic Weakness -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4886" />
+	</item>
+	<!-- Deadman's Staff - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4890" />
+	</item>
+	<!-- Ghoul's Staff - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4891" />
+	</item>
+	<!-- Ghoul's Staff - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4892" />
+	</item>
+	<!-- Demon's Staff - Magic Weakness -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4895" />
+	</item>
+	<!-- Sprite's Staff - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="4899" />
+	</item>
+	<!-- Dasparion's Staff - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5596" />
+	</item>
+	<!-- Dasparion's Staff - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5597" />
+	</item>
+	<!-- Dasparion's Staff - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5598" />
+	</item>
+	<!-- Meteor Shower - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5599" />
+	</item>
+	<!-- Meteor Shower - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5600" />
+	</item>
+	<!-- Meteor Shower - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5601" />
+	</item>
+	<!-- Elysian - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5602" />
+	</item>
+	<!-- Elysian - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5603" />
+	</item>
+	<!-- Elysian - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5604" />
+	</item>
+	<!-- Branch of the Mother Tree - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5605" />
+	</item>
+	<!-- Branch of the Mother Tree - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5607" />
+	</item>
+	<!-- Carnage Bow - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5608" />
+	</item>
+	<!-- Carnage Bow - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5609" />
+	</item>
+	<!-- Carnage Bow - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5610" />
+	</item>
+	<!-- Soul Bow - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5611" />
+	</item>
+	<!-- Soul Bow - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5612" />
+	</item>
+	<!-- Soul Bow - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5613" />
+	</item>
+	<!-- Bloody Orchid - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5614" />
+	</item>
+	<!-- Bloody Orchid - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5616" />
+	</item>
+	<!-- Soul Separator - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5617" />
+	</item>
+	<!-- Soul Separator - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5618" />
+	</item>
+	<!-- Soul Separator - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5619" />
+	</item>
+	<!-- Blood Tornado - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5620" />
+	</item>
+	<!-- Blood Tornado - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5621" />
+	</item>
+	<!-- Blood Tornado - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5622" />
+	</item>
+	<!-- Dragon Grinder - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5623" />
+	</item>
+	<!-- Dragon Grinder - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5624" />
+	</item>
+	<!-- Dragon Grinder - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5625" />
+	</item>
+	<!-- Halberd - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5626" />
+	</item>
+	<!-- Halberd - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5627" />
+	</item>
+	<!-- Tallum Glaive - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5632" />
+	</item>
+	<!-- Tallum Glaive - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5633" />
+	</item>
+	<!-- Tallum Blade - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5635" />
+	</item>
+	<!-- Tallum Blade - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5636" />
+	</item>
+	<!-- Tallum Blade - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5637" />
+	</item>
+	<!-- Elemental Sword - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5638" />
+	</item>
+	<!-- Elemental Sword - Empower -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5640" />
+	</item>
+	<!-- Sword of Miracles - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5641" />
+	</item>
+	<!-- Sword of Miracles - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5642" />
+	</item>
+	<!-- Sword of Miracles - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5643" />
+	</item>
+	<!-- Dragon Slayer - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5644" />
+	</item>
+	<!-- Dragon Slayer - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5645" />
+	</item>
+	<!-- Dragon Slayer - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5646" />
+	</item>
+	<!-- Dark Legion's Edge - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5647" />
+	</item>
+	<!-- Dark Legion's Edge - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5648" />
+	</item>
+	<!-- Dark Legion's Edge - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="5649" />
+	</item>
+	<!-- Sword of Limit - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6307" />
+	</item>
+	<!-- Sword of Limit - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6308" />
+	</item>
+	<!-- Sword of Limit - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6309" />
+	</item>
+	<!-- Sword of Whispering Death - Empower -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6310" />
+	</item>
+	<!-- Sword of Whispering Death - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6311" />
+	</item>
+	<!-- Sword of Whispering Death - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6312" />
+	</item>
+	<!-- Homunkulus's Sword - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6313" />
+	</item>
+	<!-- Homunkulus's Sword - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6314" />
+	</item>
+	<!-- Berserker Blade - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6347" />
+	</item>
+	<!-- Berserker Blade - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6348" />
+	</item>
+	<!-- Berserker Blade - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6349" />
+	</item>
+	<!-- Dark Elven Dagger - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6356" />
+	</item>
+	<!-- Stiletto - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6357" />
+	</item>
+	<!-- Crystal Dagger - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6358" />
+	</item>
+	<!-- Demon's Dagger - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6359" />
+	</item>
+	<!-- Forgotten Blade - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6581" />
+	</item>
+	<!-- Forgotten Blade - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6582" />
+	</item>
+	<!-- Forgotten Blade - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6583" />
+	</item>
+	<!-- Basalt Battlehammer - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6585" />
+	</item>
+	<!-- Imperial Staff - Empower -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6587" />
+	</item>
+	<!-- Imperial Staff - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6589" />
+	</item>
+	<!-- Angel Slayer - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6590" />
+	</item>
+	<!-- Angel Slayer - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6592" />
+	</item>
+	<!-- Shining Bow - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6593" />
+	</item>
+	<!-- Shining Bow - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6594" />
+	</item>
+	<!-- Shining Bow - Critical Slow -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6595" />
+	</item>
+	<!-- Dragon Hunter Axe - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6597" />
+	</item>
+	<!-- Saint Spear - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6599" />
+	</item>
+	<!-- Saint Spear - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6600" />
+	</item>
+	<!-- Saint Spear - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6601" />
+	</item>
+	<!-- Demon Splinter - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6602" />
+	</item>
+	<!-- Demon Splinter - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6603" />
+	</item>
+	<!-- Demon Splinter - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6604" />
+	</item>
+	<!-- Heavens Divider - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6605" />
+	</item>
+	<!-- Heavens Divider - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6606" />
+	</item>
+	<!-- Heavens Divider - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6607" />
+	</item>
+	<!-- Arcana Mace - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6608" />
+	</item>
+	<!-- Arcana Mace - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="6610" />
+	</item>
+	<!-- Draconic Bow - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7576" />
+	</item>
+	<!-- Draconic Bow - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7577" />
+	</item>
+	<!-- Draconic Bow - Critical Slow -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7578" />
+	</item>
+	<!-- Stick of Faith - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7701" />
+	</item>
+	<!-- Stick of Faith - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7702" />
+	</item>
+	<!-- Stick of Eternity - Empower -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7704" />
+	</item>
+	<!-- Stick of Eternity - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7705" />
+	</item>
+	<!-- Nirvana Axe - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7707" />
+	</item>
+	<!-- Nirvana Axe - Magic Weakness -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7709" />
+	</item>
+	<!-- Club of Nature - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7710" />
+	</item>
+	<!-- Club of Nature - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7712" />
+	</item>
+	<!-- Mace of Underworld - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7713" />
+	</item>
+	<!-- Mace of Underworld - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7714" />
+	</item>
+	<!-- Mace of Underworld - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7715" />
+	</item>
+	<!-- Inferno Staff - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7716" />
+	</item>
+	<!-- Inferno Staff - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7717" />
+	</item>
+	<!-- Poleaxe - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7719" />
+	</item>
+	<!-- Sword of Valhalla - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7722" />
+	</item>
+	<!-- Sword of Valhalla - Magic Weakness -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7723" />
+	</item>
+	<!-- Soulfire Dirk - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7810" />
+	</item>
+	<!-- Soulfire Dirk - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7811" />
+	</item>
+	<!-- Soulfire Dirk - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7812" />
+	</item>
+	<!-- Hell Knife - Magic Weakness -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="7815" />
+	</item>
+	<!-- Pa'agrian Sword - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8102" />
+	</item>
+	<!-- Pa'agrian Sword - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8103" />
+	</item>
+	<!-- Pa'agrian Sword - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8104" />
+	</item>
+	<!-- Guardian Sword - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8105" />
+	</item>
+	<!-- Guardian Sword - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8106" />
+	</item>
+	<!-- Guardian Sword - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8107" />
+	</item>
+	<!-- Infernal Master - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8108" />
+	</item>
+	<!-- Infernal Master - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8109" />
+	</item>
+	<!-- Infernal Master - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8110" />
+	</item>
+	<!-- Mysterious Sword - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8111" />
+	</item>
+	<!-- Mysterious Sword - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8112" />
+	</item>
+	<!-- Mysterious Sword - Magic Weakness -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8113" />
+	</item>
+	<!-- Ecliptic Sword - Empower -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8114" />
+	</item>
+	<!-- Ecliptic Sword - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8115" />
+	</item>
+	<!-- Ecliptic Sword - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8116" />
+	</item>
+	<!-- Wizard's Tear - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8117" />
+	</item>
+	<!-- Wizard's Tear - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8118" />
+	</item>
+	<!-- Wizard's Tear - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8119" />
+	</item>
+	<!-- Dwarven Hammer - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8120" />
+	</item>
+	<!-- Dwarven Hammer - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8121" />
+	</item>
+	<!-- Dwarven Hammer - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8122" />
+	</item>
+	<!-- Karik Horn - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8123" />
+	</item>
+	<!-- Karik Horn - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8124" />
+	</item>
+	<!-- Karik Horn - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8125" />
+	</item>
+	<!-- Destroyer Hammer - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8126" />
+	</item>
+	<!-- Destroyer Hammer - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8127" />
+	</item>
+	<!-- Destroyer Hammer - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8128" />
+	</item>
+	<!-- Ice Storm Hammer - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8129" />
+	</item>
+	<!-- Ice Storm Hammer - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8130" />
+	</item>
+	<!-- Ice Storm Hammer - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8131" />
+	</item>
+	<!-- Star Buster - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8132" />
+	</item>
+	<!-- Star Buster - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8133" />
+	</item>
+	<!-- Star Buster - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8134" />
+	</item>
+	<!-- Doom Crusher - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8135" />
+	</item>
+	<!-- Doom Crusher - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8136" />
+	</item>
+	<!-- Doom Crusher - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8137" />
+	</item>
+	<!-- Ecliptic Axe - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8138" />
+	</item>
+	<!-- Ecliptic Axe - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8139" />
+	</item>
+	<!-- Ecliptic Axe - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8140" />
+	</item>
+	<!-- Spell Breaker - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8141" />
+	</item>
+	<!-- Spell Breaker - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8143" />
+	</item>
+	<!-- Kaim Vanul's Bones - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8144" />
+	</item>
+	<!-- Kaim Vanul's Bones - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8145" />
+	</item>
+	<!-- Kaim Vanul's Bones - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8146" />
+	</item>
+	<!-- Spiritual Eye - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8147" />
+	</item>
+	<!-- Spiritual Eye - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8149" />
+	</item>
+	<!-- Flaming Dragon Skull - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8150" />
+	</item>
+	<!-- Flaming Dragon Skull - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8151" />
+	</item>
+	<!-- Flaming Dragon Skull - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8152" />
+	</item>
+	<!-- Sirra's Blade - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8788" />
+	</item>
+	<!-- Sirra's Blade - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8789" />
+	</item>
+	<!-- Sirra's Blade - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8790" />
+	</item>
+	<!-- Sword of Ipos - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8791" />
+	</item>
+	<!-- Sword of Ipos - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8792" />
+	</item>
+	<!-- Sword of Ipos - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8793" />
+	</item>
+	<!-- Barakiel's Axe - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8794" />
+	</item>
+	<!-- Barakiel's Axe - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8795" />
+	</item>
+	<!-- Barakiel's Axe - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8796" />
+	</item>
+	<!-- Behemoth's Tuning Fork - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8797" />
+	</item>
+	<!-- Behemoth's Tuning Fork - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8798" />
+	</item>
+	<!-- Behemoth's Tuning Fork - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8799" />
+	</item>
+	<!-- Naga Storm - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8800" />
+	</item>
+	<!-- Naga Storm - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8801" />
+	</item>
+	<!-- Tiphon's Spear - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8803" />
+	</item>
+	<!-- Shyeed's Bow - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8806" />
+	</item>
+	<!-- Shyeed's Bow - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8807" />
+	</item>
+	<!-- Shyeed's Bow - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8808" />
+	</item>
+	<!-- Sobekk's Hurricane - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8809" />
+	</item>
+	<!-- Sobekk's Hurricane - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8810" />
+	</item>
+	<!-- Sobekk's Hurricane - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8811" />
+	</item>
+	<!-- Themis' Tongue - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8812" />
+	</item>
+	<!-- Cabrio's Hand - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8815" />
+	</item>
+	<!-- Cabrio's Hand - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8816" />
+	</item>
+	<!-- Cabrio's Hand - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8817" />
+	</item>
+	<!-- Daimon Crystal - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8818" />
+	</item>
+	<!-- Daimon Crystal - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="8819" />
+	</item>
+	<!-- Soldat Estoc - Critical Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9229" />
+	</item>
+	<!-- Soldat Estoc - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9230" />
+	</item>
+	<!-- Soldat Estoc - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9231" />
+	</item>
+	<!-- Schlager - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9233" />
+	</item>
+	<!-- Schlager - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9234" />
+	</item>
+	<!-- Schlager - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9235" />
+	</item>
+	<!-- Arbalest - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9237" />
+	</item>
+	<!-- Arbalest - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9238" />
+	</item>
+	<!-- Arbalest - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9239" />
+	</item>
+	<!-- Chevalier Rapier - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9241" />
+	</item>
+	<!-- Chevalier Rapier - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9243" />
+	</item>
+	<!-- Chevalier Rapier - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9245" />
+	</item>
+	<!-- Chevalier Rapier - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9246" />
+	</item>
+	<!-- Chevalier Rapier - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9247" />
+	</item>
+	<!-- Chevalier Rapier - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9249" />
+	</item>
+	<!-- Chevalier Rapier - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9250" />
+	</item>
+	<!-- Chevalier Rapier - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9251" />
+	</item>
+	<!-- Chevalier Rapier - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9253" />
+	</item>
+	<!-- Chevalier Rapier - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9254" />
+	</item>
+	<!-- Chevalier Rapier - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9255" />
+	</item>
+	<!-- Ballista - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9257" />
+	</item>
+	<!-- Ballista - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9259" />
+	</item>
+	<!-- Ballista - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9261" />
+	</item>
+	<!-- Ballista - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9263" />
+	</item>
+	<!-- Blinzlasher - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9265" />
+	</item>
+	<!-- Blinzlasher - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9266" />
+	</item>
+	<!-- Blinzlasher - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9267" />
+	</item>
+	<!-- Blinzlasher - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9269" />
+	</item>
+	<!-- Blinzlasher - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9270" />
+	</item>
+	<!-- Blinzlasher - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9271" />
+	</item>
+	<!-- Blinzlasher - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9273" />
+	</item>
+	<!-- Blinzlasher - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9274" />
+	</item>
+	<!-- Blinzlasher - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9275" />
+	</item>
+	<!-- Blinzlasher - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9277" />
+	</item>
+	<!-- Blinzlasher - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9278" />
+	</item>
+	<!-- Blinzlasher - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9279" />
+	</item>
+	<!-- Blinzlasher - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9281" />
+	</item>
+	<!-- Blinzlasher - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9282" />
+	</item>
+	<!-- Blinzlasher - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9283" />
+	</item>
+	<!-- Immortal Edge - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9285" />
+	</item>
+	<!-- Immortal Edge - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9286" />
+	</item>
+	<!-- Immortal Edge - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9287" />
+	</item>
+	<!-- Tathlum - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9289" />
+	</item>
+	<!-- Tathlum - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9290" />
+	</item>
+	<!-- Admiral's Estoc - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9293" />
+	</item>
+	<!-- Admiral's Estoc - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9294" />
+	</item>
+	<!-- Admiral's Estoc - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9295" />
+	</item>
+	<!-- Saber Tooth - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9297" />
+	</item>
+	<!-- Saber Tooth - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9298" />
+	</item>
+	<!-- Saber Tooth - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9299" />
+	</item>
+	<!-- Sharpshooter - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9301" />
+	</item>
+	<!-- Sharpshooter - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9303" />
+	</item>
+	<!-- Military Fleuret - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9305" />
+	</item>
+	<!-- Military Fleuret - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9306" />
+	</item>
+	<!-- Innominate Victory - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9309" />
+	</item>
+	<!-- Innominate Victory - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9310" />
+	</item>
+	<!-- Innominate Victory - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9311" />
+	</item>
+	<!-- Peacemaker - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9313" />
+	</item>
+	<!-- Peacemaker - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9314" />
+	</item>
+	<!-- Colichemarde - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9317" />
+	</item>
+	<!-- Colichemarde - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9318" />
+	</item>
+	<!-- Colichemarde - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9319" />
+	</item>
+	<!-- Dismantler - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9321" />
+	</item>
+	<!-- Dismantler - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9322" />
+	</item>
+	<!-- Dismantler - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9323" />
+	</item>
+	<!-- Hell Hound - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9325" />
+	</item>
+	<!-- Hell Hound - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9326" />
+	</item>
+	<!-- Hell Hound - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9327" />
+	</item>
+	<!-- White Lightning - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9329" />
+	</item>
+	<!-- White Lightning - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9330" />
+	</item>
+	<!-- White Lightning - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9331" />
+	</item>
+	<!-- Divine Pain - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9333" />
+	</item>
+	<!-- Divine Pain - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9334" />
+	</item>
+	<!-- Divine Pain - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9335" />
+	</item>
+	<!-- Doomchanter - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9337" />
+	</item>
+	<!-- Doomchanter - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9338" />
+	</item>
+	<!-- Doomchanter - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9339" />
+	</item>
+	<!-- Lacerator - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9341" />
+	</item>
+	<!-- Lacerator - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9342" />
+	</item>
+	<!-- Lacerator - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9343" />
+	</item>
+	<!-- Undertaker - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9345" />
+	</item>
+	<!-- Undertaker - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9346" />
+	</item>
+	<!-- Undertaker - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9347" />
+	</item>
+	<!-- Reaper - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9349" />
+	</item>
+	<!-- Reaper - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9350" />
+	</item>
+	<!-- Reaper - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9351" />
+	</item>
+	<!-- Éclair Bijou - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9353" />
+	</item>
+	<!-- Éclair Bijou - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9354" />
+	</item>
+	<!-- Éclair Bijou - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9355" />
+	</item>
+	<!-- Durendal - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9357" />
+	</item>
+	<!-- Durendal - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9358" />
+	</item>
+	<!-- Durendal - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9359" />
+	</item>
+	<!-- Screaming Vengeance - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9361" />
+	</item>
+	<!-- Screaming Vengeance - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9362" />
+	</item>
+	<!-- Screaming Vengeance - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9363" />
+	</item>
+	<!-- Laevateinn - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9365" />
+	</item>
+	<!-- Laevateinn - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9366" />
+	</item>
+	<!-- Laevateinn - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9367" />
+	</item>
+	<!-- Gram - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9369" />
+	</item>
+	<!-- Gram - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9370" />
+	</item>
+	<!-- Gram - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9371" />
+	</item>
+	<!-- Sarunga - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9373" />
+	</item>
+	<!-- Sarunga - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9374" />
+	</item>
+	<!-- Sarunga - Critical Slow -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9375" />
+	</item>
+	<!-- Dynasty Rapier - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9377" />
+	</item>
+	<!-- Dynasty Rapier - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9378" />
+	</item>
+	<!-- Dynasty Rapier - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9379" />
+	</item>
+	<!-- Dynasty Ancient Sword - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9381" />
+	</item>
+	<!-- Dynasty Ancient Sword - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9382" />
+	</item>
+	<!-- Dynasty Ancient Sword - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9383" />
+	</item>
+	<!-- Dynasty Crossbow - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9385" />
+	</item>
+	<!-- Dynasty Crossbow - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9386" />
+	</item>
+	<!-- Dynasty Crossbow - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9387" />
+	</item>
+	<!-- Dynasty Sword - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9854" />
+	</item>
+	<!-- Dynasty Sword - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9855" />
+	</item>
+	<!-- Dynasty Sword - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9856" />
+	</item>
+	<!-- Dynasty Blade - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9857" />
+	</item>
+	<!-- Dynasty Blade - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9858" />
+	</item>
+	<!-- Dynasty Blade - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9859" />
+	</item>
+	<!-- Dynasty Phantom - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9860" />
+	</item>
+	<!-- Dynasty Phantom - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9861" />
+	</item>
+	<!-- Dynasty Phantom - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9862" />
+	</item>
+	<!-- Dynasty Bow - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9863" />
+	</item>
+	<!-- Dynasty Bow - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9864" />
+	</item>
+	<!-- Dynasty Bow - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9865" />
+	</item>
+	<!-- Dynasty Knife - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9866" />
+	</item>
+	<!-- Dynasty Knife - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9867" />
+	</item>
+	<!-- Dynasty Knife - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9868" />
+	</item>
+	<!-- Dynasty Halberd - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9869" />
+	</item>
+	<!-- Dynasty Halberd - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9870" />
+	</item>
+	<!-- Dynasty Halberd - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9871" />
+	</item>
+	<!-- Dynasty Cudgel - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9872" />
+	</item>
+	<!-- Dynasty Cudgel - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9873" />
+	</item>
+	<!-- Dynasty Cudgel - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9874" />
+	</item>
+	<!-- Dynasty Mace - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9875" />
+	</item>
+	<!-- Dynasty Mace - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9876" />
+	</item>
+	<!-- Dynasty Mace - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9877" />
+	</item>
+	<!-- Dynasty Bagh-Nakh - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9878" />
+	</item>
+	<!-- Dynasty Bagh-Nakh - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9879" />
+	</item>
+	<!-- Dynasty Bagh-Nakh - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="9880" />
+	</item>
+	<!-- Icarus Sawsword - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10434" />
+	</item>
+	<!-- Icarus Sawsword - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10435" />
+	</item>
+	<!-- Icarus Sawsword - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10436" />
+	</item>
+	<!-- Icarus Heavy Arms - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10437" />
+	</item>
+	<!-- Icarus Heavy Arms - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10438" />
+	</item>
+	<!-- Icarus Heavy Arms - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10439" />
+	</item>
+	<!-- Icarus Spirit - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10440" />
+	</item>
+	<!-- Icarus Spirit - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10441" />
+	</item>
+	<!-- Icarus Spirit - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10442" />
+	</item>
+	<!-- Icarus Spitter - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10443" />
+	</item>
+	<!-- Icarus Spitter - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10444" />
+	</item>
+	<!-- Icarus Spitter - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10445" />
+	</item>
+	<!-- Icarus Disperser - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10446" />
+	</item>
+	<!-- Icarus Disperser - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10447" />
+	</item>
+	<!-- Icarus Disperser - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10448" />
+	</item>
+	<!-- Icarus Trident - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10449" />
+	</item>
+	<!-- Icarus Trident - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10450" />
+	</item>
+	<!-- Icarus Trident - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10451" />
+	</item>
+	<!-- Icarus Hammer - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10452" />
+	</item>
+	<!-- Icarus Hammer - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10453" />
+	</item>
+	<!-- Icarus Hammer - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10454" />
+	</item>
+	<!-- Icarus Hall - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10455" />
+	</item>
+	<!-- Icarus Hall - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10456" />
+	</item>
+	<!-- Icarus Hall - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10457" />
+	</item>
+	<!-- Icarus Hand - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10458" />
+	</item>
+	<!-- Icarus Hand - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10459" />
+	</item>
+	<!-- Icarus Hand - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10460" />
+	</item>
+	<!-- Icarus Stinger - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10461" />
+	</item>
+	<!-- Icarus Stinger - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10462" />
+	</item>
+	<!-- Icarus Stinger - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10463" />
+	</item>
+	<!-- Icarus Wingblade - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10464" />
+	</item>
+	<!-- Icarus Wingblade - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10465" />
+	</item>
+	<!-- Icarus Wingblade - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10466" />
+	</item>
+	<!-- Icarus Shooter - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10467" />
+	</item>
+	<!-- Icarus Shooter - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10468" />
+	</item>
+	<!-- Icarus Shooter - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10469" />
+	</item>
+	<!-- Dynasty Staff - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10527" />
+	</item>
+	<!-- Dynasty Staff - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10528" />
+	</item>
+	<!-- Dynasty Staff - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10529" />
+	</item>
+	<!-- Dynasty Crusher - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10530" />
+	</item>
+	<!-- Dynasty Crusher - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10531" />
+	</item>
+	<!-- Dynasty Crusher - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10532" />
+	</item>
+	<!-- Great Sword - Lightning -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10870" />
+	</item>
+	<!-- Great Sword - Lightning - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10871" />
+	</item>
+	<!-- Great Sword - Lightning - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10872" />
+	</item>
+	<!-- Great Sword - Lightning - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10873" />
+	</item>
+	<!-- Great Axe - Thunder - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10875" />
+	</item>
+	<!-- Great Axe - Thunder - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10876" />
+	</item>
+	<!-- Great Axe - Thunder - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10877" />
+	</item>
+	<!-- Innominate Victory - Lightning -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10882" />
+	</item>
+	<!-- Innominate Victory - Lightning - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10883" />
+	</item>
+	<!-- Innominate Victory - Lightning - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10884" />
+	</item>
+	<!-- Innominate Victory - Lightning - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10885" />
+	</item>
+	<!-- Dark Elven Long Bow - Concentration - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10887" />
+	</item>
+	<!-- Dark Elven Long Bow - Concentration - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10888" />
+	</item>
+	<!-- Sword of Valhalla - Nature - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10894" />
+	</item>
+	<!-- Sword of Valhalla - Nature - Magic Weakness -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10895" />
+	</item>
+	<!-- Spell Breaker - Hail - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10899" />
+	</item>
+	<!-- Spell Breaker - Hail - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10901" />
+	</item>
+	<!-- Arthro Nail - Destruction - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10903" />
+	</item>
+	<!-- Arthro Nail - Destruction - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10904" />
+	</item>
+	<!-- Arthro Nail - Destruction - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10905" />
+	</item>
+	<!-- Ice Storm Hammer - Lightning -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10906" />
+	</item>
+	<!-- Ice Storm Hammer - Lightning - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10907" />
+	</item>
+	<!-- Ice Storm Hammer - Lightning - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10908" />
+	</item>
+	<!-- Ice Storm Hammer - Lightning - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10909" />
+	</item>
+	<!-- Military Fleuret - Destruction - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10913" />
+	</item>
+	<!-- Military Fleuret - Destruction - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10914" />
+	</item>
+	<!-- Sprite's Staff - Hail - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10919" />
+	</item>
+	<!-- Kris - Confusion - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10927" />
+	</item>
+	<!-- Kris - Confusion - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10928" />
+	</item>
+	<!-- Keshanberk - Destruction - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10931" />
+	</item>
+	<!-- Keshanberk - Destruction - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10932" />
+	</item>
+	<!-- Peacemaker - Concentration - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10935" />
+	</item>
+	<!-- Peacemaker - Concentration - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10936" />
+	</item>
+	<!-- Heavy War Axe - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10938" />
+	</item>
+	<!-- Heavy War Axe - Earth - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10939" />
+	</item>
+	<!-- Heavy War Axe - Earth - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10940" />
+	</item>
+	<!-- Heavy War Axe - Earth - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10941" />
+	</item>
+	<!-- Hell Knife - Confusion - Magic Weakness -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10945" />
+	</item>
+	<!-- Guardian Sword - Great Gale - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10956" />
+	</item>
+	<!-- Guardian Sword - Great Gale - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10957" />
+	</item>
+	<!-- Guardian Sword - Great Gale - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10958" />
+	</item>
+	<!-- Sword of Damascus - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10959" />
+	</item>
+	<!-- Sword of Damascus - Earth - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10960" />
+	</item>
+	<!-- Sword of Damascus - Earth - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10961" />
+	</item>
+	<!-- Sword of Damascus - Earth - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10962" />
+	</item>
+	<!-- Dismantler - Great Gale - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10964" />
+	</item>
+	<!-- Dismantler - Great Gale - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10965" />
+	</item>
+	<!-- Dismantler - Great Gale - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10966" />
+	</item>
+	<!-- Lance - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10967" />
+	</item>
+	<!-- Lance - Earth - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10968" />
+	</item>
+	<!-- Lance - Earth - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10969" />
+	</item>
+	<!-- Lance - Earth - Towering Blow -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10970" />
+	</item>
+	<!-- Bellion Cestus - Great Gale - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10972" />
+	</item>
+	<!-- Bellion Cestus - Great Gale - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10973" />
+	</item>
+	<!-- Bellion Cestus - Great Gale - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10974" />
+	</item>
+	<!-- Staff of Evil Spirits - Holy Spirit -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10975" />
+	</item>
+	<!-- Staff of Evil Spirits - Holy Spirit - Magic Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10976" />
+	</item>
+	<!-- Staff of Evil Spirits - Holy Spirit - Blessed Body -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10977" />
+	</item>
+	<!-- Staff of Evil Spirits - Holy Spirit - Magic Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10978" />
+	</item>
+	<!-- Deadman's Glory - Landslide - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10980" />
+	</item>
+	<!-- Deadman's Glory - Landslide - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10981" />
+	</item>
+	<!-- Deadman's Glory - Landslide - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10982" />
+	</item>
+	<!-- Star Buster - Great Gale - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10984" />
+	</item>
+	<!-- Star Buster - Great Gale - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10985" />
+	</item>
+	<!-- Star Buster - Great Gale - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10986" />
+	</item>
+	<!-- Art of Battle Axe - Landslide - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10989" />
+	</item>
+	<!-- Art of Battle Axe - Landslide - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10990" />
+	</item>
+	<!-- Art of Battle Axe - Landslide - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10991" />
+	</item>
+	<!-- Demon's Dagger - Great Gale - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10993" />
+	</item>
+	<!-- Demon's Dagger - Great Gale - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10994" />
+	</item>
+	<!-- Demon's Dagger - Great Gale - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10996" />
+	</item>
+	<!-- Kaim Vanul's Bones - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10997" />
+	</item>
+	<!-- Kaim Vanul's Bones - Earth - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10998" />
+	</item>
+	<!-- Kaim Vanul's Bones - Earth - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="10999" />
+	</item>
+	<!-- Kaim Vanul's Bones - Earth - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11000" />
+	</item>
+	<!-- Colichemarde - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11001" />
+	</item>
+	<!-- Colichemarde - Earth - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11002" />
+	</item>
+	<!-- Colichemarde - Earth - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11003" />
+	</item>
+	<!-- Colichemarde - Earth - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11004" />
+	</item>
+	<!-- Wizard's Tear - Cleverness - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11006" />
+	</item>
+	<!-- Wizard's Tear - Cleverness - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11007" />
+	</item>
+	<!-- Wizard's Tear - Cleverness - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11008" />
+	</item>
+	<!-- Bow of Peril - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11009" />
+	</item>
+	<!-- Bow of Peril - Earth - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11010" />
+	</item>
+	<!-- Bow of Peril - Earth - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11011" />
+	</item>
+	<!-- Bow of Peril - Earth - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11012" />
+	</item>
+	<!-- Hell Hound - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11013" />
+	</item>
+	<!-- Hell Hound - Earth - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11014" />
+	</item>
+	<!-- Hell Hound - Earth - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11015" />
+	</item>
+	<!-- Hell Hound - Earth - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11016" />
+	</item>
+	<!-- Dasparion's Staff - Hail - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11018" />
+	</item>
+	<!-- Dasparion's Staff - Hail - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11019" />
+	</item>
+	<!-- Dasparion's Staff - Hail - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11020" />
+	</item>
+	<!-- Doomchanter - Concentration - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11022" />
+	</item>
+	<!-- Doomchanter - Concentration - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11023" />
+	</item>
+	<!-- Doomchanter - Concentration - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11024" />
+	</item>
+	<!-- White Lightning - Destruction - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11026" />
+	</item>
+	<!-- White Lightning - Destruction - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11027" />
+	</item>
+	<!-- White Lightning - Destruction - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11028" />
+	</item>
+	<!-- Meteor Shower - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11029" />
+	</item>
+	<!-- Meteor Shower - Earth - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11030" />
+	</item>
+	<!-- Meteor Shower - Earth - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11031" />
+	</item>
+	<!-- Meteor Shower - Earth - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11032" />
+	</item>
+	<!-- Blood Tornado - Destruction - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11034" />
+	</item>
+	<!-- Blood Tornado - Destruction - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11035" />
+	</item>
+	<!-- Blood Tornado - Destruction - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11036" />
+	</item>
+	<!-- Bloody Orchid - Confusion - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11038" />
+	</item>
+	<!-- Bloody Orchid - Confusion - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11040" />
+	</item>
+	<!-- Elemental Sword - Hail - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11042" />
+	</item>
+	<!-- Elemental Sword - Hail - Empower -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11044" />
+	</item>
+	<!-- Spiritual Eye - Hail - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11046" />
+	</item>
+	<!-- Spiritual Eye - Hail - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11048" />
+	</item>
+	<!-- Infernal Master - Concentration - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11050" />
+	</item>
+	<!-- Infernal Master - Concentration - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11051" />
+	</item>
+	<!-- Infernal Master - Concentration - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11052" />
+	</item>
+	<!-- Carnage Bow - Concentration - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11054" />
+	</item>
+	<!-- Carnage Bow - Concentration - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11055" />
+	</item>
+	<!-- Carnage Bow - Concentration - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11056" />
+	</item>
+	<!-- Tallum Blade - Destruction - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11059" />
+	</item>
+	<!-- Tallum Blade - Destruction - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11060" />
+	</item>
+	<!-- Tallum Blade - Destruction - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11061" />
+	</item>
+	<!-- Destroyer Hammer - Lightning -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11062" />
+	</item>
+	<!-- Destroyer Hammer - Lightning - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11063" />
+	</item>
+	<!-- Destroyer Hammer - Lightning - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11064" />
+	</item>
+	<!-- Destroyer Hammer - Lightning - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11065" />
+	</item>
+	<!-- Divine Pain - Concentration - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11067" />
+	</item>
+	<!-- Divine Pain - Concentration - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11068" />
+	</item>
+	<!-- Divine Pain - Concentration - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11069" />
+	</item>
+	<!-- Halberd - Lightning -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11070" />
+	</item>
+	<!-- Halberd - Lightning - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11071" />
+	</item>
+	<!-- Halberd - Lightning - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11072" />
+	</item>
+	<!-- Halberd - Lightning - Wide Blow -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11073" />
+	</item>
+	<!-- Lacerator - Thunder - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11076" />
+	</item>
+	<!-- Lacerator - Thunder - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11077" />
+	</item>
+	<!-- Lacerator - Thunder - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11078" />
+	</item>
+	<!-- Dark Legion's Edge - Thunder - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11081" />
+	</item>
+	<!-- Dark Legion's Edge - Thunder - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11082" />
+	</item>
+	<!-- Dark Legion's Edge - Thunder - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11083" />
+	</item>
+	<!-- Undertaker - Evil Spirit - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11085" />
+	</item>
+	<!-- Undertaker - Evil Spirit - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11086" />
+	</item>
+	<!-- Undertaker - Evil Spirit - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11087" />
+	</item>
+	<!-- Doom Crusher - Thunder - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11089" />
+	</item>
+	<!-- Doom Crusher - Thunder - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11090" />
+	</item>
+	<!-- Doom Crusher - Thunder - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11091" />
+	</item>
+	<!-- Dragon Grinder - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11092" />
+	</item>
+	<!-- Dragon Grinder - Earth - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11093" />
+	</item>
+	<!-- Dragon Grinder - Earth - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11094" />
+	</item>
+	<!-- Dragon Grinder - Earth - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11095" />
+	</item>
+	<!-- Dragon Slayer - Evil Spirit - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11097" />
+	</item>
+	<!-- Dragon Slayer - Evil Spirit - Critical Bleed -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11098" />
+	</item>
+	<!-- Dragon Slayer - Evil Spirit - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11099" />
+	</item>
+	<!-- Flaming Dragon Skull - Wisdom - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11101" />
+	</item>
+	<!-- Flaming Dragon Skull - Wisdom - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11102" />
+	</item>
+	<!-- Flaming Dragon Skull - Wisdom - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11103" />
+	</item>
+	<!-- Branch of the Mother Tree - Nature - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11105" />
+	</item>
+	<!-- Branch of the Mother Tree - Nature - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11107" />
+	</item>
+	<!-- Sword of Miracles - Holy Spirit -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11108" />
+	</item>
+	<!-- Sword of Miracles - Holy Spirit - M. Atk. -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11109" />
+	</item>
+	<!-- Sword of Miracles - Holy Spirit - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11110" />
+	</item>
+	<!-- Sword of Miracles - Holy Spirit - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11111" />
+	</item>
+	<!-- Reaper - Clairvoyance - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11113" />
+	</item>
+	<!-- Reaper - Clairvoyance - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11114" />
+	</item>
+	<!-- Reaper - Clairvoyance - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11115" />
+	</item>
+	<!-- Soul Separator - On Fire - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11117" />
+	</item>
+	<!-- Soul Separator - On Fire - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11118" />
+	</item>
+	<!-- Soul Separator - On Fire - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11119" />
+	</item>
+	<!-- Elysian - Great Gale - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11121" />
+	</item>
+	<!-- Elysian - Great Gale - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11122" />
+	</item>
+	<!-- Elysian - Great Gale - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11123" />
+	</item>
+	<!-- Soul Bow - Clairvoyance - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11125" />
+	</item>
+	<!-- Soul Bow - Clairvoyance - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11126" />
+	</item>
+	<!-- Soul Bow - Clairvoyance - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11127" />
+	</item>
+	<!-- Tallum Glaive - On Fire - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11129" />
+	</item>
+	<!-- Tallum Glaive - On Fire - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11130" />
+	</item>
+	<!-- Naga Storm - Molar - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11134" />
+	</item>
+	<!-- Naga Storm - Molar - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11135" />
+	</item>
+	<!-- Daimon Crystal - Wisdom - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11138" />
+	</item>
+	<!-- Daimon Crystal - Wisdom - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11139" />
+	</item>
+	<!-- Barakiel's Axe - On Fire - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11142" />
+	</item>
+	<!-- Barakiel's Axe - On Fire - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11143" />
+	</item>
+	<!-- Barakiel's Axe - On Fire - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11144" />
+	</item>
+	<!-- Screaming Vengeance - Concentration - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11146" />
+	</item>
+	<!-- Screaming Vengeance - Concentration - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11147" />
+	</item>
+	<!-- Screaming Vengeance - Concentration - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11148" />
+	</item>
+	<!-- Behemoth's Tuning Fork - Destruction - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11150" />
+	</item>
+	<!-- Behemoth's Tuning Fork - Destruction - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11151" />
+	</item>
+	<!-- Behemoth's Tuning Fork - Destruction - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11152" />
+	</item>
+	<!-- Bultgang - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11153" />
+	</item>
+	<!-- Bultgang - Earth - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11154" />
+	</item>
+	<!-- Bultgang - Earth - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11155" />
+	</item>
+	<!-- Bultgang - Earth - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11156" />
+	</item>
+	<!-- Shyeed's Bow - Concentration - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11158" />
+	</item>
+	<!-- Shyeed's Bow - Concentration - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11159" />
+	</item>
+	<!-- Shyeed's Bow - Concentration - Quick Recovery -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11160" />
+	</item>
+	<!-- Sword of Ipos - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11161" />
+	</item>
+	<!-- Sword of Ipos - Earth - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11162" />
+	</item>
+	<!-- Sword of Ipos - Earth - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11163" />
+	</item>
+	<!-- Sword of Ipos - Earth - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11164" />
+	</item>
+	<!-- Sobekk's Hurricane - Landslide - Rsk. Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11166" />
+	</item>
+	<!-- Sobekk's Hurricane - Landslide - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11167" />
+	</item>
+	<!-- Sobekk's Hurricane - Landslide - Critical Drain -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11168" />
+	</item>
+	<!-- Sirra's Blade - Landslide - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11170" />
+	</item>
+	<!-- Sirra's Blade - Landslide - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11171" />
+	</item>
+	<!-- Sirra's Blade - Landslide - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11172" />
+	</item>
+	<!-- Éclair Bijou - Landslide - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11174" />
+	</item>
+	<!-- Éclair Bijou - Landslide - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11175" />
+	</item>
+	<!-- Éclair Bijou - Landslide - Critical Poison -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11176" />
+	</item>
+	<!-- Tiphon's Spear - Landslide - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11178" />
+	</item>
+	<!-- Themis' Tongue - Cleverness - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11183" />
+	</item>
+	<!-- Cabrio's Hand - Cleverness - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11187" />
+	</item>
+	<!-- Cabrio's Hand - Cleverness - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11188" />
+	</item>
+	<!-- Cabrio's Hand - Cleverness - Magic Silence -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11189" />
+	</item>
+	<!-- Gram - Thunder - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11191" />
+	</item>
+	<!-- Gram - Thunder - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11192" />
+	</item>
+	<!-- Gram - Thunder - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11193" />
+	</item>
+	<!-- Demon Splinter - Thunder - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11195" />
+	</item>
+	<!-- Demon Splinter - Thunder - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11196" />
+	</item>
+	<!-- Demon Splinter - Thunder - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11197" />
+	</item>
+	<!-- Draconic Bow - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11198" />
+	</item>
+	<!-- Draconic Bow - Earth - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11199" />
+	</item>
+	<!-- Draconic Bow - Earth - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11200" />
+	</item>
+	<!-- Draconic Bow - Earth - Critical Slow -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11201" />
+	</item>
+	<!-- Dragon Hunter Axe - Thunder - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11204" />
+	</item>
+	<!-- Laevateinn - Lightning -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11206" />
+	</item>
+	<!-- Laevateinn - Lightning - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11207" />
+	</item>
+	<!-- Laevateinn - Lightning - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11208" />
+	</item>
+	<!-- Laevateinn - Lightning - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11209" />
+	</item>
+	<!-- Basalt Battlehammer - Concentration - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11212" />
+	</item>
+	<!-- Sarunga - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11214" />
+	</item>
+	<!-- Sarunga - Earth - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11215" />
+	</item>
+	<!-- Sarunga - Earth - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11216" />
+	</item>
+	<!-- Sarunga - Earth - Critical Slow -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11217" />
+	</item>
+	<!-- Saint Spear - Destruction - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11219" />
+	</item>
+	<!-- Saint Spear - Destruction - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11220" />
+	</item>
+	<!-- Saint Spear - Destruction - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11221" />
+	</item>
+	<!-- Arcana Mace - Nature - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11223" />
+	</item>
+	<!-- Arcana Mace - Nature - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11225" />
+	</item>
+	<!-- Angel Slayer - Concentration - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11227" />
+	</item>
+	<!-- Angel Slayer - Concentration - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11229" />
+	</item>
+	<!-- Imperial Staff - Nature - Empower -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11231" />
+	</item>
+	<!-- Imperial Staff - Nature - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11233" />
+	</item>
+	<!-- Tallum Blade*Dark Legion's Edge - Lightning -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11234" />
+	</item>
+	<!-- Forgotten Blade - Lightning -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11235" />
+	</item>
+	<!-- Forgotten Blade - Lightning - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11236" />
+	</item>
+	<!-- Forgotten Blade - Lightning - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11237" />
+	</item>
+	<!-- Forgotten Blade - Lightning - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11238" />
+	</item>
+	<!-- Heaven's Divider - Thunder - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11240" />
+	</item>
+	<!-- Heaven's Divider - Thunder - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11241" />
+	</item>
+	<!-- Heaven's Divider - Thunder - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11242" />
+	</item>
+	<!-- Dynasty Ancient Sword - Great Gale - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11244" />
+	</item>
+	<!-- Dynasty Ancient Sword - Great Gale - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11245" />
+	</item>
+	<!-- Dynasty Ancient Sword - Great Gale - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11246" />
+	</item>
+	<!-- Dynasty Knife - Great Gale - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11248" />
+	</item>
+	<!-- Dynasty Knife - Great Gale - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11249" />
+	</item>
+	<!-- Dynasty Knife - Great Gale - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11250" />
+	</item>
+	<!-- Dynasty Dual Sword - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11251" />
+	</item>
+	<!-- Dynasty Rapier - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11252" />
+	</item>
+	<!-- Dynasty Rapier - Earth - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11253" />
+	</item>
+	<!-- Dynasty Rapier - Earth - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11254" />
+	</item>
+	<!-- Dynasty Rapier - Earth - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11255" />
+	</item>
+	<!-- Dynasty Mace - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11256" />
+	</item>
+	<!-- Dynasty Mace - Earth - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11257" />
+	</item>
+	<!-- Dynasty Mace - Earth - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11258" />
+	</item>
+	<!-- Dynasty Mace - Earth - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11259" />
+	</item>
+	<!-- Dynasty Bagh-Nakh - Great Gale - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11261" />
+	</item>
+	<!-- Dynasty Bagh-Nakh - Great Gale - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11262" />
+	</item>
+	<!-- Dynasty Bagh-Nakh - Great Gale - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11263" />
+	</item>
+	<!-- Dynasty Bow - Great Gale - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11265" />
+	</item>
+	<!-- Dynasty Bow - Great Gale - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11266" />
+	</item>
+	<!-- Dynasty Bow - Great Gale - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11267" />
+	</item>
+	<!-- Dynasty Blade - Great Gale - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11269" />
+	</item>
+	<!-- Dynasty Blade - Great Gale - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11270" />
+	</item>
+	<!-- Dynasty Blade - Great Gale - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11271" />
+	</item>
+	<!-- Dynasty Sword - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11272" />
+	</item>
+	<!-- Dynasty Sword - Earth - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11273" />
+	</item>
+	<!-- Dynasty Sword - Earth - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11274" />
+	</item>
+	<!-- Dynasty Sword - Earth - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11275" />
+	</item>
+	<!-- Dynasty Staff - Holy Spirit -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11276" />
+	</item>
+	<!-- Dynasty Staff - Holy Spirit - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11277" />
+	</item>
+	<!-- Dynasty Staff - Holy Spirit - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11278" />
+	</item>
+	<!-- Dynasty Staff - Holy Spirit - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11279" />
+	</item>
+	<!-- Dynasty Cudgel - Landslide - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11281" />
+	</item>
+	<!-- Dynasty Cudgel - Landslide - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11282" />
+	</item>
+	<!-- Dynasty Cudgel - Landslide - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11283" />
+	</item>
+	<!-- Dynasty Crusher - Great Gale - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11285" />
+	</item>
+	<!-- Dynasty Crusher - Great Gale - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11286" />
+	</item>
+	<!-- Dynasty Crusher - Great Gale - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11287" />
+	</item>
+	<!-- Dynasty Crossbow - Great Gale - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11289" />
+	</item>
+	<!-- Dynasty Crossbow - Great Gale - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11290" />
+	</item>
+	<!-- Dynasty Crossbow - Great Gale - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11291" />
+	</item>
+	<!-- Dynasty Phantom - Nature - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11293" />
+	</item>
+	<!-- Dynasty Phantom - Nature - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11294" />
+	</item>
+	<!-- Dynasty Phantom - Nature - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11295" />
+	</item>
+	<!-- Dynasty Halberd - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11296" />
+	</item>
+	<!-- Dynasty Halberd - Earth - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11297" />
+	</item>
+	<!-- Dynasty Halberd - Earth - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11298" />
+	</item>
+	<!-- Dynasty Halberd - Earth - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11299" />
+	</item>
+	<!-- Icarus Disperser - Confusion - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11302" />
+	</item>
+	<!-- Icarus Disperser - Confusion - Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11303" />
+	</item>
+	<!-- Icarus Disperser - Confusion - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11304" />
+	</item>
+	<!-- Icarus Sawsword - Destruction - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11306" />
+	</item>
+	<!-- Icarus Sawsword - Destruction - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11307" />
+	</item>
+	<!-- Icarus Sawsword - Destruction - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11308" />
+	</item>
+	<!-- Icarus Shooter - Concentration - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11310" />
+	</item>
+	<!-- Icarus Shooter - Concentration - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11311" />
+	</item>
+	<!-- Icarus Shooter - Concentration - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11312" />
+	</item>
+	<!-- Icarus Stinger - Destruction - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11314" />
+	</item>
+	<!-- Icarus Stinger - Destruction - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11315" />
+	</item>
+	<!-- Icarus Stinger - Destruction - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11316" />
+	</item>
+	<!-- Icarus Spirit - Nature - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11318" />
+	</item>
+	<!-- Icarus Spirit - Nature - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11319" />
+	</item>
+	<!-- Icarus Spirit - Nature - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11320" />
+	</item>
+	<!-- Icarus Spitter - Concentration - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11322" />
+	</item>
+	<!-- Icarus Spitter - Concentration - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11323" />
+	</item>
+	<!-- Icarus Spitter - Concentration - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11324" />
+	</item>
+	<!-- Icarus Wingblade - Lightning -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11325" />
+	</item>
+	<!-- Icarus Wingblade - Lightning - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11326" />
+	</item>
+	<!-- Icarus Wingblade - Lightning - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11327" />
+	</item>
+	<!-- Icarus Wingblade - Lightning - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11328" />
+	</item>
+	<!-- Icarus Trident - Thunder - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11330" />
+	</item>
+	<!-- Icarus Trident - Thunder - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11331" />
+	</item>
+	<!-- Icarus Trident - Thunder - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11332" />
+	</item>
+	<!-- Icarus Hammer - Earth -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11333" />
+	</item>
+	<!-- Icarus Hammer - Earth - Anger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11334" />
+	</item>
+	<!-- Icarus Hammer - Earth - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11335" />
+	</item>
+	<!-- Icarus Hammer - Earth - Rsk. Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11336" />
+	</item>
+	<!-- Icarus Hand - Destruction - Rsk. Evasion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11338" />
+	</item>
+	<!-- Icarus Hand - Destruction - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11339" />
+	</item>
+	<!-- Icarus Hand - Destruction - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11340" />
+	</item>
+	<!-- Icarus Heavy Arms - Lightning -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11341" />
+	</item>
+	<!-- Icarus Heavy Arms - Lightning - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11342" />
+	</item>
+	<!-- Icarus Heavy Arms - Lightning - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11343" />
+	</item>
+	<!-- Icarus Heavy Arms - Lightning - Light -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11344" />
+	</item>
+	<!-- Icarus Hall - Hail - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11346" />
+	</item>
+	<!-- Icarus Hall - Hail - Conversion -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11347" />
+	</item>
+	<!-- Icarus Hall - Hail - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11348" />
+	</item>
+	<!-- Common Item - Dark Elven Bow -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11629" />
+	</item>
+	<!-- Common Item - Light Crossbow -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11728" />
+	</item>
+	<!-- Common Item - Dark Elven Dagger -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11747" />
+	</item>
+	<!-- Common Item - Dark Screamer -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11803" />
+	</item>
+	<!-- Common Item - Dark Elven Long Bow -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11896" />
+	</item>
+	<!-- Common Item - Dark Legion's Edge -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="11964" />
+	</item>
+	<!-- Vesper Cutter - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14118" />
+	</item>
+	<!-- Vesper Cutter - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14119" />
+	</item>
+	<!-- Vesper Cutter - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14120" />
+	</item>
+	<!-- Vesper Slasher - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14121" />
+	</item>
+	<!-- Vesper Slasher - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14122" />
+	</item>
+	<!-- Vesper Slasher - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14123" />
+	</item>
+	<!-- Vesper Buster - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14124" />
+	</item>
+	<!-- Vesper Buster - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14125" />
+	</item>
+	<!-- Vesper Buster - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14126" />
+	</item>
+	<!-- Vesper Shaper - Critical Damage -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14127" />
+	</item>
+	<!-- Vesper Shaper - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14129" />
+	</item>
+	<!-- Vesper Fighter - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14130" />
+	</item>
+	<!-- Vesper Fighter - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14131" />
+	</item>
+	<!-- Vesper Fighter - Critical Stun -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14132" />
+	</item>
+	<!-- Vesper Stormer - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14133" />
+	</item>
+	<!-- Vesper Stormer - Guidance -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14134" />
+	</item>
+	<!-- Vesper Stormer - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14135" />
+	</item>
+	<!-- Vesper Avenger - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14137" />
+	</item>
+	<!-- Vesper Retributer - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14140" />
+	</item>
+	<!-- Vesper Caster - Acumen -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14142" />
+	</item>
+	<!-- Vesper Caster - Mana Up -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14144" />
+	</item>
+	<!-- Vesper Singer - Empower -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14145" />
+	</item>
+	<!-- Vesper Singer - Magic Hold -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14147" />
+	</item>
+	<!-- Vesper Thrower - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14148" />
+	</item>
+	<!-- Vesper Thrower - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14149" />
+	</item>
+	<!-- Vesper Thrower - Critical Slow -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14150" />
+	</item>
+	<!-- Vesper Pincer - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14151" />
+	</item>
+	<!-- Vesper Pincer - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14152" />
+	</item>
+	<!-- Vesper Pincer - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14153" />
+	</item>
+	<!-- Vesper Shooter - Cheap Shot -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14154" />
+	</item>
+	<!-- Vesper Shooter - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14155" />
+	</item>
+	<!-- Vesper Shooter - Critical Slow -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14156" />
+	</item>
+	<!-- Vesper Nagan - Haste -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14157" />
+	</item>
+	<!-- Vesper Nagan - Health -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14158" />
+	</item>
+	<!-- Vesper Nagan - Focus -->
+	<item>
+		<ingredient count="1" id="57" />
+		<production count="1" id="14159" />
+	</item>
+</list>

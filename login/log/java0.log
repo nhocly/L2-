@@ -1,0 +1,40 @@
+2026.03.22 13:56:15,078	INFO	3	org.l2jmobius.commons.database.DatabaseFactory	Database: HikariCP pool initialized successfully.
+2026.03.22 13:56:15,346	INFO	3	org.l2jmobius.commons.database.DatabaseFactory	Database: Initialized with a valid connection.
+2026.03.22 13:56:15,357	INFO	3	org.l2jmobius.commons.threads.ThreadPool	ThreadPool: Initializing.
+2026.03.22 13:56:15,364	INFO	3	org.l2jmobius.commons.threads.ThreadPool	...scheduled pool executor with 2 total threads.
+2026.03.22 13:56:15,365	INFO	3	org.l2jmobius.commons.threads.ThreadPool	...instant pool executor with 2 total threads.
+2026.03.22 13:56:15,368	INFO	3	org.l2jmobius.loginserver.LoginController	Loading LoginController...
+2026.03.22 13:56:15,751	INFO	3	org.l2jmobius.loginserver.LoginController	Cached 10 KeyPairs for RSA communication.
+2026.03.22 13:56:15,809	INFO	3	org.l2jmobius.loginserver.LoginController	Stored 20 keys for Blowfish communication.
+2026.03.22 13:56:15,895	INFO	3	org.l2jmobius.loginserver.GameServerTable	Loaded 127 server names.
+2026.03.22 13:56:15,914	INFO	3	org.l2jmobius.loginserver.GameServerTable	Loaded 2 registered Game Servers.
+2026.03.22 13:56:15,960	INFO	3	org.l2jmobius.loginserver.GameServerTable	Cached 10 RSA keys for Game Server communication.
+2026.03.22 13:56:15,963	INFO	3	org.l2jmobius.loginserver.LoginServer	Loaded 2 IP Bans.
+2026.03.22 13:56:15,965	INFO	3	org.l2jmobius.loginserver.LoginServer	Listening for GameServers on 127.0.0.1:9014
+2026.03.22 13:56:15,980	INFO	3	org.l2jmobius.loginserver.LoginServer	LoginServer: is now listening on: 0.0.0.0:2106
+2026.03.22 13:56:43,506	INFO	51	org.l2jmobius.loginserver.GameServerThread	Updated Gameserver [2] Sieghardt IP's:
+2026.03.22 13:56:43,507	INFO	51	org.l2jmobius.loginserver.GameServerThread	192.168.0.102/192.168.0.0/24
+2026.03.22 13:56:43,507	INFO	51	org.l2jmobius.loginserver.GameServerThread	172.27.176.1/172.27.176.0/20
+2026.03.22 13:56:43,507	INFO	51	org.l2jmobius.loginserver.GameServerThread	127.0.0.1/127.0.0.0/8
+2026.03.22 13:56:43,507	INFO	51	org.l2jmobius.loginserver.GameServerThread	115.73.17.225/0.0.0.0/0
+2026.03.22 14:28:46,983	INFO	51	org.l2jmobius.loginserver.GameServerThread	GameServer [2] Sieghardt: Connection lost - Connection reset
+2026.03.22 14:28:46,985	INFO	51	org.l2jmobius.loginserver.GameServerThread	Server [2] Sieghardt is now marked as disconnected.
+2026.03.22 14:29:29,284	INFO	72	org.l2jmobius.loginserver.GameServerThread	Updated Gameserver [2] Sieghardt IP's:
+2026.03.22 14:29:29,284	INFO	72	org.l2jmobius.loginserver.GameServerThread	192.168.0.102/192.168.0.0/24
+2026.03.22 14:29:29,284	INFO	72	org.l2jmobius.loginserver.GameServerThread	172.27.176.1/172.27.176.0/20
+2026.03.22 14:29:29,284	INFO	72	org.l2jmobius.loginserver.GameServerThread	127.0.0.1/127.0.0.0/8
+2026.03.22 14:29:29,284	INFO	72	org.l2jmobius.loginserver.GameServerThread	115.73.17.225/0.0.0.0/0
+2026.03.22 14:47:11,185	INFO	72	org.l2jmobius.loginserver.GameServerThread	GameServer [2] Sieghardt: Connection lost - Connection reset
+2026.03.22 14:47:11,186	INFO	72	org.l2jmobius.loginserver.GameServerThread	Server [2] Sieghardt is now marked as disconnected.
+2026.03.22 14:48:04,300	INFO	83	org.l2jmobius.loginserver.GameServerThread	Updated Gameserver [2] Sieghardt IP's:
+2026.03.22 14:48:04,300	INFO	83	org.l2jmobius.loginserver.GameServerThread	192.168.0.102/192.168.0.0/24
+2026.03.22 14:48:04,300	INFO	83	org.l2jmobius.loginserver.GameServerThread	172.27.176.1/172.27.176.0/20
+2026.03.22 14:48:04,300	INFO	83	org.l2jmobius.loginserver.GameServerThread	127.0.0.1/127.0.0.0/8
+2026.03.22 14:48:04,301	INFO	83	org.l2jmobius.loginserver.GameServerThread	115.73.17.225/0.0.0.0/0
+2026.03.22 15:22:12,065	INFO	83	org.l2jmobius.loginserver.GameServerThread	GameServer [2] Sieghardt: Connection lost - Connection reset
+2026.03.22 15:22:12,067	INFO	83	org.l2jmobius.loginserver.GameServerThread	Server [2] Sieghardt is now marked as disconnected.
+2026.03.22 15:22:51,020	INFO	100	org.l2jmobius.loginserver.GameServerThread	Updated Gameserver [2] Sieghardt IP's:
+2026.03.22 15:22:51,021	INFO	100	org.l2jmobius.loginserver.GameServerThread	192.168.0.102/192.168.0.0/24
+2026.03.22 15:22:51,021	INFO	100	org.l2jmobius.loginserver.GameServerThread	172.27.176.1/172.27.176.0/20
+2026.03.22 15:22:51,021	INFO	100	org.l2jmobius.loginserver.GameServerThread	127.0.0.1/127.0.0.0/8
+2026.03.22 15:22:51,021	INFO	100	org.l2jmobius.loginserver.GameServerThread	115.73.17.225/0.0.0.0/0

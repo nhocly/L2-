@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GM Shop: Weapons No grade to S76 with Special Augmentation (SA) -->
+<list applyTaxes="false" maintainEnchantment="false" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/multisell.xsd">
+	<!-- ==================== NO GRADE ==================== -->
+	<item>
+		<ingredient count="2000" id="57" />
+		<!-- Sword (No Grade) -->
+		<production count="1" id="1"/>
+	</item>
+	<item>
+		<ingredient count="2000" id="57" />
+		<!-- Dagger (No Grade) -->
+		<production count="1" id="48" />
+	</item>
+	<item>
+		<ingredient count="2000" id="57" />
+		<!-- Mace (No Grade) -->
+		<production count="1" id="62" />
+	</item>
+	<item>
+		<ingredient count="2000" id="57" />
+		<!-- Bow (No Grade) -->
+		<production count="1" id="150" />
+	</item>
+	<item>
+		<ingredient count="2000" id="57" />
+		<!-- Wand (No Grade) -->
+		<production count="1" id="178" />
+	</item>
+	<!-- ==================== D GRADE ==================== -->
+	<item>
+		<ingredient count="35000" id="57" />
+		<!-- Sword of Limit (D) -->
+		<production count="1" id="23" />
+	</item>
+	<item>
+		<ingredient count="35000" id="57" />
+		<!-- Elven Bow (D) -->
+		<production count="1" id="152" />
+	</item>
+	<item>
+		<ingredient count="35000" id="57" />
+		<!-- Homunkulus Sword (D) -->
+		<production count="1" id="220" />
+	</item>
+	<item>
+		<ingredient count="35000" id="57" />
+		<!-- Blood Tornado (D Two-Hand) -->
+		<production count="1" id="229" />
+	</item>
+	<item>
+		<ingredient count="35000" id="57" />
+		<!-- Crystalized Ice Bow (D) -->
+		<production count="1" id="153" />
+	</item>
+	<item>
+		<ingredient count="35000" id="57" />
+		<!-- Staff of Evil Eye (D) -->
+		<production count="1" id="179" />
+	</item>
+	<!-- ==================== C GRADE ==================== -->
+	<item>
+		<ingredient count="150000" id="57" />
+		<!-- Flamberge (C) -->
+		<production count="1" id="32" />
+	</item>
+	<item>
+		<ingredient count="200000" id="57" />
+		<!-- Berserker Blade (C Two-Hand) -->
+		<production count="1" id="24" />
+	</item>
+	<item>
+		<ingredient count="150000" id="57" />
+		<!-- Arthro Nail (C Dagger) -->
+		<production count="1" id="57" />
+	</item>
+	<item>
+		<ingredient count="150000" id="57" />
+		<!-- Mace of the Underworld (C) -->
+		<production count="1" id="73" />
+	</item>
+	<item>
+		<ingredient count="200000" id="57" />
+		<!-- Stab (C Two-Hand) -->
+		<production count="1" id="238" />
+	</item>
+	<item>
+		<ingredient count="150000" id="57" />
+		<!-- Dark Elven Bow (C) -->
+		<production count="1" id="155" />
+	</item>
+	<item>
+		<ingredient count="200000" id="57" />
+		<!-- Eminence Bow (C) -->
+		<production count="1" id="156" />
+	</item>
+	<item>
+		<ingredient count="150000" id="57" />
+		<!-- Staff of Omen (C) -->
+		<production count="1" id="182" />
+	</item>
+	<!-- ==================== B GRADE ==================== -->
+	<item>
+		<ingredient count="800000" id="57" />
+		<!-- Keshanberk (B) -->
+		<production count="1" id="81" />
+	</item>
+	<item>
+		<ingredient count="800000" id="57" />
+		<!-- Damascus (B) -->
+		<production count="1" id="83" />
+	</item>
+	<item>
+		<ingredient count="900000" id="57" />
+		<!-- Sword of Miracle (B Two-Hand) -->
+		<production count="1" id="39" />
+	</item>
+	<item>
+		<ingredient count="800000" id="57" />
+		<!-- Crystal Dagger (B) -->
+		<production count="1" id="60" />
+	</item>
+	<item>
+		<ingredient count="800000" id="57" />
+		<!-- Viper Fang (B) -->
+		<production count="1" id="61" />
+	</item>
+	<item>
+		<ingredient count="800000" id="57" />
+		<!-- Staff of Evil Thoughts (B) -->
+		<production count="1" id="191" />
+	</item>
+	<item>
+		<ingredient count="900000" id="57" />
+		<!-- Crystal Staff (B Two-Hand) -->
+		<production count="1" id="193" />
+	</item>
+	<item>
+		<ingredient count="800000" id="57" />
+		<!-- Heavy War Axe (B) -->
+		<production count="1" id="87" />
+	</item>
+	<item>
+		<ingredient count="900000" id="57" />
+		<!-- Great Sword (B Two-Hand) -->
+		<production count="1" id="47" />
+	</item>
+	<item>
+		<ingredient count="900000" id="57" />
+		<!-- Soul Bow (B) -->
+		<production count="1" id="162" />
+	</item>
+	<!-- ==================== A GRADE ==================== -->
+	<item>
+		<ingredient count="3500000" id="57" />
+		<!-- Tallum Blade (A) -->
+		<production count="1" id="97" />
+	</item>
+	<item>
+		<ingredient count="3500000" id="57" />
+		<!-- Dark Legion Edge (A) -->
+		<production count="1" id="99" />
+	</item>
+	<item>
+		<ingredient count="4000000" id="57" />
+		<!-- Meteor Shower (A Two-Hand) -->
+		<production count="1" id="53" />
+	</item>
+	<item>
+		<ingredient count="3500000" id="57" />
+		<!-- Psychorager (A Dagger) -->
+		<production count="1" id="68" />
+	</item>
+	<item>
+		<ingredient count="3500000" id="57" />
+		<!-- Soul Separator (A) -->
+		<production count="1" id="104" />
+	</item>
+	<item>
+		<ingredient count="3500000" id="57" />
+		<!-- Angel Slayer (A) -->
+		<production count="1" id="65" />
+	</item>
+	<item>
+		<ingredient count="3500000" id="57" />
+		<!-- Draconic Bow (A) -->
+		<production count="1" id="169" />
+	</item>
+	<item>
+		<ingredient count="4000000" id="57" />
+		<!-- Tiphon's Spear (A Two-Hand) -->
+		<production count="1" id="123" />
+	</item>
+	<item>
+		<ingredient count="4000000" id="57" />
+		<!-- Art of Battle Axe (A Two-Hand) -->
+		<production count="1" id="113" />
+	</item>
+	<item>
+		<ingredient count="3500000" id="57" />
+		<!-- Staff of Illumination (A) -->
+		<production count="1" id="197" />
+	</item>
+	<!-- ==================== S GRADE ==================== -->
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Forgotten Blade (S) -->
+		<production count="1" id="6580" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Basalt Battlehammer (S) -->
+		<production count="1" id="6578" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Nighshade (S Dagger) -->
+		<production count="1" id="6590" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Infinity Scepter (S Two-Hand) -->
+		<production count="1" id="6606" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Shining Bow (S) -->
+		<production count="1" id="6598" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Arcana Mace (S) -->
+		<production count="1" id="6576" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Demon Splinter (S) -->
+		<production count="1" id="6582" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Blood Tornado (S Two-Hand Sword) -->
+		<production count="1" id="6584" />
+	</item>
+	<item>
+		<ingredient count="12000000" id="57" />
+		<!-- Tallum Glaive (S Polearm) -->
+		<production count="1" id="6592" />
+	</item>
+	<item>
+		<ingredient count="15000000" id="57" />
+		<!-- Blessed Spiritshot S (Vesper armor line equivalent top S staff) -->
+		<production count="1" id="6614" />
+	</item>
+	<!-- ==================== S76 / DYNASTY WEAPONS ==================== -->
+	<!-- Dynasty Weapons with SA (augmented versions available via Augment, but SA-enchanted base items) -->
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Sword (S76) -->
+		<production count="1" id="9399" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty One-Handed Sword (S76) -->
+		<production count="1" id="9400" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Knife (S76 Dagger) -->
+		<production count="1" id="9401" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Mace (S76) -->
+		<production count="1" id="9402" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Two-Handed Sword (S76) -->
+		<production count="1" id="9403" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Bow (S76) -->
+		<production count="1" id="9404" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Reception Sword (S76 Spear) -->
+		<production count="1" id="9405" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Volume (S76 Dual Blunt) -->
+		<production count="1" id="9406" />
+	</item>
+	<item>
+		<ingredient count="25000000" id="57" />
+		<!-- Sealed Dynasty Blunt (S76 Staff) -->
+		<production count="1" id="9407" />
+	</item>
+	<item>
+		<ingredient count="35000000" id="57" />
+		<!-- Dynasty Crusher (S76 Two-Hand Blunt) -->
+		<production count="1" id="9408" />
+	</item>
+</list>
